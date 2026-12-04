@@ -115,6 +115,19 @@
       "source_offset": null
     },
     {
+      "name": "nations",
+      "raw_mention": "nations",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "collective",
+      "gender": "unknown",
+      "group": true,
+      "context": "We see nations moved by the inspiration of God.... The highest offices of government, the lordships of castles",
+      "confidence": 0.5,
+      "source_offset": null
+    },
+    {
       "name": "the crusaders",
       "raw_mention": "the crusaders",
       "title": null,
@@ -146,7 +159,7 @@
       "title": null,
       "epithet": null,
       "toponym": "western",
-      "role": "frank",
+      "role": "ethnic group",
       "gender": "unknown",
       "group": true,
       "context": "it was easy to persuade the western Franks to leave their farms. For Gaul had been afflicted for some years",
@@ -154,12 +167,12 @@
       "source_offset": null
     },
     {
-      "name": "certain prophets",
-      "raw_mention": "certain prophets",
+      "name": "prophets",
+      "raw_mention": "prophets",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "prophet",
+      "role": "religious leader",
       "gender": "unknown",
       "group": true,
       "context": "summoned to go to the Promised Land by certain prophets recently arisen among them or by signs in the heavens",
@@ -219,23 +232,10 @@
       "source_offset": null
     },
     {
-      "name": "the Egyptian army",
-      "raw_mention": "the Egyptian army",
-      "title": null,
-      "epithet": null,
-      "toponym": "Egyptian",
-      "role": "army",
-      "gender": "unknown",
-      "group": true,
-      "context": "and the victory over the Egyptian army on I 2 August, most crusaders decided to return home",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
       "name": "the first king of Jerusalem",
       "raw_mention": "the first king of lerusalem",
       "title": "king",
-      "epithet": "first",
+      "epithet": null,
       "toponym": "Jerusalem",
       "role": "king",
       "gender": "m",
@@ -588,7 +588,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "enemy",
+      "role": "enemy group",
       "gender": "unknown",
       "group": true,
       "context": "On Gerard's release by the Muslims he was rewarded by Godfrey",
@@ -622,7 +622,7 @@
       "source_offset": null
     },
     {
-      "name": "Italian Normans",
+      "name": "Italian Norman army",
       "raw_mention": "Italian Norman army",
       "title": null,
       "epithet": null,
@@ -640,10 +640,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "crusader followers",
+      "role": "crusader group",
       "gender": "unknown",
       "group": true,
-      "context": "Wiscardides, or followers of the family of Robert Guiscard",
+      "context": "Wiscardides, or followers of the family of Robert Guiscard, were reported",
       "confidence": 0.8,
       "source_offset": null
     },
@@ -718,10 +718,10 @@
       "title": null,
       "epithet": null,
       "toponym": "Anzi",
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "two, Robert fitz Gerard and Robert of Anzi, accompanied Tancred to Jerusalem",
+      "context": "We have seen that two, Robert fitz Gerard and Robert of Anzi, accompanied Tancred",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -849,23 +849,10 @@
       "epithet": null,
       "toponym": null,
       "role": "knights",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "in which Godfrey's followers summoned him to Jerusalem after the duke's death, they referred to themselves",
       "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "knights and prince of the kingdom of Jerusalem",
-      "raw_mention": "knights and prince of the kingdom of Jerusalem",
-      "title": null,
-      "epithet": null,
-      "toponym": "Jerusalem",
-      "role": "nobility",
-      "gender": "m",
-      "group": true,
-      "context": "according to Albert of Aachen, as 'knights and prince of the kingdom of Jerusalem': the 'prince' could only have been Galdemar",
-      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -874,24 +861,11 @@
       "title": "King",
       "epithet": null,
       "toponym": null,
-      "role": "monarch",
+      "role": "king",
       "gender": "m",
       "group": false,
       "context": "resolved in Galdemar's favour by King Baldwin I, one of whose first acts was to visit Hebron",
       "confidence": 0.95,
-      "source_offset": null
-    },
-    {
-      "name": "Roman of Le Puy",
-      "raw_mention": "Roman of Le Puy",
-      "title": null,
-      "epithet": null,
-      "toponym": "Le Puy",
-      "role": "castellan",
-      "gender": "m",
-      "group": false,
-      "context": "A third member of Raymond's army may have been Roman of Le Puy, who was to play an important part",
-      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -908,16 +882,29 @@
       "source_offset": null
     },
     {
-      "name": "Adhemar",
-      "raw_mention": "Adhemar",
+      "name": "Roman of Le Puy",
+      "raw_mention": "Roman of Le Puy",
       "title": null,
       "epithet": null,
-      "toponym": null,
-      "role": "papal legate",
+      "toponym": "Le Puy",
+      "role": "castellan",
       "gender": "m",
       "group": false,
-      "context": "accompanied the papal legate Adhemar and had transferred his allegiance directly to Raymond after Adhemar's death",
+      "context": "A third member of Raymond's army may have been Roman of Le Puy, who was to play an important part",
       "confidence": 0.9,
+      "source_offset": null
+    },
+    {
+      "name": "Adhemar",
+      "raw_mention": "Adhemar",
+      "title": "Papal Legate",
+      "epithet": null,
+      "toponym": null,
+      "role": "legate",
+      "gender": "m",
+      "group": false,
+      "context": "brother of the papal legate Adhemar. He must have travelled to Syria in the legate's company",
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -965,10 +952,10 @@
       "title": null,
       "epithet": null,
       "toponym": "Quiersy",
-      "role": "nobleman",
+      "role": "noble",
       "gender": "m",
       "group": false,
-      "context": "but he must have been related to, and may have accompanied, Gerard of Quiersy, who was quite prominent",
+      "context": "must have been related to, and may have accompanied, Gerard of Quiersy, who was quite prominent",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1020,7 +1007,7 @@
       "role": "count",
       "gender": "m",
       "group": false,
-      "context": "Anjou crusaded in the Angevin company which must have followed either Stephen of Blois or Hugh of Vermandois",
+      "context": "Angevin company which must have followed either Stephen of Blois or Hugh of Vermandois. He fled from Antioch",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1033,7 +1020,7 @@
       "role": "count",
       "gender": "m",
       "group": false,
-      "context": "Anjou crusaded in the Angevin company which must have followed either Stephen of Blois or Hugh of Vermandois",
+      "context": "Angevin company which must have followed either Stephen of Blois or Hugh of Vermandois. He fled from Antioch",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1108,7 +1095,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
+      "role": "magister militum",
       "gender": "m",
       "group": false,
       "context": "One, Ilger Bigod, was from Normandy proper, one, William the Carpenter",
@@ -1134,10 +1121,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "Antioch: Adam fitz Michael, Humphrey fitz Ralph, Ilger Bigod,",
+      "context": "Antioch: Adam fitz Michael,1 Humphrey fitz Ralph,2 Ilger Bigod,3",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1147,10 +1134,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "Adam fitz Michael, Humphrey fitz Ralph, Ilger Bigod, Richard of the Principality",
+      "context": "Adam fitz Michael,1 Humphrey fitz Ralph,2 Ilger Bigod,3",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1160,10 +1147,10 @@
       "title": null,
       "epithet": null,
       "toponym": "Sourdeval",
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "Richard of the Principality, Robert of Sourdeval, Robert fitzTristan",
+      "context": "Richard of the Principality,4 Robert of Sourdeval,5 Robert fitzTristan6",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1173,10 +1160,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "Robert of Sourdeval, Robert fitzTristan and William the Carpenter.",
+      "context": "Robert of Sourdeval,5 Robert fitzTristan6 and William the Carpenter.7",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1186,10 +1173,10 @@
       "title": null,
       "epithet": null,
       "toponym": "Chartres",
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "For his brother Bartholomew Boel of Chartres, see Raymond of Aguilers",
+      "context": "For his brother Bartholomew Boel of Chartres, see Raymond of Aguilers, Liber, p. 64",
       "confidence": 0.8,
       "source_offset": null
     },
@@ -1254,7 +1241,7 @@
       "role": "cleric",
       "gender": "m",
       "group": false,
-      "context": "knight of Peter of Narbonne, one of Raymond's clerics who had been appointed the first Latin bishop",
+      "context": "had been a knight of Peter of Narbonne, one of Raymond's clerics",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1294,59 +1281,7 @@
       "gender": "m",
       "group": false,
       "context": "Ralph later became a captain of Henry I of England's household troops",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "the new crusaders",
-      "raw_mention": "the new crusaders",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "crusader",
-      "gender": "unknown",
-      "group": true,
-      "context": "appointed him adviser to the new crusaders now arriving from the West",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "a newly formed band of crusaders",
-      "raw_mention": "a newly formed band of crusaders",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "crusader",
-      "gender": "unknown",
-      "group": true,
-      "context": "In February I I02 a newly formed band of crusaders was collecting at Antioch",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "some of his original companions",
-      "raw_mention": "some of his original companions",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "companion",
-      "gender": "unknown",
-      "group": true,
-      "context": "It seems that throughout these peregrinations some of his original companions stood by him",
-      "confidence": 0.7,
-      "source_offset": null
-    },
-    {
-      "name": "groups of dependents",
-      "raw_mention": "groups of dependents",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "dependent",
-      "gender": "unknown",
-      "group": true,
-      "context": "It is not surprising to find attached to great men groups of dependents",
-      "confidence": 0.6,
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -1436,7 +1371,7 @@
       "role": "vassal",
       "gender": "m",
       "group": false,
-      "context": "The Hugh of Bethsan, who witnessed a charter in II 5 5 as a royal vassal (Rohricht, Regesta, no. 299), was probably never lord of Bethsan.",
+      "context": "The Hugh of Bethsan, who witnessed a charter in II 5 5 as a royal vassal (Rohricht, Regesta, no. 299), was probably never lord",
       "confidence": 0.85,
       "source_offset": null
     },
@@ -1455,10 +1390,10 @@
     },
     {
       "name": "Eustace",
-      "raw_mention": "his brother Eustace's",
+      "raw_mention": "his brother Eustace's lordship",
       "title": null,
       "epithet": null,
-      "toponym": null,
+      "toponym": "Boulogne",
       "role": "lord",
       "gender": "m",
       "group": false,
@@ -1514,7 +1449,7 @@
       "role": "knight",
       "gender": "m",
       "group": false,
-      "context": "Drogo of Nesle had been in Emicho of Leiningen's ill fated company",
+      "context": "Drogo of Nesle had been in Emicho of Leiningen's ill fated company and had then apparently served with Hugh of Vermandois",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1527,7 +1462,7 @@
       "role": "settler",
       "gender": "m",
       "group": false,
-      "context": "settlers from Lombardy   Albert of Biandrate5 and Otto of Altaspata6",
+      "context": "brought in a new generation of settlers from Lombardy   Albert of Biandrate5 and Otto of Altaspata6",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1553,7 +1488,7 @@
       "role": "settler",
       "gender": "m",
       "group": false,
-      "context": "Flanders: Gotman of Brussels,7 Hugh of St Omer,8 Baldwin of Hemstrut9",
+      "context": "Flanders: Gotman of Brussels,7 Hugh of St Omer,8 Baldwin of Hemstrut9 and Ralph of Aalst",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1584,28 +1519,15 @@
       "source_offset": null
     },
     {
-      "name": "Hugh of Hebron",
-      "raw_mention": "Hugh of Hebron",
+      "name": "Fulk the Orphan",
+      "raw_mention": "Fulk the Orphan",
       "title": null,
-      "epithet": null,
-      "toponym": "Hebron",
-      "role": "lord",
-      "gender": "m",
-      "group": false,
-      "context": "For his career, as Hugh of Hebron, in Palestine before i I Io",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "Baldwin III",
-      "raw_mention": "Baldwin III",
-      "title": null,
-      "epithet": null,
+      "epithet": "the Orphan",
       "toponym": null,
-      "role": "king",
+      "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "RHC oc. iii. 563, 568; Baldwin III, 'Historia Nicaena', RHC oc. v. I79",
+      "context": "was he the Fulk the Orphan, born in Flanders according to most manuscripts",
       "confidence": 0.8,
       "source_offset": null
     }
@@ -1724,6 +1646,14 @@
       }
     },
     {
+      "person": "nations",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "the crusaders",
       "person_group": true,
       "candidates": [],
@@ -1772,7 +1702,7 @@
       "status": "no_match"
     },
     {
-      "person": "certain prophets",
+      "person": "prophets",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1829,14 +1759,6 @@
     },
     {
       "person": "the armies",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the Egyptian army",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2188,7 +2110,7 @@
       "status": "no_match"
     },
     {
-      "person": "Italian Normans",
+      "person": "Italian Norman army",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2270,7 +2192,7 @@
           "score": 0.7879,
           "match_type": "fuzzy",
           "evidence": "fuzzy match: 'robert of anzi' ↔ 'Robert of Buzançais'",
-          "relevance": 0.1293
+          "relevance": 0.1094
         },
         {
           "outremer_id": "AUTH:CR56",
@@ -2279,7 +2201,7 @@
           "score": 0.7586,
           "match_type": "fuzzy",
           "evidence": "fuzzy match: 'robert of anzi' ↔ 'Robert of Milly'",
-          "relevance": 0.1028
+          "relevance": 0.0962
         },
         {
           "outremer_id": "AUTH:CR185",
@@ -2288,7 +2210,7 @@
           "score": 0.75,
           "match_type": "fuzzy",
           "evidence": "fuzzy match: 'robert of anzi' ↔ 'Robert II of Flanders'",
-          "relevance": 0.1287
+          "relevance": 0.1152
         }
       ],
       "top_candidate": null,
@@ -2296,7 +2218,7 @@
       "status": "no_match",
       "rerank": {
         "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.1293,
+        "top_relevance": 0.1094,
         "min_relevance": 0.25,
         "veto": true
       }
@@ -2430,14 +2352,6 @@
       }
     },
     {
-      "person": "knights and prince of the kingdom of Jerusalem",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "King Baldwin I",
       "person_group": false,
       "candidates": [],
@@ -2446,7 +2360,7 @@
       "status": "no_match"
     },
     {
-      "person": "Roman of Le Puy",
+      "person": "Raymond",
       "person_group": false,
       "candidates": [],
       "top_candidate": null,
@@ -2454,7 +2368,7 @@
       "status": "no_match"
     },
     {
-      "person": "Raymond",
+      "person": "Roman of Le Puy",
       "person_group": false,
       "candidates": [],
       "top_candidate": null,
@@ -2752,38 +2666,6 @@
       "status": "no_match"
     },
     {
-      "person": "the new crusaders",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "a newly formed band of crusaders",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "some of his original companions",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "groups of dependents",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Count Raymond",
       "person_group": false,
       "candidates": [],
@@ -2898,7 +2780,7 @@
           "score": 0.7742,
           "match_type": "fuzzy",
           "evidence": "fuzzy match: 'albert of biandrate' ↔ 'Albert the Bear'",
-          "relevance": 0.1588
+          "relevance": 0.1243
         }
       ],
       "top_candidate": null,
@@ -2906,7 +2788,7 @@
       "status": "no_match",
       "rerank": {
         "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.1588,
+        "top_relevance": 0.1243,
         "min_relevance": 0.25,
         "veto": true
       }
@@ -2944,15 +2826,7 @@
       "status": "no_match"
     },
     {
-      "person": "Hugh of Hebron",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Baldwin III",
+      "person": "Fulk the Orphan",
       "person_group": false,
       "candidates": [],
       "top_candidate": null,
@@ -2972,7 +2846,7 @@
     }
   },
   "text_sha256": "92cc17aaccd31d44795d1a77f0c423d97bca6f4dd157c918a698c381361e51dc",
-  "run_at": "2026-12-03T02:36:36.188930+00:00",
+  "run_at": "2026-12-04T02:37:18.416014+00:00",
   "recognition": null,
   "extraction_mode": "gpustack",
   "extraction_engine": {
@@ -2987,18 +2861,19 @@
   },
   "language_hint": null,
   "quality": {
-    "filtered_problem_entities": 11,
+    "filtered_problem_entities": 12,
     "feedback_store": "data/entity_feedback.json",
     "noise": {
-      "extracted_total": 134,
-      "kept": 123,
-      "filtered": 11,
+      "extracted_total": 129,
+      "kept": 117,
+      "filtered": 12,
       "filtered_by_reason": {
         "known_bad_entity": 6,
-        "modern_scholar": 5
+        "lowercase_non_name": 2,
+        "modern_scholar": 4
       },
       "low_confidence_kept": 1,
-      "noise_share": 0.0821
+      "noise_share": 0.093
     }
   }
 }
