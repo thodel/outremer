@@ -221,14 +221,14 @@
     {
       "name": "the cardinals",
       "raw_mention": "the cardinals",
-      "title": null,
+      "title": "cardinals",
       "epithet": null,
       "toponym": null,
       "role": "clergy",
       "gender": "m",
       "group": true,
       "context": "wars were abandoned for a time and the cardinals took a vow to go afoot until the Holy City",
-      "confidence": 0.7,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -245,19 +245,6 @@
       "source_offset": null
     },
     {
-      "name": "the Children's Crusade",
-      "raw_mention": "the Children's Crusade",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "movement",
-      "gender": "unknown",
-      "group": true,
-      "context": "outburst of religious enthusiasm led to the Children's Crusade, which was to be a missionary",
-      "confidence": 0.4,
-      "source_offset": null
-    },
-    {
       "name": "The Popes",
       "raw_mention": "the Popes",
       "title": "Pope",
@@ -271,16 +258,42 @@
       "source_offset": null
     },
     {
-      "name": "the monarchs",
-      "raw_mention": "the monarchs",
+      "name": "all who took the Cross",
+      "raw_mention": "all who took the Cross",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "ruler",
+      "role": "crusader",
+      "gender": "unknown",
+      "group": true,
+      "context": "The Popes offered privileges, both spiritual and temporal, to all who took the Cross.",
+      "confidence": 0.7,
+      "source_offset": null
+    },
+    {
+      "name": "the monarchs",
+      "raw_mention": "the monarchs",
+      "title": "monarchs",
+      "epithet": null,
+      "toponym": null,
+      "role": "king",
       "gender": "m",
       "group": true,
       "context": "because of the weakness of most of the monarchs in Western Europe during the first half",
-      "confidence": 0.6,
+      "confidence": 0.7,
+      "source_offset": null
+    },
+    {
+      "name": "All crusaders",
+      "raw_mention": "All crusaders",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "crusader",
+      "gender": "unknown",
+      "group": true,
+      "context": "temporal authorities. All crusaders were given the protection of the ecclesiastical courts",
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -289,7 +302,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Pope",
+      "role": "pope",
       "gender": "m",
       "group": false,
       "context": "In his privilege for the Second Crusade Eugene III. gave vassals who took the Cross",
@@ -299,27 +312,14 @@
     {
       "name": "vassals",
       "raw_mention": "vassals",
-      "title": null,
+      "title": "vassals",
       "epithet": null,
       "toponym": null,
-      "role": "feudal subject",
+      "role": "vassal",
       "gender": "m",
       "group": true,
       "context": "Second Crusade Eugene III. gave vassals who took the Cross, the right, under certain circumstances",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
-      "name": "their suzerains",
-      "raw_mention": "their suzerains",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "lord",
-      "gender": "m",
-      "group": true,
-      "context": "circumstances, to mortgage their fiefs without the consent of their suzerains; this was a direct",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -328,7 +328,7 @@
       "title": "emperor",
       "epithet": null,
       "toponym": "German",
-      "role": "ruler",
+      "role": "emperor",
       "gender": "m",
       "group": false,
       "context": "movement in which both the German emperor and the French king participated this usurpation",
@@ -341,7 +341,7 @@
       "title": "king",
       "epithet": null,
       "toponym": "French",
-      "role": "ruler",
+      "role": "king",
       "gender": "m",
       "group": false,
       "context": "both the German emperor and the French king participated this usurpation passed without much",
@@ -357,7 +357,7 @@
       "role": "king",
       "gender": "m",
       "group": false,
-      "context": "should be allowed. Philip Augustus actually followed the mandate, by an ordinance arranging",
+      "context": "enforce this. Philip Augustus actually followed the mandate, by an ordinance arranging the extent",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -367,7 +367,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "lender",
+      "role": "creditor",
       "gender": "unknown",
       "group": true,
       "context": "property rights provoked less opposition because the creditors were frequently Jews.",
@@ -384,7 +384,7 @@
       "gender": "unknown",
       "group": true,
       "context": "less opposition because the creditors were frequently Jews. As each crusader was under the",
-      "confidence": 0.7,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -393,11 +393,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "soldier",
-      "gender": "m",
+      "role": "crusader",
+      "gender": "unknown",
       "group": true,
       "context": "the Popes interfered in case of capture of individual crusaders by their enemies and also to prevent",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -419,11 +419,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "social class",
+      "role": "noble",
       "gender": "unknown",
       "group": true,
-      "context": "They even interfered with the amusements of the nobility, repeatedly forbidding tournaments",
-      "confidence": 0.6,
+      "context": "They even interfered with the amusements of the nobility, repeatedly forbidding tournaments and",
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -435,7 +435,7 @@
       "role": "tournament participant",
       "gender": "unknown",
       "group": true,
-      "context": "repeatedly forbidding tournaments and threatening to excommunicate all participants. Other instances",
+      "context": "forbidding tournaments and threatening to excommunicate all participants. Other instances might",
       "confidence": 0.5,
       "source_offset": null
     },
@@ -445,11 +445,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious order",
+      "role": "clergy",
       "gender": "m",
       "group": true,
       "context": "control over those who were not members of the clergy, so that after a century of crusading",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -458,10 +458,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Pope",
+      "role": "pope",
       "gender": "m",
       "group": false,
-      "context": "growth of temporal power which had reached so great an extension by the time of Innocent III.",
+      "context": "great an extension by the time of Innocent III. In the thirteenth century the influence of the",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -474,7 +474,7 @@
       "role": "emperor",
       "gender": "m",
       "group": false,
-      "context": "can be illustrated in many ways. Frederic II., in a burst of enthusiasm caused by his",
+      "context": "illustrated in many ways. Frederic II., in a burst of enthusiasm caused by his unexpected",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -546,26 +546,26 @@
     {
       "name": "The ruler of Armenia",
       "raw_mention": "The ruler of Armenia",
-      "title": "Ruler",
+      "title": "ruler",
       "epithet": null,
       "toponym": "Armenia",
       "role": "monarch",
       "gender": "m",
       "group": false,
       "context": "The ruler of Armenia sought to have the title of king bestowed upon him by the Pope",
-      "confidence": 0.7,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
       "name": "St. Louis",
       "raw_mention": "St. Louis",
-      "title": "Saint",
+      "title": null,
       "epithet": null,
       "toponym": null,
       "role": "king",
       "gender": "m",
       "group": false,
-      "context": "the heroic St. Louis had been obliged to ransom himself from captivity",
+      "context": "little or nothing; the heroic St. Louis had been obliged to ransom himself from captivity",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -591,7 +591,7 @@
       "role": "papal legate",
       "gender": "m",
       "group": false,
-      "context": "For the First Crusade Urban II. had appointed a papal legate, Ademar of Puy, who proved of great",
+      "context": "For the First Crusade Urban II. had appointed a papal legate, Ademar of Puy, who proved of great assistance",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -636,7 +636,7 @@
     },
     {
       "name": "Innocent",
-      "raw_mention": "Innocent's",
+      "raw_mention": "Innocent",
       "title": null,
       "epithet": null,
       "toponym": null,
@@ -650,7 +650,7 @@
     {
       "name": "St. Bernard",
       "raw_mention": "St. Bernard",
-      "title": "Saint",
+      "title": null,
       "epithet": null,
       "toponym": null,
       "role": "church leader",
@@ -674,8 +674,8 @@
       "source_offset": null
     },
     {
-      "name": "The Church party",
-      "raw_mention": "the Church party",
+      "name": "The Church party in the army",
+      "raw_mention": "the Church party in the army",
       "title": null,
       "epithet": null,
       "toponym": null,
@@ -708,7 +708,7 @@
       "role": "ruler",
       "gender": "m",
       "group": false,
-      "context": "after the capture of the city they elected Godfrey, Defender of the Holy Sepulcher",
+      "context": "For the moment the nobles yielded; after the capture of the city they elected Godfrey, Defender of the Holy Sepulcher",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -1365,14 +1365,6 @@
       "status": "no_match"
     },
     {
-      "person": "the Children's Crusade",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "The Popes",
       "person_group": true,
       "candidates": [],
@@ -1381,7 +1373,23 @@
       "status": "no_match"
     },
     {
+      "person": "all who took the Cross",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "the monarchs",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "All crusaders",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1398,14 +1406,6 @@
     },
     {
       "person": "vassals",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "their suzerains",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1669,7 +1669,7 @@
       "status": "no_match"
     },
     {
-      "person": "The Church party",
+      "person": "The Church party in the army",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2009,7 +2009,7 @@
     }
   },
   "text_sha256": "28b5e7f7d267c7053cea13ed28ba90b3c67af1d49c0cc99e70602c4724054560",
-  "run_at": "2026-12-05T02:30:25.147465+00:00",
+  "run_at": "2026-12-06T02:29:02.256835+00:00",
   "recognition": null,
   "extraction_mode": "gpustack",
   "extraction_engine": {
@@ -2034,7 +2034,7 @@
         "known_bad_entity": 15,
         "lowercase_non_name": 2
       },
-      "low_confidence_kept": 5,
+      "low_confidence_kept": 4,
       "noise_share": 0.1619
     }
   }
