@@ -115,6 +115,19 @@
       "source_offset": null
     },
     {
+      "name": "nations",
+      "raw_mention": "nations",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "collective",
+      "gender": "unknown",
+      "group": true,
+      "context": "We see nations moved by the inspiration of God.... The highest offices of government, the lordships of castles",
+      "confidence": 0.5,
+      "source_offset": null
+    },
+    {
       "name": "the crusaders",
       "raw_mention": "the crusaders",
       "title": null,
@@ -123,7 +136,7 @@
       "role": "military group",
       "gender": "unknown",
       "group": true,
-      "context": "after the departure of most of the crusaders and before he laid siege",
+      "context": "after the departure of most of the crusaders and before he laid siege to Arsuf",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -154,8 +167,8 @@
       "source_offset": null
     },
     {
-      "name": "certain prophets",
-      "raw_mention": "certain prophets",
+      "name": "prophets",
+      "raw_mention": "prophets",
       "title": null,
       "epithet": null,
       "toponym": null,
@@ -163,7 +176,7 @@
       "gender": "unknown",
       "group": true,
       "context": "summoned to go to the Promised Land by certain prophets recently arisen among them or by signs in the heavens",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "source_offset": null
     },
     {
@@ -897,14 +910,14 @@
     {
       "name": "Adhemar",
       "raw_mention": "Adhemar",
-      "title": null,
+      "title": "Papal Legate",
       "epithet": null,
       "toponym": null,
-      "role": "papal legate",
+      "role": "legate",
       "gender": "m",
       "group": false,
-      "context": "accompanied the papal legate Adhemar and had transferred his allegiance directly to Raymond after Adhemar's death",
-      "confidence": 0.9,
+      "context": "brother of the papal legate Adhemar. He must have travelled to Syria in the legate's company",
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -991,7 +1004,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Fontenelles",
-      "role": "crusader",
+      "role": "knight",
       "gender": "m",
       "group": false,
       "context": "Ralph of Fontenelles (or Fontenay) in Anjou crusaded in the Angevin company which must have followed either Stephen",
@@ -1209,7 +1222,7 @@
     {
       "name": "William Peyre",
       "raw_mention": "William Peyre",
-      "title": "lord",
+      "title": "Lord",
       "epithet": null,
       "toponym": "Cunlhat",
       "role": "knight",
@@ -1223,7 +1236,7 @@
       "name": "Peter Bartholomew",
       "raw_mention": "Peter Bartholomew",
       "title": null,
-      "epithet": "the visionary",
+      "epithet": null,
       "toponym": null,
       "role": "visionary",
       "gender": "m",
@@ -1281,7 +1294,7 @@
       "gender": "m",
       "group": false,
       "context": "Ralph later became a captain of Henry I of England's household troops",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -1298,19 +1311,6 @@
       "source_offset": null
     },
     {
-      "name": "the Greek emperor",
-      "raw_mention": "the Greek emperor",
-      "title": "emperor",
-      "epithet": null,
-      "toponym": null,
-      "role": "emperor",
-      "gender": "m",
-      "group": false,
-      "context": "but he was wrong to deny the Greek emperor authority over his principality.",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
       "name": "Robert fitz Godwin",
       "raw_mention": "Robert fitz Godwin",
       "title": null,
@@ -1319,7 +1319,7 @@
       "role": "settler",
       "gender": "m",
       "group": false,
-      "context": "and Robert fitz Godwin seems to have been a disinherited AngloSaxon.",
+      "context": "and Robert fitz Godwin seems to have been a disinherited AngloSaxon",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1332,7 +1332,7 @@
       "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "Another example was provided by Arpin of Bourges, who sold his property and departed",
+      "context": "Another example was provided by Arpin of Bourges, who sold his property and departed for Palestine",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1342,11 +1342,24 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "enemy",
+      "role": "collective",
       "gender": "unknown",
       "group": true,
       "context": "Wounded and captured by the Egyptians in 1102, he eventually returned home",
       "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "the Greek emperor",
+      "raw_mention": "the Greek emperor",
+      "title": "emperor",
+      "epithet": null,
+      "toponym": null,
+      "role": "sovereign",
+      "gender": "m",
+      "group": false,
+      "context": "but he was wrong to deny the Greek emperor authority over his principality",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1390,7 +1403,7 @@
     },
     {
       "name": "Eustace",
-      "raw_mention": "his brother Eustace's lordship",
+      "raw_mention": "his brother Eustace's lordship of Boulogne",
       "title": null,
       "epithet": null,
       "toponym": "Boulogne",
@@ -1446,7 +1459,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Nesle",
-      "role": "knight",
+      "role": "crusader",
       "gender": "m",
       "group": false,
       "context": "Drogo of Nesle had been in Emicho of Leiningen's ill fated company",
@@ -1459,7 +1472,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Biandrate",
-      "role": "settler",
+      "role": "crusader",
       "gender": "m",
       "group": false,
       "context": "settlers from Lombardy   Albert of Biandrate5 and Otto of Altaspata6",
@@ -1472,7 +1485,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Altaspata",
-      "role": "settler",
+      "role": "crusader",
       "gender": "m",
       "group": false,
       "context": "Albert of Biandrate5 and Otto of Altaspata6   and from Lower Lorraine",
@@ -1485,7 +1498,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Brussels",
-      "role": "settler",
+      "role": "crusader",
       "gender": "m",
       "group": false,
       "context": "Flanders: Gotman of Brussels,7 Hugh of St Omer,8 Baldwin of Hemstrut9",
@@ -1498,7 +1511,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Hemstrut",
-      "role": "settler",
+      "role": "crusader",
       "gender": "m",
       "group": false,
       "context": "Hugh of St Omer,8 Baldwin of Hemstrut9 and Ralph of Aalst",
@@ -1511,7 +1524,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Aalst",
-      "role": "settler",
+      "role": "crusader",
       "gender": "m",
       "group": false,
       "context": "Baldwin of Hemstrut9 and Ralph of Aalst",
@@ -1554,7 +1567,7 @@
       "gender": "m",
       "group": false,
       "context": "RHC oc. iii. 563, 568; Baldwin III, 'Historia Nicaena', RHC oc. v. I79",
-      "confidence": 0.7,
+      "confidence": 0.8,
       "source_offset": null
     }
   ],
@@ -1672,6 +1685,14 @@
       }
     },
     {
+      "person": "nations",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "the crusaders",
       "person_group": true,
       "candidates": [],
@@ -1720,7 +1741,7 @@
       "status": "no_match"
     },
     {
-      "person": "certain prophets",
+      "person": "prophets",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2700,14 +2721,6 @@
       "status": "no_match"
     },
     {
-      "person": "the Greek emperor",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Robert fitz Godwin",
       "person_group": false,
       "candidates": [],
@@ -2726,6 +2739,14 @@
     {
       "person": "the Egyptians",
       "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "the Greek emperor",
+      "person_group": false,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -2888,7 +2909,7 @@
     }
   },
   "text_sha256": "92cc17aaccd31d44795d1a77f0c423d97bca6f4dd157c918a698c381361e51dc",
-  "run_at": "2026-12-07T02:35:39.766374+00:00",
+  "run_at": "2026-12-08T02:34:40.349149+00:00",
   "recognition": null,
   "extraction_mode": "gpustack",
   "extraction_engine": {
@@ -2903,18 +2924,19 @@
   },
   "language_hint": null,
   "quality": {
-    "filtered_problem_entities": 10,
+    "filtered_problem_entities": 12,
     "feedback_store": "data/entity_feedback.json",
     "noise": {
-      "extracted_total": 129,
-      "kept": 119,
-      "filtered": 10,
+      "extracted_total": 132,
+      "kept": 120,
+      "filtered": 12,
       "filtered_by_reason": {
         "known_bad_entity": 6,
-        "modern_scholar": 4
+        "modern_scholar": 5,
+        "lowercase_non_name": 1
       },
       "low_confidence_kept": 1,
-      "noise_share": 0.0775
+      "noise_share": 0.0909
     }
   }
 }
