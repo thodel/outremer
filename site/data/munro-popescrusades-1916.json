@@ -16,7 +16,7 @@
       "title": "Pope",
       "epithet": null,
       "toponym": null,
-      "role": "pope",
+      "role": "Pope",
       "gender": "m",
       "group": false,
       "context": "The First Crusade was the work of Pope Urban IL, whose wonderful speech at the Council of Clermont",
@@ -29,7 +29,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Chartres",
-      "role": "chronicler",
+      "role": "Chronicler",
       "gender": "m",
       "group": false,
       "context": "According to Fulk of Chartres, Urban at Clermont used the following words:",
@@ -42,7 +42,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "pope",
+      "role": "Pope",
       "gender": "m",
       "group": false,
       "context": "According to Fulk of Chartres, Urban at Clermont used the following words:",
@@ -55,10 +55,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious figure",
+      "role": "Divine",
       "gender": "m",
       "group": false,
-      "context": "but it is Christ who commands. Moreover, if those who set out thither lose their lives",
+      "context": "it is Christ who commands. Moreover, if those who set out thither lose their lives",
       "confidence": 0.8,
       "source_offset": null
     },
@@ -68,7 +68,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "deity",
+      "role": "Divine",
       "gender": "m",
       "group": false,
       "context": "this I grant through the power of God vested in me.",
@@ -85,7 +85,7 @@
       "gender": "m",
       "group": false,
       "context": "Thomas Fuller, later, put it bluntly, the pope \"got a bag of money by it.\"",
-      "confidence": 0.2,
+      "confidence": 0.3,
       "source_offset": null
     },
     {
@@ -94,7 +94,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "modern scholar",
+      "role": "Modern Scholar",
       "gender": "m",
       "group": false,
       "context": "The most notable exponent of this idea in recent years is M. K?hler, the editor of the Revue",
@@ -107,7 +107,7 @@
       "title": null,
       "epithet": "the Hermit",
       "toponym": null,
-      "role": "preacher",
+      "role": "Preacher",
       "gender": "m",
       "group": false,
       "context": "Peter the Hermit preached right living as well as the Crusade; and, in particular we are told",
@@ -120,7 +120,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Neuilly",
-      "role": "preacher",
+      "role": "Preacher",
       "gender": "m",
       "group": false,
       "context": "Fulk of Neuilly, who claimed that he had given out 200,000 crosses with his own hands,",
@@ -245,6 +245,19 @@
       "source_offset": null
     },
     {
+      "name": "the Children's Crusade",
+      "raw_mention": "the Children's Crusade",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "movement",
+      "gender": "unknown",
+      "group": true,
+      "context": "outburst of religious enthusiasm led to the Children's Crusade, which was to be a missionary",
+      "confidence": 0.4,
+      "source_offset": null
+    },
+    {
       "name": "The Popes",
       "raw_mention": "the Popes",
       "title": "Pope",
@@ -297,19 +310,6 @@
       "source_offset": null
     },
     {
-      "name": "their suzerains",
-      "raw_mention": "their suzerains",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "lord",
-      "gender": "m",
-      "group": true,
-      "context": "circumstances, to mortgage their fiefs without the consent of their suzerains; this was a direct",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
       "name": "the German emperor",
       "raw_mention": "the German emperor",
       "title": "emperor",
@@ -319,7 +319,7 @@
       "gender": "m",
       "group": false,
       "context": "movement in which both the German emperor and the French king participated this usurpation",
-      "confidence": 0.8,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -332,7 +332,7 @@
       "gender": "m",
       "group": false,
       "context": "both the German emperor and the French king participated this usurpation passed without much",
-      "confidence": 0.8,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -357,7 +357,7 @@
       "role": "lender",
       "gender": "unknown",
       "group": true,
-      "context": "property rights provoked less opposition because the creditors were frequently Jews.",
+      "context": "provoked less opposition because the creditors were frequently Jews. As each crusader was under",
       "confidence": 0.5,
       "source_offset": null
     },
@@ -370,7 +370,7 @@
       "role": "ethnic group",
       "gender": "unknown",
       "group": true,
-      "context": "less opposition because the creditors were frequently Jews. As each crusader was under the",
+      "context": "opposition because the creditors were frequently Jews. As each crusader was under the protection",
       "confidence": 0.7,
       "source_offset": null
     },
@@ -380,24 +380,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "warrior",
+      "role": "soldier",
       "gender": "m",
       "group": true,
       "context": "the Popes interfered in case of capture of individual crusaders by their enemies and also to prevent",
       "confidence": 0.6,
-      "source_offset": null
-    },
-    {
-      "name": "their enemies",
-      "raw_mention": "their enemies",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "adversary",
-      "gender": "unknown",
-      "group": true,
-      "context": "capture of individual crusaders by their enemies and also to prevent warfare which would hinder",
-      "confidence": 0.4,
       "source_offset": null
     },
     {
@@ -409,7 +396,7 @@
       "role": "social class",
       "gender": "unknown",
       "group": true,
-      "context": "They even interfered with the amusements of the nobility, repeatedly forbidding tournaments",
+      "context": "They even interfered with the amusements of the nobility, repeatedly forbidding tournaments and",
       "confidence": 0.6,
       "source_offset": null
     },
@@ -419,10 +406,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "tournament participant",
-      "gender": "unknown",
+      "role": "tournament fighter",
+      "gender": "m",
       "group": true,
-      "context": "repeatedly forbidding tournaments and threatening to excommunicate all participants. Other instances",
+      "context": "forbidding tournaments and threatening to excommunicate all participants. Other instances might be cited",
       "confidence": 0.5,
       "source_offset": null
     },
@@ -461,7 +448,7 @@
       "role": "emperor",
       "gender": "m",
       "group": false,
-      "context": "can be illustrated in many ways. Frederic II., in a burst of enthusiasm caused by his",
+      "context": "can be illustrated in many ways. Frederic II., in a burst of enthusiasm caused by his unexpected",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -484,7 +471,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "monarch",
+      "role": "king",
       "gender": "m",
       "group": false,
       "context": "When an energetic pontiff, Gregory IX., was elected, Frederic was obliged to start on his expedition",
@@ -500,7 +487,7 @@
       "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "privileges, spiritual and temporal, which were given to those who went on expeditions against the Moslems",
+      "context": "privileges, spiritual and temporal, which were given to those who went on expeditions against the Moslems.",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -526,14 +513,14 @@
       "role": "pagans",
       "gender": "unknown",
       "group": true,
-      "context": "against heretics like the Albigenses, or against the heathen in the north and northeast of Europe",
+      "context": "against heretics like the Albigenses, or against the heathen in the north and northeast of Europe.",
       "confidence": 0.8,
       "source_offset": null
     },
     {
       "name": "The ruler of Armenia",
       "raw_mention": "The ruler of Armenia",
-      "title": "Ruler",
+      "title": "ruler",
       "epithet": null,
       "toponym": "Armenia",
       "role": "monarch",
@@ -546,13 +533,13 @@
     {
       "name": "St. Louis",
       "raw_mention": "St. Louis",
-      "title": "Saint",
+      "title": "St.",
       "epithet": null,
       "toponym": null,
       "role": "king",
       "gender": "m",
       "group": false,
-      "context": "the heroic St. Louis had been obliged to ransom himself from captivity",
+      "context": "the heroic St. Louis had been obliged to ransom himself from captivity.",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -565,7 +552,7 @@
       "role": "pope",
       "gender": "m",
       "group": false,
-      "context": "For the First Crusade Urban II. had appointed a papal legate, Ademar of Puy",
+      "context": "For the First Crusade Urban II. had appointed a papal legate, Ademar of Puy,",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -578,7 +565,7 @@
       "role": "papal legate",
       "gender": "m",
       "group": false,
-      "context": "For the First Crusade Urban II. had appointed a papal legate, Ademar of Puy, who proved of great assistance",
+      "context": "For the First Crusade Urban II. had appointed a papal legate, Ademar of Puy, who proved of great",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -591,7 +578,7 @@
       "role": "warriors",
       "gender": "unknown",
       "group": true,
-      "context": "he died before the capture of Jerusalem and his loss was keenly felt by the crusaders",
+      "context": "he died before the capture of Jerusalem and his loss was keenly felt by the crusaders.",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -604,7 +591,7 @@
       "role": "legate",
       "gender": "m",
       "group": false,
-      "context": "no one played a prominent part, except Cardinal Pelagius, whose lack of tact, to put it mildly",
+      "context": "no one played a prominent part, except Cardinal Pelagius, whose lack of tact, to put it mildly,",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -630,14 +617,14 @@
       "role": "pope",
       "gender": "m",
       "group": false,
-      "context": "the expedition for which Urban made the plans was successful ; Innocent's orders were not obeyed",
+      "context": "the expedition for which Urban made the plans was successful ; Innocent's orders were not obeyed.",
       "confidence": 0.9,
       "source_offset": null
     },
     {
       "name": "St. Bernard",
       "raw_mention": "St. Bernard",
-      "title": "Saint",
+      "title": "St.",
       "epithet": null,
       "toponym": null,
       "role": "church leader",
@@ -653,10 +640,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "military commanders",
+      "role": "commanders",
       "gender": "unknown",
       "group": true,
-      "context": "When, before its capture in 1099, the leaders gathered to discuss the election of a ruler",
+      "context": "When, before its capture in 1099, the leaders gathered to discuss the election of a ruler,",
       "confidence": 0.6,
       "source_offset": null
     },
@@ -669,8 +656,8 @@
       "role": "faction",
       "gender": "unknown",
       "group": true,
-      "context": "the leaders gathered to discuss the election of a ruler, the Church party in the army protested",
-      "confidence": 0.6,
+      "context": "the leaders gathered to discuss the election of a ruler, the Church party in the army protested,",
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -682,8 +669,8 @@
       "role": "aristocracy",
       "gender": "unknown",
       "group": true,
-      "context": "For the moment the nobles yielded; after the capture of the city they elected Godfrey",
-      "confidence": 0.7,
+      "context": "ought to wear a crown of gold where our Saviour had worn a crown of thorns. For the moment the nobles yielded;",
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -695,7 +682,7 @@
       "role": "ruler",
       "gender": "m",
       "group": false,
-      "context": "after the capture of the city they elected Godfrey, Defender of the Holy Sepulcher",
+      "context": "For the moment the nobles yielded; after the capture of the city they elected Godfrey, Defender of the Holy Sepulcher.",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -760,7 +747,7 @@
       "role": "king",
       "gender": "m",
       "group": false,
-      "context": "in which the Patriarch was clearly subordinate to the King, and the latter was wholly independent of the Pope",
+      "context": "in which the Patriarch was clearly subordinate to the King, and the latter was wholly independent",
       "confidence": 0.8,
       "source_offset": null
     },
@@ -817,7 +804,7 @@
       "source_offset": null
     },
     {
-      "name": "Frederic II",
+      "name": "Frederic IL",
       "raw_mention": "Frederic IL",
       "title": null,
       "epithet": null,
@@ -836,9 +823,9 @@
       "epithet": null,
       "toponym": null,
       "role": "clergy",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
-      "context": "Despite the efforts of the Pope and of the leading churchmen in the Holy Land he made peace",
+      "context": "Despite the efforts of the Pope and of the leading churchmen in the Holy Land",
       "confidence": 0.7,
       "source_offset": null
     },
@@ -888,7 +875,7 @@
       "epithet": null,
       "toponym": null,
       "role": "knights",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "Even the Templars were generally believed to be contaminated by the Mohammedan beliefs",
       "confidence": 0.9,
@@ -901,7 +888,7 @@
       "epithet": null,
       "toponym": null,
       "role": "chroniclers",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "The monastic chroniclers, especially those from the West, are very outspoken about the evil lives",
       "confidence": 0.7,
@@ -953,7 +940,7 @@
       "epithet": null,
       "toponym": null,
       "role": "clergy",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "all teaching in France, Germany and England had been done by the clerics and the crusaders",
       "confidence": 0.7,
@@ -966,7 +953,7 @@
       "epithet": null,
       "toponym": null,
       "role": "chronicler",
-      "gender": "m",
+      "gender": "unknown",
       "group": false,
       "context": "One chronicler of the First Crusade naively expressed his surprise at the bravery of the Turks",
       "confidence": 0.5,
@@ -1018,7 +1005,7 @@
       "epithet": null,
       "toponym": null,
       "role": "preachers",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "Many of the preachers were charged with misappropriation of the funds which they raised",
       "confidence": 0.7,
@@ -1046,7 +1033,7 @@
       "role": "poet",
       "gender": "m",
       "group": false,
-      "context": "As Walter was a partisan of the Hohenstaufens and opposed to the papacy he might be considered",
+      "context": "As Walter was a partisan of the Hohenstaufens and opposed to the papacy",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -1059,7 +1046,7 @@
       "role": "dynasty",
       "gender": "unknown",
       "group": true,
-      "context": "As Walter was a partisan of the Hohenstaufens and opposed to the papacy he might be considered",
+      "context": "As Walter was a partisan of the Hohenstaufens and opposed to the papacy",
       "confidence": 0.8,
       "source_offset": null
     },
@@ -1090,19 +1077,6 @@
       "source_offset": null
     },
     {
-      "name": "the simple people of God",
-      "raw_mention": "the simple people of God",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "laity",
-      "gender": "unknown",
-      "group": true,
-      "context": "By divers wiles the Roman curia strove to take their property from the simple people of God, seeking nothing but their gold and silver.",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
       "name": "the Roman curia",
       "raw_mention": "the Roman curia",
       "title": null,
@@ -1112,6 +1086,19 @@
       "gender": "unknown",
       "group": true,
       "context": "By divers wiles the Roman curia strove to take their property from the simple people of God",
+      "confidence": 0.6,
+      "source_offset": null
+    },
+    {
+      "name": "the simple people of God",
+      "raw_mention": "the simple people of God",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "laity",
+      "gender": "unknown",
+      "group": true,
+      "context": "strove to take their property from the simple people of God, seeking nothing but their gold and silver",
       "confidence": 0.5,
       "source_offset": null
     },
@@ -1121,11 +1108,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "clergy",
+      "role": "religious reformers",
       "gender": "unknown",
       "group": true,
       "context": "All reformers in the Church felt that this wealth had brought corruption in its train",
-      "confidence": 0.6,
+      "confidence": 0.5,
       "source_offset": null
     },
     {
@@ -1138,7 +1125,7 @@
       "gender": "m",
       "group": false,
       "context": "The fall of the Latin Empire of Constantinople led to the return of the Greek patriarch.",
-      "confidence": 0.7,
+      "confidence": 0.6,
       "source_offset": null
     }
   ],
@@ -1352,6 +1339,14 @@
       "status": "no_match"
     },
     {
+      "person": "the Children's Crusade",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "The Popes",
       "person_group": true,
       "candidates": [],
@@ -1377,14 +1372,6 @@
     },
     {
       "person": "vassals",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "their suzerains",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1433,14 +1420,6 @@
     },
     {
       "person": "individual crusaders",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "their enemies",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1554,7 +1533,7 @@
           "score": 1.0,
           "match_type": "exact",
           "evidence": "exact match: 'urban ii' ↔ 'Urban II'",
-          "relevance": 0.4974
+          "relevance": 0.5084
         }
       ],
       "top_candidate": {
@@ -1564,13 +1543,13 @@
         "score": 1.0,
         "match_type": "exact",
         "evidence": "exact match: 'urban ii' ↔ 'Urban II'",
-        "relevance": 0.4974
+        "relevance": 0.5084
       },
       "confidence": 1.0,
       "status": "high",
       "rerank": {
         "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.4974,
+        "top_relevance": 0.5084,
         "min_relevance": 0.25,
         "veto": false
       }
@@ -1760,12 +1739,28 @@
       "status": "no_match"
     },
     {
-      "person": "Frederic II",
+      "person": "Frederic IL",
       "person_group": false,
-      "candidates": [],
+      "candidates": [
+        {
+          "outremer_id": "AUTH:CR192",
+          "outremer_name": "Orderic Vitalis",
+          "type": "person",
+          "score": 0.75,
+          "match_type": "fuzzy",
+          "evidence": "fuzzy match: 'frederic il' ↔ 'Orderic Vitalis'",
+          "relevance": 0.0521
+        }
+      ],
       "top_candidate": null,
       "confidence": 0.0,
-      "status": "no_match"
+      "status": "no_match",
+      "rerank": {
+        "model": "jina-reranker-v2-base-multilingual",
+        "top_relevance": 0.0521,
+        "min_relevance": 0.25,
+        "veto": true
+      }
     },
     {
       "person": "the leading churchmen",
@@ -1928,7 +1923,7 @@
       "status": "no_match"
     },
     {
-      "person": "the simple people of God",
+      "person": "the Roman curia",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1936,7 +1931,7 @@
       "status": "no_match"
     },
     {
-      "person": "the Roman curia",
+      "person": "the simple people of God",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1966,13 +1961,13 @@
     "reranker": {
       "model": "jina-reranker-v2-base-multilingual",
       "min_relevance": 0.25,
-      "checked": 6,
-      "vetoed": 3,
+      "checked": 7,
+      "vetoed": 4,
       "errors": 0
     }
   },
   "text_sha256": "28b5e7f7d267c7053cea13ed28ba90b3c67af1d49c0cc99e70602c4724054560",
-  "run_at": "2026-12-09T02:29:12.275610+00:00",
+  "run_at": "2026-12-10T02:28:33.890696+00:00",
   "recognition": null,
   "extraction_mode": "gpustack",
   "extraction_engine": {
@@ -1987,18 +1982,18 @@
   },
   "language_hint": null,
   "quality": {
-    "filtered_problem_entities": 16,
+    "filtered_problem_entities": 17,
     "feedback_store": "data/entity_feedback.json",
     "noise": {
       "extracted_total": 103,
-      "kept": 87,
-      "filtered": 16,
+      "kept": 86,
+      "filtered": 17,
       "filtered_by_reason": {
-        "known_bad_entity": 14,
+        "known_bad_entity": 15,
         "lowercase_non_name": 2
       },
       "low_confidence_kept": 4,
-      "noise_share": 0.1553
+      "noise_share": 0.165
     }
   }
 }
