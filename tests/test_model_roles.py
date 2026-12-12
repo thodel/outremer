@@ -18,7 +18,7 @@ def test_role_key_beats_legacy_key_beats_default():
     assert config.resolve_model_role("text", env) == ("role-model", "GPUSTACK_MODEL_TEXT")
     assert config.resolve_model_role("text", {"EXTRACTION_MODEL": "legacy-model"}) == (
         "legacy-model", "EXTRACTION_MODEL")
-    assert config.resolve_model_role("text", {}) == ("qwen3.8-27b", "default")
+    assert config.resolve_model_role("text", {}) == ("qwen4-35b-a3b", "default")
     assert config.resolve_model_role("vision", {"QWEN3_VL_MODEL": "v"}) == ("v", "QWEN3_VL_MODEL")
     assert config.resolve_model_role("orchestrator", {}) == ("qwen3.8-27b", "default")
 

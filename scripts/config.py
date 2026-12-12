@@ -7,7 +7,7 @@ Env vars (set in .env.gpustack, git-ignored):
     GPUSTACK_BASE_URL    - defaults to https://gpustack.unibe.ch/v1
     GPUSTACK_API_KEY     - API key for GPUStack authentication
     GPUSTACK_TIMEOUT     - request timeout in seconds (default 120)
-    GPUSTACK_MODEL_TEXT  - TEXT role: person extraction, metadata (default qwen3.8-27b)
+    GPUSTACK_MODEL_TEXT  - TEXT role: person extraction, metadata (default qwen4-35b-a3b)
     GPUSTACK_MODEL_VISION - VISION role: recognition of scanned pages (default qwen3.8-27b)
     GPUSTACK_MODEL_ORCHESTRATOR - ORCH role: orchestration (default qwen3.8-27b)
     EXTRACTION_MODEL / QWEN3_VL_MODEL / ORCHESTRATOR_MODEL
@@ -88,7 +88,7 @@ ATR_HTTP_TIMEOUT = float(_get("ATR_HTTP_TIMEOUT", "300"))
 # states its mapping instead of implying it.
 MODEL_ROLES: dict[str, tuple[str, str, str]] = {
     # role: (role key, legacy key, default)
-    "text": ("GPUSTACK_MODEL_TEXT", "EXTRACTION_MODEL", "qwen3.8-27b"),
+    "text": ("GPUSTACK_MODEL_TEXT", "EXTRACTION_MODEL", "qwen4-35b-a3b"),
     "vision": ("GPUSTACK_MODEL_VISION", "QWEN3_VL_MODEL", "qwen3.8-27b"),
     "orchestrator": ("GPUSTACK_MODEL_ORCHESTRATOR", "ORCHESTRATOR_MODEL", "qwen3.8-27b"),
 }
