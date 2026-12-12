@@ -340,27 +340,22 @@ def _save_entity_feedback(path: str | None, data: dict[str, Any]) -> None:
     p.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
 
 
-def _feedback_terms_for_prompt(data: dict[str, Any], min_auto_count: int = 2) -> list[str]:
+def _feedback_terms_for_prompt(data: dict[str, Any]) -> list[str]:
+    """Names a human blocked: told to the model and filtered from its output.
+
+    ``auto_flagged`` is diagnostics and never blocks. The heuristics behind it
+    judge one mention in its context (a footnote, a citation); blocking the
+    *name* from then on removed the same person from running text in every
+    document. Until 12.12.2026 two flags were enough, and 62 names were
+    blocked that way, among them Albert of Aachen, Fulcher of Chartres and
+    William of Tyre. Noise is still filtered, per mention, by _problem_reason.
+    """
     terms: list[str] = []
     allow_norms = {_normalise(str(x)) for x in (data.get("allow_terms") or []) if str(x).strip()}
     for x in data.get("blocked_terms") or []:
         label = str(x).strip()
         if label and _normalise(label) not in allow_norms:
             terms.append(label)
-
-    auto = data.get("auto_flagged") or {}
-    if isinstance(auto, dict):
-        ranked: list[tuple[int, str]] = []
-        for _, entry in auto.items():
-            if not isinstance(entry, dict):
-                continue
-            count = int(entry.get("count") or 0)
-            label = str(entry.get("name") or "").strip()
-            if count >= min_auto_count and label and _normalise(label) not in allow_norms:
-                ranked.append((count, label))
-        for _, label in sorted(ranked, reverse=True):
-            if label not in terms:
-                terms.append(label)
     return terms[:120]
 
 
@@ -390,7 +385,9 @@ def _record_problem_entities(
     run_tally: dict[str, dict[str, Any]] = {}
     for item in flagged:
         norm = item.get("norm")
-        if not norm:
+        # A hit on the block list is the block list's own echo, not evidence:
+        # recording it overwrote the reason the name was first flagged for.
+        if not norm or item.get("reason") == "known_bad_entity":
             continue
         t = run_tally.setdefault(
             norm,

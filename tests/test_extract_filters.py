@@ -1,4 +1,8 @@
-from extract_persons import _feedback_terms_for_prompt, _filter_and_reweight_persons
+from extract_persons import (
+    _feedback_terms_for_prompt,
+    _filter_and_reweight_persons,
+    _record_problem_entities,
+)
 
 
 def _person(name, *, context="", confidence=0.8, group=False, title=None):
@@ -59,7 +63,7 @@ def test_post_medieval_multiple_strong_signals_hard_filter():
 
 # ── _record_problem_entities idempotency (nightly-churn fix) ────────────────
 
-def _flag(name, *, reason="known_bad_entity", source="doc-a", context="ctx"):
+def _flag(name, *, reason="modern_scholar", source="doc-a", context="ctx"):
     return {
         "name": name,
         "norm": name.lower(),
@@ -70,27 +74,23 @@ def _flag(name, *, reason="known_bad_entity", source="doc-a", context="ctx"):
 
 
 def test_record_problem_entities_idempotent_across_runs():
-    from extract_persons import _record_problem_entities
-
     store = {"auto_flagged": {}}
     flagged = [_flag("According"), _flag("According")]
     _record_problem_entities(store, flagged)
     entry = store["auto_flagged"]["according"]
     assert entry["count"] == 2
-    assert entry["reasons"] == {"known_bad_entity": 2}
+    assert entry["reasons"] == {"modern_scholar": 2}
     first_seen = entry["last_seen"]
 
     # Re-processing the same document must not inflate anything
     _record_problem_entities(store, flagged)
     entry = store["auto_flagged"]["according"]
     assert entry["count"] == 2
-    assert entry["reasons"] == {"known_bad_entity": 2}
+    assert entry["reasons"] == {"modern_scholar": 2}
     assert entry["last_seen"] == first_seen
 
 
 def test_record_problem_entities_sums_across_sources():
-    from extract_persons import _record_problem_entities
-
     store = {"auto_flagged": {}}
     _record_problem_entities(store, [_flag("According", source="doc-a")])
     _record_problem_entities(store, [_flag("According", source="doc-b")])
@@ -108,8 +108,6 @@ def test_record_problem_entities_sums_across_sources():
 
 
 def test_record_problem_entities_migrates_legacy_inflated_entry():
-    from extract_persons import _record_problem_entities
-
     store = {
         "auto_flagged": {
             "according": {
@@ -125,5 +123,31 @@ def test_record_problem_entities_migrates_legacy_inflated_entry():
     _record_problem_entities(store, [_flag("According", source="doc-a")])
     entry = store["auto_flagged"]["according"]
     assert entry["count"] == 1
-    assert entry["reasons"] == {"known_bad_entity": 1}
+    assert entry["reasons"] == {"modern_scholar": 1}
     assert entry["last_seen"] != "2026-07-01T00:00:00+00:00"
+
+
+def test_auto_flags_never_block_a_name():
+    """Flagged in two footnotes, then named in running text: he must survive."""
+    store = {"blocked_terms": [], "allow_terms": [], "auto_flagged": {}}
+    _record_problem_entities(store, [
+        {"name": "Fulcher of Chartres", "norm": "fulcher of chartres",
+         "reason": "modern_scholar", "source_id": "a.pdf"},
+    ] * 5)
+    assert store["auto_flagged"]["fulcher of chartres"]["count"] == 5
+    terms = _feedback_terms_for_prompt(store)
+    assert terms == []
+    kept, flagged = _filter_and_reweight_persons(
+        [{"name": "Fulcher of Chartres", "confidence": 0.9,
+          "context": "Fulcher of Chartres accompanied Baldwin to Edessa"}],
+        blocked_terms=terms,
+    )
+    assert [p["name"] for p in kept] == ["Fulcher of Chartres"] and flagged == []
+
+
+def test_a_blocked_name_does_not_feed_the_auto_list():
+    store = {"auto_flagged": {}}
+    _record_problem_entities(store, [
+        {"name": "See", "norm": "see", "reason": "known_bad_entity", "source_id": "a.pdf"},
+    ])
+    assert store["auto_flagged"] == {}
