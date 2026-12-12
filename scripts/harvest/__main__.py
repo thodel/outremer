@@ -19,7 +19,14 @@ import logging
 import sys
 from urllib.error import HTTPError
 
-from scripts.harvest.core import Fetcher, HarvestError, Snapshot, harvest_dir, load_config, write_records
+from scripts.harvest.core import (
+    Fetcher,
+    HarvestError,
+    Snapshot,
+    harvest_dir,
+    load_config,
+    write_records,
+)
 from scripts.harvest.sources import SOURCES, Syriaca
 from scripts.source_registry import SourcePolicyError, require_operation
 
