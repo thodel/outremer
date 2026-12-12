@@ -16,6 +16,12 @@ mkdir -p "$LOGDIR"
 exec 9>"$HOME/outremer/.nightly.lock"
 flock -n 9 || { echo "another run is active; skipping"; exit 0; }
 
+# However this run ends, say so where the healthcheck looks. Under `set -e` a
+# failed pull, install, preflight or pipeline stops before the gate, and then
+# gate-latest.json and status.json still hold the last good night's "pass".
+STEP=pull
+trap 'rc=$?; echo "$(date -Is) exit=$rc step=$STEP" > "$LOGDIR/nightly-exit"' EXIT
+
 cd "$WORK"
 # --autostash: a previous aborted run leaves regenerated pipeline output in
 # the tree, and a plain rebase then refuses to start — which turns one
@@ -28,6 +34,7 @@ if [ -f "$LOGDIR/nightly.log" ] && [ "$(wc -c < "$LOGDIR/nightly.log")" -gt 5242
 fi
 find "$LOGDIR" -maxdepth 1 -name "full-run-*.log" -mtime +14 -delete 2>/dev/null || true
 
+STEP=install
 set -a; . "$ENVFILE"; set +a
 VENV="$WORK/.venv/bin"
 "$VENV/pip" install -q -r requirements.lock.txt
@@ -37,6 +44,7 @@ VENV="$WORK/.venv/bin"
 # (2026-10-15: `import mcp` had resolved to a stray directory, not a package).
 "$VENV/pip" install -q "mcp>=2.0.0,<3"
 
+STEP=review-import
 # 0) Adjudications (M13.3, #179): carry new review-API events into
 #    data/decisions.json and rebuild the gold fixtures from them, so a decision
 #    made in the Explorer counts in tonight's harness and is published as a
@@ -52,23 +60,27 @@ else
   echo "::warning::review import failed — adjudications stay as they were (see review-import-latest.log)"
 fi
 
+STEP=preflight
 # 1) Capability preflight: GPUStack up, configured models actually exist.
 "$VENV/python" scripts/release_control.py preflight \
   --config "$ETC/live-capabilities.json" \
   --output "$LOGDIR/preflight-latest.json"
 
+STEP=pipeline
 # 2) The pipeline itself — under the air-gap guard (M17.3): every outbound
 #    connection except GPUStack, the ATR gateway and the MCP base host is
 #    refused inside the process, so a new outbound dependency fails here,
 #    before the gate, and publishes nothing.
 "$VENV/python" scripts/run_pipeline.py --llm-metadata --airgap
 
+STEP=gate
 # 3) Provenance gate: refuse to publish anything the model did not produce.
 "$VENV/python" scripts/release_control.py gate \
   --report data/staging/run_report.json \
   --output "$LOGDIR/gate-latest.json" \
   --expected-model "${GPUSTACK_MODEL_TEXT:-$EXTRACTION_MODEL}"
 
+STEP=status-and-mirror
 # 4) Evaluation history (informational — never blocks publishing).
 "$VENV/python" -m evaluation.harness --live \
   --append-history data/staging/eval_history.jsonl || true
@@ -105,6 +117,7 @@ else
   echo "note: $PUBLIC_SITE not writable — public site not refreshed"
 fi
 
+STEP=publish
 # 5) Publish. decisions.json and the fixtures ride in the same commit as the
 #    run they first counted in (M13.3): the diff is the audit trail.
 git add site/index.json site/data site/bib site/evidence bib \
@@ -117,3 +130,4 @@ else
   git pull --rebase origin main
   git push origin main
 fi
+STEP=done

@@ -2,8 +2,9 @@
 # Morning healthcheck for the outremer nightly (#115). Cron: 08:00.
 #
 # Checks, in order of "did anything at all happen" to "was it any good":
-#   1. nightly.log was written within the last 30h
-#   2. the provenance gate passed
+#   1. the nightly ended within the last 20h, with exit 0 (nightly-exit, written
+#      by nightly.sh however it ends)
+#   2. the provenance gate passed, and its verdict is from that same window
 #   3. the published status file agrees (0 fallback chunks)
 #   4. weekly: scanned-page recognition still reads the hi-res fixture
 #   5. the MCP server (Epic 22) answers, locally and through nginx, and serves
@@ -15,9 +16,18 @@ set -u
 LOGDIR="$HOME/outremer/logs"
 FAILS=""
 
-if [ ! -f "$LOGDIR/nightly.log" ] || [ -n "$(find "$LOGDIR/nightly.log" -mmin +1800)" ]; then
-  FAILS="$FAILS nightly.log-missing-or-stale;"
+# 20h, not 30h: at 08:00 the night before last ended 28h ago, and a 30h window
+# accepted its files as last night's.
+MAX_AGE_MIN=1200
+stale() { [ ! -f "$1" ] || [ -n "$(find "$1" -mmin +$MAX_AGE_MIN)" ]; }
+
+EXITFILE="$LOGDIR/nightly-exit"
+if stale "$EXITFILE"; then
+  FAILS="$FAILS nightly-exit-missing-or-stale;"
+elif ! grep -q " exit=0 " "$EXITFILE"; then
+  FAILS="$FAILS nightly-failed($(cut -d' ' -f2- "$EXITFILE"));"
 fi
+stale "$LOGDIR/gate-latest.json" && FAILS="$FAILS gate-verdict-stale;"
 GATE=$(python3 -c "import json;print(json.load(open('$LOGDIR/gate-latest.json')).get('status','?'))" 2>/dev/null || echo unreadable)
 [ "$GATE" = "pass" ] || FAILS="$FAILS gate=$GATE;"
 FB=$(python3 -c "import json;print((json.load(open('$HOME/outremer/work/site/data/status.json')).get('run') or {}).get('fallback_chunks'))" 2>/dev/null || echo unreadable)
