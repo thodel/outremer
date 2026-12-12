@@ -7,7 +7,7 @@ A proof-of-concept pipeline for AI-assisted prosopography of the medieval Levant
 
 > **Produktion:** <https://tei.dh.unibe.ch/outremer/> — läuft seit 2026-08-29
 > auf `tei.dh.unibe.ch` im Uni-Netz. Die Extraktion nutzt dort GPUStack
-> (`qwen3.8-27b`); ein Provenance-Gate verhindert, dass heuristischer
+> (`qwen4-35b-a3b` seit 12.12.2026); ein Provenance-Gate verhindert, dass heuristischer
 > Fallback-Output publiziert wird. Laufstatus maschinenlesbar unter
 > [`data/status.json`](https://tei.dh.unibe.ch/outremer/data/status.json).
 > Die GitHub-Pages-Ausgabe bleibt als offline gebaute Kopie bestehen.
@@ -100,7 +100,7 @@ nothing else is ever contacted:
 
 | Setting | Host on tei | Purpose |
 |---|---|---|
-| `GPUSTACK_BASE_URL` | `gpustack.unibe.ch` | LLM extraction and recognition of scanned pages (qwen3.8-27b) |
+| `GPUSTACK_BASE_URL` | `gpustack.unibe.ch` | LLM extraction (qwen4-35b-a3b) and recognition of scanned pages (qwen3.8-27b) |
 | `ATR_GATEWAY_URL` | the ATR gateway (idhefix) | ATR recognition engines (kraken, TrOCR), when configured |
 | `MCP_BASE_URL` | `tei.dh.unibe.ch` | MCP federation candidates (M21.3), when configured and enabled |
 
@@ -144,7 +144,7 @@ ATR_HTTP_TIMEOUT=300
 # when a role key is unset. The run report and status.json record which key
 # supplied each role.
 # NB: qwen3-30b-a3b-instruct no longer exists on the stack (checked 2026-08-29)
-GPUSTACK_MODEL_TEXT=qwen3.8-27b
+GPUSTACK_MODEL_TEXT=qwen4-35b-a3b
 GPUSTACK_MODEL_VISION=qwen3.8-27b
 GPUSTACK_MODEL_ORCHESTRATOR=qwen3.8-27b
 # NB: minimax-m2.7 is no longer on the stack either (checked 2026-11-19)
