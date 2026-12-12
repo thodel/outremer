@@ -481,6 +481,276 @@
       "sustainability": "published monograph",
       "provenance_granularity": "person entry",
       "benchmark_use": "a scholar may transcribe names and dates into data/audits/benchmarks/ (template there); the list is counted against the authority file and cited as the source of the check; no text is reproduced and nothing is ingested into records"
+    },
+    {
+      "id": "fordham",
+      "name": "Independent Crusaders Before 1187 Dataset",
+      "scope": "Crusaders outside the numbered crusades, 1101–1187",
+      "custodian": "Center for Medieval Studies, Fordham University",
+      "contact": "https://independentcrusadersproject.ace.fordham.edu/",
+      "source_type": "research_dataset",
+      "access": {
+        "mechanism": "Zenodo download",
+        "authentication": "none",
+        "robots": "not applicable to Zenodo download",
+        "rate_limit": "Zenodo API limits apply"
+      },
+      "licensing": {
+        "application_code": "not used",
+        "data_content": "CC BY 4.0",
+        "third_party_fields": "entries quote and cite secondary literature; cite it, do not reproduce it at length",
+        "attribution": "Independent Crusaders Project, Fordham University, doi:10.5281/zenodo.12796392, CC BY 4.0"
+      },
+      "decision": "open-integrable",
+      "permitted_operations": [
+        "snapshot",
+        "transform",
+        "reconcile",
+        "canonical-export",
+        "public-export"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.5281/zenodo.12796392"
+      ],
+      "checked_at": "2026-12-12",
+      "reviewer": "claude (licence read on the live page; confirmation by editor-th pending)",
+      "stable_identifiers": "item number within the dataset only",
+      "formats": [
+        "XLSX"
+      ],
+      "update_cadence": "single release of 2024-07-22",
+      "snapshot": {
+        "location": "$OUTREMER_HARVEST_DIR/fordham",
+        "checksum": "manifest.json per snapshot"
+      },
+      "mapping_version": "harvest-v1",
+      "sustainability": "Zenodo deposit",
+      "provenance_granularity": "person row with bibliography and primary source"
+    },
+    {
+      "id": "princeton-geniza",
+      "name": "Princeton Geniza Project datasets",
+      "scope": "Documents, people and places of the Cairo Geniza, mostly 10th–13th c.",
+      "custodian": "Princeton Geniza Lab",
+      "contact": "https://geniza.princeton.edu/",
+      "source_type": "research_dataset",
+      "access": {
+        "mechanism": "Zenodo download",
+        "authentication": "none",
+        "robots": "not applicable to Zenodo download",
+        "rate_limit": "Zenodo API limits apply"
+      },
+      "licensing": {
+        "application_code": "not used",
+        "data_content": "CC BY-NC 4.0",
+        "third_party_fields": "descriptions quote editions and translations; images are not part of the dataset",
+        "attribution": "Princeton Geniza Project datasets v1.3, doi:10.5281/zenodo.24723829, CC BY-NC 4.0"
+      },
+      "decision": "open-integrable",
+      "permitted_operations": [
+        "snapshot",
+        "transform",
+        "reconcile"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.5281/zenodo.24723829",
+        "https://github.com/princetongenizalab/pgp-metadata"
+      ],
+      "checked_at": "2026-12-12",
+      "reviewer": "claude (licence read on the live page; confirmation by editor-th pending)",
+      "stable_identifiers": "PGPID; person and place URLs",
+      "formats": [
+        "CSV"
+      ],
+      "update_cadence": "nightly in Git, versioned on Zenodo",
+      "snapshot": {
+        "location": "$OUTREMER_HARVEST_DIR/princeton-geniza",
+        "checksum": "manifest.json per snapshot"
+      },
+      "mapping_version": "harvest-v1",
+      "sustainability": "institutional project, versioned deposits",
+      "provenance_granularity": "document, person or place row"
+    },
+    {
+      "id": "releven",
+      "name": "RELEVEN",
+      "scope": "People and places of the short 11th century (c. 1030–1095), including PBW data",
+      "custodian": "University of Vienna / ACDH-CH, Austrian Academy of Sciences",
+      "contact": "https://www.r11.eu/en/contact",
+      "source_type": "scholarly_database",
+      "access": {
+        "mechanism": "documented REST API, list endpoints only",
+        "authentication": "none",
+        "robots": "www.r11.eu forbids all crawling; the API host has no robots.txt. Only the API is used",
+        "rate_limit": "none stated; about 15 s per page of 100, so one request at a time"
+      },
+      "licensing": {
+        "application_code": "not used",
+        "data_content": "CC BY 4.0",
+        "third_party_fields": "PBW identifiers and labels are republished by RELEVEN; the PBW site itself is not accessed",
+        "attribution": "RELEVEN, https://www.r11.eu/, CC BY 4.0"
+      },
+      "decision": "open-integrable",
+      "permitted_operations": [
+        "snapshot",
+        "transform",
+        "reconcile",
+        "canonical-export",
+        "public-export"
+      ],
+      "evidence_urls": [
+        "https://www.r11.eu/en/imprint",
+        "https://releven-backend.acdh-dev.oeaw.ac.at/docs"
+      ],
+      "checked_at": "2026-12-12",
+      "reviewer": "claude (licence read on the live page; confirmation by editor-th pending)",
+      "stable_identifiers": "r11.eu resource URIs; PBW and VIAF identifiers",
+      "formats": [
+        "JSON"
+      ],
+      "update_cadence": "unknown",
+      "snapshot": {
+        "location": "$OUTREMER_HARVEST_DIR/releven",
+        "checksum": "manifest.json per snapshot"
+      },
+      "mapping_version": "harvest-v1",
+      "sustainability": "API runs on a development host and may move",
+      "provenance_granularity": "entity; assertions only in the detail endpoints, which are not harvested"
+    },
+    {
+      "id": "openiti",
+      "name": "OpenITI release metadata",
+      "scope": "Authors and works of the premodern Islamicate corpus, dated by the author's death",
+      "custodian": "OpenITI / KITAB",
+      "contact": "https://github.com/OpenITI/RELEASE",
+      "source_type": "research_dataset",
+      "access": {
+        "mechanism": "Zenodo download",
+        "authentication": "none",
+        "robots": "not applicable to Zenodo download",
+        "rate_limit": "Zenodo API limits apply"
+      },
+      "licensing": {
+        "application_code": "not used",
+        "data_content": "CC BY-NC-SA 4.0",
+        "third_party_fields": "texts stem from several digital libraries; only the metadata is fetched",
+        "attribution": "OpenITI, release 2025.1.9, doi:10.5281/zenodo.17767721, CC BY-NC-SA 4.0"
+      },
+      "decision": "open-integrable",
+      "permitted_operations": [
+        "snapshot",
+        "transform",
+        "reconcile"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.5281/zenodo.17767721"
+      ],
+      "checked_at": "2026-12-12",
+      "reviewer": "claude (licence read on the live page; confirmation by editor-th pending)",
+      "stable_identifiers": "author and work URIs; Wikidata P13870 for authors",
+      "formats": [
+        "TSV"
+      ],
+      "update_cadence": "about yearly",
+      "snapshot": {
+        "location": "$OUTREMER_HARVEST_DIR/openiti",
+        "checksum": "manifest.json per snapshot"
+      },
+      "mapping_version": "harvest-v1",
+      "sustainability": "versioned deposits",
+      "provenance_granularity": "text version"
+    },
+    {
+      "id": "himme",
+      "name": "Historical Index of the Medieval Middle East",
+      "scope": "Persons and places named in sources on the medieval Middle East, 600–1550",
+      "custodian": "Thomas A. Carlson, Oklahoma State University",
+      "contact": "http://www.thomasacarlson.com/contact.html",
+      "source_type": "scholarly_index",
+      "access": {
+        "mechanism": "browse pages and one TEI file per record",
+        "authentication": "none",
+        "robots": "no robots.txt (404)",
+        "rate_limit": "none stated; one request every two seconds"
+      },
+      "licensing": {
+        "application_code": "not used",
+        "data_content": "CC BY 3.0",
+        "third_party_fields": "none declared in the records checked",
+        "attribution": "HIMME: Historical Index of the Medieval Middle East, ed. Thomas A. Carlson, CC BY 3.0"
+      },
+      "decision": "open-integrable",
+      "permitted_operations": [
+        "snapshot",
+        "transform",
+        "reconcile",
+        "canonical-export",
+        "public-export"
+      ],
+      "evidence_urls": [
+        "https://medievalmideast.org/",
+        "https://medievalmideast.org/person/12137.xml"
+      ],
+      "checked_at": "2026-12-12",
+      "reviewer": "claude (licence read on the live page; confirmation by editor-th pending)",
+      "stable_identifiers": "numeric person and place URIs",
+      "formats": [
+        "HTML",
+        "TEI XML"
+      ],
+      "update_cadence": "last announced change 2022-03",
+      "snapshot": {
+        "location": "$OUTREMER_HARVEST_DIR/himme",
+        "checksum": "manifest.json per snapshot"
+      },
+      "mapping_version": "harvest-v1",
+      "sustainability": "project website without a bulk export",
+      "provenance_granularity": "reference to a passage in a source"
+    },
+    {
+      "id": "althurayya",
+      "name": "al-Ṯurayyā Gazetteer",
+      "scope": "Places of the Islamic world, 9th–10th c., after Cornu's atlas",
+      "custodian": "Masoumeh Seydi and Maxim Romanov",
+      "contact": "https://github.com/althurayya/althurayya.github.io",
+      "source_type": "gazetteer",
+      "access": {
+        "mechanism": "Git repository file at a pinned commit",
+        "authentication": "none",
+        "robots": "not applicable to Git file",
+        "rate_limit": "GitHub limits apply"
+      },
+      "licensing": {
+        "application_code": "Apache-2.0",
+        "data_content": "CC BY 4.0",
+        "third_party_fields": "references to Arabic geographies and EI2 are pointers only and are not mapped",
+        "attribution": "al-Ṯurayyā Gazetteer Project, https://github.com/althurayya/althurayya.github.io, CC BY 4.0"
+      },
+      "decision": "open-integrable",
+      "permitted_operations": [
+        "snapshot",
+        "transform",
+        "reconcile",
+        "canonical-export",
+        "public-export"
+      ],
+      "evidence_urls": [
+        "https://github.com/althurayya/althurayya.github.io/blob/master/DATA-LICENSE.md"
+      ],
+      "checked_at": "2026-12-12",
+      "reviewer": "claude (licence read on the live page; confirmation by editor-th pending)",
+      "stable_identifiers": "Cornu URIs within the project",
+      "formats": [
+        "GeoJSON"
+      ],
+      "update_cadence": "Git history",
+      "snapshot": {
+        "location": "$OUTREMER_HARVEST_DIR/althurayya",
+        "checksum": "manifest.json per snapshot"
+      },
+      "mapping_version": "harvest-v1",
+      "sustainability": "public repository",
+      "provenance_granularity": "place"
     }
   ]
 }
