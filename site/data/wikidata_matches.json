@@ -997,30 +997,12 @@
     },
     "saviour": {
       "person": "Saviour",
-      "candidates": [
-        {
-          "qid": "Q100457204",
-          "label": "Saviour Victor Adjibolosoo",
-          "description": "researcher",
-          "url": "https://www.wikidata.org/wiki/Q100457204",
-          "score": 0.3
-        },
-        {
-          "qid": "Q109368124",
-          "label": "Saviour Chibiya",
-          "description": "Zambian banker and corporate executive",
-          "url": "https://www.wikidata.org/wiki/Q109368124",
-          "score": 0.3
-        },
-        {
-          "qid": "Q113251576",
-          "label": "Saviour Tui",
-          "description": "Samoa netball international",
-          "url": "https://www.wikidata.org/wiki/Q113251576",
-          "score": 0.3
-        }
-      ],
-      "queried_at": "2026-02-22T20:51:59.757848"
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:07.814185+00:00"
     },
     "defender of": {
       "person": "Defender of",
@@ -1783,23 +1765,33 @@
     },
     "gregory ix": {
       "person": "Gregory IX",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
       "candidates": [
         {
           "qid": "Q124831",
           "label": "Gregory IX",
           "description": "pope of the Catholic Church from 1227 to 1241",
           "url": "https://www.wikidata.org/wiki/Q124831",
-          "score": 0.9
+          "score": 1.0,
+          "birth_year": 1170,
+          "death_year": 1241,
+          "matched": "Gregory IX"
         },
         {
           "qid": "Q3118466",
           "label": "Gregory IX of Cilicia",
           "description": "Catholicoi of Cilicia",
           "url": "https://www.wikidata.org/wiki/Q3118466",
-          "score": 0.3
+          "score": 0.85,
+          "birth_year": null,
+          "death_year": 1446,
+          "matched": "Gregory IX of Cilicia"
         }
       ],
-      "queried_at": "2026-02-24T21:08:38.738077"
+      "queried_at": "2026-12-13T02:18:07.775508+00:00"
     },
     "godfrey, defender of the holy sepulcher": {
       "person": "Godfrey, Defender of the Holy Sepulcher",
@@ -1904,9 +1896,44 @@
       "queried_at": "2026-02-28T13:23:04.248970"
     },
     "ruler of armenia": {
-      "person": "ruler of Armenia",
-      "candidates": [],
-      "queried_at": "2026-03-07T20:47:45.524329"
+      "person": "Ruler of Armenia",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 5,
+      "candidates": [
+        {
+          "qid": "Q112130624",
+          "label": "Lady K’awiil Ek'",
+          "description": "Maya ruler of Coba",
+          "url": "https://www.wikidata.org/wiki/Q112130624",
+          "score": 0.65,
+          "birth_year": 617,
+          "death_year": 682,
+          "matched": "Ruler B"
+        },
+        {
+          "qid": "Q123762412",
+          "label": "Lady K'awiil Yopaat",
+          "description": "ajaw of Tonina",
+          "url": "https://www.wikidata.org/wiki/Q123762412",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 774,
+          "matched": "Ruler 7"
+        },
+        {
+          "qid": "Q17180891",
+          "label": "Ruler 3",
+          "description": "Ajaw of Copán",
+          "url": "https://www.wikidata.org/wiki/Q17180891",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 465,
+          "matched": "Ruler 3"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.813428+00:00"
     },
     "turk": {
       "person": "Turk",
@@ -2937,6 +2964,85 @@
         }
       ],
       "queried_at": "2026-10-17T03:38:06.381771+00:00"
+    },
+    "emperor at constantinople": {
+      "person": "Emperor at Constantinople",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q294425",
+          "label": "Alexander",
+          "description": "Byzantine emperor from 912 to 913",
+          "url": "https://www.wikidata.org/wiki/Q294425",
+          "score": 0.65,
+          "birth_year": 872,
+          "death_year": 913,
+          "matched": "Alexander, Emperor of Constantinople"
+        },
+        {
+          "qid": "Q60199",
+          "label": "Theophilos",
+          "description": "Byzantine emperor from 829 to 842",
+          "url": "https://www.wikidata.org/wiki/Q60199",
+          "score": 0.65,
+          "birth_year": 813,
+          "death_year": 842,
+          "matched": "Emperor of Constantinople Theophilos"
+        },
+        {
+          "qid": "Q269235",
+          "label": "Henry of Flanders",
+          "description": "Emperor of Constantinople",
+          "url": "https://www.wikidata.org/wiki/Q269235",
+          "score": 0.62,
+          "birth_year": 1174,
+          "death_year": 1216,
+          "matched": "Henri de Flandre, Emperor of Constantinople"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.711301+00:00"
+    },
+    "the pope": {
+      "person": "the Pope",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:07.769958+00:00"
+    },
+    "eugene iii": {
+      "person": "Eugene III",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q167610",
+          "label": "Eugene III",
+          "description": "pope of the Catholic Church from 1145 to 1153",
+          "url": "https://www.wikidata.org/wiki/Q167610",
+          "score": 1.0,
+          "birth_year": 1200,
+          "death_year": 1153,
+          "matched": "Eugène III"
+        },
+        {
+          "qid": "Q596910",
+          "label": "Eugenius III of Toledo",
+          "description": "Spanish priest",
+          "url": "https://www.wikidata.org/wiki/Q596910",
+          "score": 0.85,
+          "birth_year": null,
+          "death_year": 657,
+          "matched": "Eugène III de Tolède"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.773951+00:00"
     }
   },
   "rileysmith-motivesearliestcrusaders-1983": {
@@ -3362,23 +3468,12 @@
     },
     "god": {
       "person": "God",
-      "candidates": [
-        {
-          "qid": "Q874868",
-          "label": "Godfried Schalcken",
-          "description": "painter from the Northern Netherlands (1643–1706)",
-          "url": "https://www.wikidata.org/wiki/Q874868",
-          "score": 0.3
-        },
-        {
-          "qid": "Q302",
-          "label": "Jesus Christ",
-          "description": "central figure of Christianity (6 or 4 BC – AD 30 or 33)",
-          "url": "https://www.wikidata.org/wiki/Q302",
-          "score": 0.0
-        }
-      ],
-      "queried_at": "2026-02-22T20:52:44.670164"
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:07.815587+00:00"
     },
     "lord jesus": {
       "person": "Lord Jesus",
@@ -3617,16 +3712,23 @@
     },
     "raymond of aguilers": {
       "person": "Raymond of Aguilers",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
       "candidates": [
         {
           "qid": "Q4273",
           "label": "Raymond of Aguilers",
           "description": "chronicler of the First Crusade",
           "url": "https://www.wikidata.org/wiki/Q4273",
-          "score": 0.9
+          "score": 1.0,
+          "birth_year": 1100,
+          "death_year": 1200,
+          "matched": "Raymond of Aguilers"
         }
       ],
-      "queried_at": "2026-02-22T20:53:02.290903"
+      "queried_at": "2026-12-13T02:18:08.010852+00:00"
     },
     "paris": {
       "person": "Paris",
@@ -9479,16 +9581,43 @@
     },
     "peter tudebode": {
       "person": "Peter Tudebode",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 21,
       "candidates": [
         {
-          "qid": "Q3387185",
-          "label": "Peter Tudebode",
-          "description": "Poitevin priest and historian",
-          "url": "https://www.wikidata.org/wiki/Q3387185",
-          "score": 0.9
+          "qid": "Q108452514",
+          "label": "Péter",
+          "description": "catholic bishop",
+          "url": "https://www.wikidata.org/wiki/Q108452514",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 1307,
+          "matched": "Péter"
+        },
+        {
+          "qid": "Q115812383",
+          "label": "Peter of Limoges",
+          "description": "archbishop of Caesarea",
+          "url": "https://www.wikidata.org/wiki/Q115812383",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 1237,
+          "matched": "Peter"
+        },
+        {
+          "qid": "Q123560444",
+          "label": "Pishoi",
+          "description": "hermit, saint and eponym of the Red Monastery = Monastery of al-Anba Bishoi near Sohag, Egypt",
+          "url": "https://www.wikidata.org/wiki/Q123560444",
+          "score": 0.65,
+          "birth_year": 400,
+          "death_year": 500,
+          "matched": "Peter"
         }
       ],
-      "queried_at": "2026-02-22T21:17:00.345857"
+      "queried_at": "2026-12-13T02:18:08.004255+00:00"
     },
     "r. somerville": {
       "person": "R. Somerville",
@@ -10062,8 +10191,43 @@
     },
     "greek emperor": {
       "person": "Greek emperor",
-      "candidates": [],
-      "queried_at": "2026-02-22T21:17:25.894173"
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 120,
+      "candidates": [
+        {
+          "qid": "Q1071587",
+          "label": "Yuwen Tai",
+          "description": "Northern Wei general",
+          "url": "https://www.wikidata.org/wiki/Q1071587",
+          "score": 0.6,
+          "birth_year": 505,
+          "death_year": 556,
+          "matched": "Emperor Wen"
+        },
+        {
+          "qid": "Q1071631",
+          "label": "Tuoba Yulü",
+          "description": "Prince of the Tuoba, King of Dai state (316-321)",
+          "url": "https://www.wikidata.org/wiki/Q1071631",
+          "score": 0.6,
+          "birth_year": 250,
+          "death_year": 321,
+          "matched": "Emperor Pingwen"
+        },
+        {
+          "qid": "Q1079634",
+          "label": "Prince Sawara",
+          "description": "son of emperor Kōnin; brother of emperor Kammu",
+          "url": "https://www.wikidata.org/wiki/Q1079634",
+          "score": 0.6,
+          "birth_year": 750,
+          "death_year": 785,
+          "matched": "Emperor Sudō"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:08.049012+00:00"
     },
     "raymond i v": {
       "person": "Raymond I V",
@@ -14632,6 +14796,325 @@
         }
       ],
       "queried_at": "2026-10-17T03:38:06.935818+00:00"
+    },
+    "first king of jerusalem": {
+      "person": "first king of Jerusalem",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q159575",
+          "label": "Hugh Capet of France",
+          "description": "King of the Franks",
+          "url": "https://www.wikidata.org/wiki/Q159575",
+          "score": 0.65,
+          "birth_year": 940,
+          "death_year": 996,
+          "matched": "first King of the Franks"
+        },
+        {
+          "qid": "Q312904",
+          "label": "Fulk, King of Jerusalem",
+          "description": "Count of Anjou (r. 1109-1129) and the King of Jerusalem (r.1131-1143)",
+          "url": "https://www.wikidata.org/wiki/Q312904",
+          "score": 0.65,
+          "birth_year": 1092,
+          "death_year": 1143,
+          "matched": "Fulk, King of Jerusalem"
+        },
+        {
+          "qid": "Q1039538",
+          "label": "Shi Zhi",
+          "description": "Government Minister of Eastern Wu",
+          "url": "https://www.wikidata.org/wiki/Q1039538",
+          "score": 0.575,
+          "birth_year": null,
+          "death_year": 226,
+          "matched": "King Sĩ"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.899755+00:00"
+    },
+    "herimannus": {
+      "person": "Herimannus",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q16641658",
+          "label": "Hepidannus",
+          "description": "hagiograaf",
+          "url": "https://www.wikidata.org/wiki/Q16641658",
+          "score": 1.0,
+          "birth_year": 1034,
+          "death_year": 1076,
+          "matched": "Herimannus"
+        },
+        {
+          "qid": "Q3134187",
+          "label": "Hermann",
+          "description": "bishop of Metz",
+          "url": "https://www.wikidata.org/wiki/Q3134187",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1090,
+          "matched": "Herimannus Metensis"
+        },
+        {
+          "qid": "Q5964326",
+          "label": "Hériman of Tournai",
+          "description": "French chronicler",
+          "url": "https://www.wikidata.org/wiki/Q5964326",
+          "score": 0.6,
+          "birth_year": 1095,
+          "death_year": 1147,
+          "matched": "Herimannus Tornacensis"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.902111+00:00"
+    },
+    "godfrey": {
+      "person": "Godfrey",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 6,
+      "candidates": [
+        {
+          "qid": "Q16199037",
+          "label": "Godfrey of Bath",
+          "description": "Bishop of Bath",
+          "url": "https://www.wikidata.org/wiki/Q16199037",
+          "score": 1.0,
+          "birth_year": null,
+          "death_year": 1135,
+          "matched": "Godfrey"
+        },
+        {
+          "qid": "Q2041170",
+          "label": "Guðrøðr Magnússon",
+          "description": "13th-century Manx rebel",
+          "url": "https://www.wikidata.org/wiki/Q2041170",
+          "score": 1.0,
+          "birth_year": null,
+          "death_year": 1275,
+          "matched": "Godfrey"
+        },
+        {
+          "qid": "Q2718796",
+          "label": "Godred Crovan",
+          "description": "King of Dublin and the Isles",
+          "url": "https://www.wikidata.org/wiki/Q2718796",
+          "score": 1.0,
+          "birth_year": 1050,
+          "death_year": 1095,
+          "matched": "Godfrey"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.915151+00:00"
+    },
+    "alberic of troisfontaines": {
+      "person": "Alberic of TroisFontaines",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q126491018",
+          "label": "Albéric",
+          "description": "évêque de Langres",
+          "url": "https://www.wikidata.org/wiki/Q126491018",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 838,
+          "matched": "Albéric"
+        },
+        {
+          "qid": "Q2479390",
+          "label": "Alberic of Ostia",
+          "description": "Catholic cardinal",
+          "url": "https://www.wikidata.org/wiki/Q2479390",
+          "score": 0.65,
+          "birth_year": 1080,
+          "death_year": 1148,
+          "matched": "Albéric"
+        },
+        {
+          "qid": "Q104530528",
+          "label": "Albéric de Braine",
+          "description": "abbot of Saint-Médard at Soissons upon his death in 1206",
+          "url": "https://www.wikidata.org/wiki/Q104530528",
+          "score": 0.6,
+          "birth_year": 1200,
+          "death_year": 1206,
+          "matched": "Albéric de Braine"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.929197+00:00"
+    },
+    "henry of huntingdon": {
+      "person": "Henry of Huntingdon",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q1235472",
+          "label": "Henry of Huntingdon",
+          "description": "English historian",
+          "url": "https://www.wikidata.org/wiki/Q1235472",
+          "score": 1.0,
+          "birth_year": 1080,
+          "death_year": 1160,
+          "matched": "Henry of Huntingdon"
+        },
+        {
+          "qid": "Q719846",
+          "label": "Henry of Scotland",
+          "description": "Scottish prince (1114–1152)",
+          "url": "https://www.wikidata.org/wiki/Q719846",
+          "score": 0.85,
+          "birth_year": 1114,
+          "death_year": 1152,
+          "matched": "Henry d'Huntingdon"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:08.006653+00:00"
+    },
+    "gilo": {
+      "person": "Gilo",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:08.009019+00:00"
+    },
+    "winrich from flanders": {
+      "person": "Winrich from Flanders",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q22694645",
+          "label": "Winrich",
+          "description": "Zisterzienserabt",
+          "url": "https://www.wikidata.org/wiki/Q22694645",
+          "score": 0.6,
+          "birth_year": 1250,
+          "death_year": 1290,
+          "matched": "Winrich"
+        },
+        {
+          "qid": "Q1378708",
+          "label": "Eustace of Flanders",
+          "description": "Flemish nobleman",
+          "url": "https://www.wikidata.org/wiki/Q1378708",
+          "score": 0.575,
+          "birth_year": 1200,
+          "death_year": 1216,
+          "matched": "Eustace of Flanders"
+        },
+        {
+          "qid": "Q18748299",
+          "label": "Jeanne of Flanders",
+          "description": "(est. 1277 - 1333)",
+          "url": "https://www.wikidata.org/wiki/Q18748299",
+          "score": 0.575,
+          "birth_year": 1250,
+          "death_year": 1333,
+          "matched": "Jeanne of Flanders"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:08.026095+00:00"
+    },
+    "william of malmesbury": {
+      "person": "William of Malmesbury",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q345524",
+          "label": "William of Malmesbury",
+          "description": "English monk and chronicler (c.1095 – c.1143)",
+          "url": "https://www.wikidata.org/wiki/Q345524",
+          "score": 1.0,
+          "birth_year": 1095,
+          "death_year": 1143,
+          "matched": "William of Malmesbury"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:08.029305+00:00"
+    },
+    "walter the chancellor": {
+      "person": "Walter the Chancellor",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q1835050",
+          "label": "Walter the Chancellor",
+          "description": "12th-century French or Norman crusader and author",
+          "url": "https://www.wikidata.org/wiki/Q1835050",
+          "score": 1.0,
+          "birth_year": 1100,
+          "death_year": 1119,
+          "matched": "Walter the Chancellor"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:08.031940+00:00"
+    },
+    "castellan of ramle": {
+      "person": "castellan of Ramle",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q75402987",
+          "label": "Guillaume III, Castellan of St. Omer",
+          "description": "Peerage person ID=120025",
+          "url": "https://www.wikidata.org/wiki/Q75402987",
+          "score": 0.56,
+          "birth_year": null,
+          "death_year": 1175,
+          "matched": "Guillaume III, Castellan of St. Omer"
+        },
+        {
+          "qid": "Q110548777",
+          "label": "riddar Jöns Nilsson, castellan of Akershus",
+          "description": "- 1441",
+          "url": "https://www.wikidata.org/wiki/Q110548777",
+          "score": 0.55,
+          "birth_year": 1380,
+          "death_year": 1440,
+          "matched": "riddar Jöns Nilsson, castellan of Akershus"
+        },
+        {
+          "qid": "Q76299342",
+          "label": "Peder Strangesen",
+          "description": "Peerage person ID=672114",
+          "url": "https://www.wikidata.org/wiki/Q76299342",
+          "score": 0.55,
+          "birth_year": 1170,
+          "death_year": 1241,
+          "matched": "Peder Strangesen [Ulfeldt], Castellan of Kalundborg"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:08.060474+00:00"
     }
   },
   "hamblin-muslimperspectivesmilitary-2001": {
@@ -26074,16 +26557,463 @@
         }
       ],
       "queried_at": "2026-12-04T02:37:20.329696+00:00"
+    },
+    "muhammad's uncle": {
+      "person": "Muhammad's uncle",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 5,
+      "candidates": [
+        {
+          "qid": "Q16202005",
+          "label": "Muhammad",
+          "description": "bavand dynasty ruler (1249–1271)",
+          "url": "https://www.wikidata.org/wiki/Q16202005",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 1271,
+          "matched": "Muhammad"
+        },
+        {
+          "qid": "Q2639607",
+          "label": "Muhammad of Khorasan",
+          "description": "the fifth and last Amir of Tahirid Emirate (862–873)",
+          "url": "https://www.wikidata.org/wiki/Q2639607",
+          "score": 0.65,
+          "birth_year": 840,
+          "death_year": 910,
+          "matched": "Muhammad"
+        },
+        {
+          "qid": "Q5964503",
+          "label": "Muhammad Khan (Ilkhan)",
+          "description": "Claimant to the throne of the Ilkhanate",
+          "url": "https://www.wikidata.org/wiki/Q5964503",
+          "score": 0.65,
+          "birth_year": 1350,
+          "death_year": 1339,
+          "matched": "Muhammad"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.147325+00:00"
+    },
+    "muhammad's nephew": {
+      "person": "Muhammad's nephew",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 5,
+      "candidates": [
+        {
+          "qid": "Q16202005",
+          "label": "Muhammad",
+          "description": "bavand dynasty ruler (1249–1271)",
+          "url": "https://www.wikidata.org/wiki/Q16202005",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 1271,
+          "matched": "Muhammad"
+        },
+        {
+          "qid": "Q2639607",
+          "label": "Muhammad of Khorasan",
+          "description": "the fifth and last Amir of Tahirid Emirate (862–873)",
+          "url": "https://www.wikidata.org/wiki/Q2639607",
+          "score": 0.65,
+          "birth_year": 840,
+          "death_year": 910,
+          "matched": "Muhammad"
+        },
+        {
+          "qid": "Q5964503",
+          "label": "Muhammad Khan (Ilkhan)",
+          "description": "Claimant to the throne of the Ilkhanate",
+          "url": "https://www.wikidata.org/wiki/Q5964503",
+          "score": 0.65,
+          "birth_year": 1350,
+          "death_year": 1339,
+          "matched": "Muhammad"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.170067+00:00"
+    },
+    "frankish emigrant": {
+      "person": "Frankish emigrant",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:07.175053+00:00"
+    },
+    "frankish stranger": {
+      "person": "Frankish stranger",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:07.176657+00:00"
+    },
+    "pilgrim from the west": {
+      "person": "pilgrim from the West",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 3,
+      "candidates": [
+        {
+          "qid": "Q1681221",
+          "label": "Pilgrim",
+          "description": "bishop of Olomouc",
+          "url": "https://www.wikidata.org/wiki/Q1681221",
+          "score": 0.6,
+          "birth_year": 1200,
+          "death_year": 1184,
+          "matched": "Pilgrim"
+        },
+        {
+          "qid": "Q3898935",
+          "label": "Pellegrino II of Aquileia",
+          "description": "Italian priest",
+          "url": "https://www.wikidata.org/wiki/Q3898935",
+          "score": 0.6,
+          "birth_year": 1140,
+          "death_year": 1204,
+          "matched": "Pilgrim"
+        },
+        {
+          "qid": "Q510332",
+          "label": "Pilgrim",
+          "description": "bishop of Cologne",
+          "url": "https://www.wikidata.org/wiki/Q510332",
+          "score": 0.6,
+          "birth_year": 1000,
+          "death_year": 1036,
+          "matched": "Pilgrim"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.282671+00:00"
+    },
+    "influential muslim prisoner": {
+      "person": "influential Muslim prisoner",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q140124",
+          "label": "Muslim ibn al-Ḥajjāj",
+          "description": "Islamic hadith scholar (821–875)",
+          "url": "https://www.wikidata.org/wiki/Q140124",
+          "score": 0.6,
+          "birth_year": 821,
+          "death_year": 875,
+          "matched": "Muslim"
+        },
+        {
+          "qid": "Q12240263",
+          "label": "Muhammad ibn Muslim ibn Aqil",
+          "description": "",
+          "url": "https://www.wikidata.org/wiki/Q12240263",
+          "score": 0.575,
+          "birth_year": null,
+          "death_year": 680,
+          "matched": "Muhammad ibn Muslim"
+        },
+        {
+          "qid": "Q12242996",
+          "label": "Muslim ibn Uqba",
+          "description": "Umayyad Caliphate general (died 683)",
+          "url": "https://www.wikidata.org/wiki/Q12242996",
+          "score": 0.575,
+          "birth_year": 622,
+          "death_year": 683,
+          "matched": "Muslim ibn Uqba"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.300210+00:00"
+    },
+    "deputy in damascus": {
+      "person": "deputy in Damascus",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 53,
+      "candidates": [
+        {
+          "qid": "Q101210411",
+          "label": "Caesarius of Damascus",
+          "description": "martyr et saint chrétien",
+          "url": "https://www.wikidata.org/wiki/Q101210411",
+          "score": 0.575,
+          "birth_year": null,
+          "death_year": 700,
+          "matched": "Caesarius of Damascus"
+        },
+        {
+          "qid": "Q11061157",
+          "label": "Taira no Shigeko",
+          "description": "court lady of Japanese emperor Go-Shirakawa",
+          "url": "https://www.wikidata.org/wiki/Q11061157",
+          "score": 0.575,
+          "birth_year": 1142,
+          "death_year": 1176,
+          "matched": "Kenshunmon-in"
+        },
+        {
+          "qid": "Q11090462",
+          "label": "Akiko-naishinnō",
+          "description": "daughter of emperor Toba",
+          "url": "https://www.wikidata.org/wiki/Q11090462",
+          "score": 0.575,
+          "birth_year": 1137,
+          "death_year": 1211,
+          "matched": "Hachijō-in"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.461042+00:00"
+    },
+    "joseph booth": {
+      "person": "Joseph Booth",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 23,
+      "candidates": [
+        {
+          "qid": "Q111605486",
+          "label": "Thomas Booth",
+          "description": "Abbot of St Mary's, York",
+          "url": "https://www.wikidata.org/wiki/Q111605486",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1485,
+          "matched": "Thomas Booth"
+        },
+        {
+          "qid": "Q15979118",
+          "label": "John Booth",
+          "description": "Bishop of Exeter",
+          "url": "https://www.wikidata.org/wiki/Q15979118",
+          "score": 0.6,
+          "birth_year": 1401,
+          "death_year": 1478,
+          "matched": "John Booth"
+        },
+        {
+          "qid": "Q1788580",
+          "label": "Lawrence Booth",
+          "description": "Lord Privy Seal; Lord Chancellor; Bishop of Durham; Archbishop of York",
+          "url": "https://www.wikidata.org/wiki/Q1788580",
+          "score": 0.6,
+          "birth_year": 1420,
+          "death_year": 1480,
+          "matched": "Laurentius Booth"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.477456+00:00"
+    },
+    "reba booth": {
+      "person": "Reba Booth",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 21,
+      "candidates": [
+        {
+          "qid": "Q111605486",
+          "label": "Thomas Booth",
+          "description": "Abbot of St Mary's, York",
+          "url": "https://www.wikidata.org/wiki/Q111605486",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1485,
+          "matched": "Thomas Booth"
+        },
+        {
+          "qid": "Q15979118",
+          "label": "John Booth",
+          "description": "Bishop of Exeter",
+          "url": "https://www.wikidata.org/wiki/Q15979118",
+          "score": 0.6,
+          "birth_year": 1401,
+          "death_year": 1478,
+          "matched": "John Booth"
+        },
+        {
+          "qid": "Q1788580",
+          "label": "Lawrence Booth",
+          "description": "Lord Privy Seal; Lord Chancellor; Bishop of Durham; Archbishop of York",
+          "url": "https://www.wikidata.org/wiki/Q1788580",
+          "score": 0.6,
+          "birth_year": 1420,
+          "death_year": 1480,
+          "matched": "Laurentius Booth"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.483352+00:00"
+    },
+    "sultan isma'il of damascus": {
+      "person": "Sultan Isma'il of Damascus",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 57,
+      "candidates": [
+        {
+          "qid": "Q101210411",
+          "label": "Caesarius of Damascus",
+          "description": "martyr et saint chrétien",
+          "url": "https://www.wikidata.org/wiki/Q101210411",
+          "score": 0.575,
+          "birth_year": null,
+          "death_year": 700,
+          "matched": "Caesarius of Damascus"
+        },
+        {
+          "qid": "Q1037555",
+          "label": "Sultan Mahmud",
+          "description": "Khan of the Western Chagatai Khanate",
+          "url": "https://www.wikidata.org/wiki/Q1037555",
+          "score": 0.575,
+          "birth_year": 1350,
+          "death_year": 1403,
+          "matched": "Sultan Mahmud"
+        },
+        {
+          "qid": "Q109486184",
+          "label": "Bolat sultan",
+          "description": "Chinggisid, sultan from the White Horde",
+          "url": "https://www.wikidata.org/wiki/Q109486184",
+          "score": 0.575,
+          "birth_year": null,
+          "death_year": 1455,
+          "matched": "Bolat sultan"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.546996+00:00"
+    },
+    "sultan al salih of egypt": {
+      "person": "Sultan al Salih of Egypt",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q336471",
+          "label": "Qutuz",
+          "description": "3rd Sultan of the Egyptian Mamluk Sultanate (r. 1259–1260)",
+          "url": "https://www.wikidata.org/wiki/Q336471",
+          "score": 0.7,
+          "birth_year": 1300,
+          "death_year": 1260,
+          "matched": "Sultan of Egypt"
+        },
+        {
+          "qid": "Q558305",
+          "label": "Baibars II",
+          "description": "Egyptian Mamluk sultan from 1309 to 1310",
+          "url": "https://www.wikidata.org/wiki/Q558305",
+          "score": 0.7,
+          "birth_year": null,
+          "death_year": 1310,
+          "matched": "Sultan of Egypt"
+        },
+        {
+          "qid": "Q288580",
+          "label": "al-Mansur Muhammad",
+          "description": "Mamluk Sultan of Egypt 1361-1363",
+          "url": "https://www.wikidata.org/wiki/Q288580",
+          "score": 0.62,
+          "birth_year": 1340,
+          "death_year": 1398,
+          "matched": "Al-Mansur Muhammad, Sultan of Egypt"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.582033+00:00"
+    },
+    "god": {
+      "person": "God",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-13T02:18:07.584485+00:00"
+    },
+    "sultan (unnamed, regarding templars)": {
+      "person": "Sultan (unnamed, regarding Templars)",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 44,
+      "candidates": [
+        {
+          "qid": "Q1037555",
+          "label": "Sultan Mahmud",
+          "description": "Khan of the Western Chagatai Khanate",
+          "url": "https://www.wikidata.org/wiki/Q1037555",
+          "score": 0.56,
+          "birth_year": 1350,
+          "death_year": 1403,
+          "matched": "Sultan Mahmud"
+        },
+        {
+          "qid": "Q109486184",
+          "label": "Bolat sultan",
+          "description": "Chinggisid, sultan from the White Horde",
+          "url": "https://www.wikidata.org/wiki/Q109486184",
+          "score": 0.56,
+          "birth_year": null,
+          "death_year": 1455,
+          "matched": "Bolat sultan"
+        },
+        {
+          "qid": "Q11955217",
+          "label": "Xah Budah Sultan",
+          "description": "",
+          "url": "https://www.wikidata.org/wiki/Q11955217",
+          "score": 0.56,
+          "birth_year": 1432,
+          "death_year": 1460,
+          "matched": "Budaq sultan"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.598097+00:00"
+    },
+    "al ashraf sha'ban": {
+      "person": "al Ashraf Sha'ban",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q286592",
+          "label": "Al-Ashraf Sha'ban",
+          "description": "Sultan of Egypt  (~1353–1377)",
+          "url": "https://www.wikidata.org/wiki/Q286592",
+          "score": 1.0,
+          "birth_year": 1350,
+          "death_year": 1377,
+          "matched": "Al-Ashraf Sha'ban"
+        }
+      ],
+      "queried_at": "2026-12-13T02:18:07.601794+00:00"
     }
   },
   "status": {
     "source": "wikidata_pre1500_snapshot",
     "snapshot": "2026-10-02T22:51:17+00:00",
-    "resolved": 0,
-    "cached": 191,
-    "re_resolved": 0,
-    "from_an_older_resolver": 722,
+    "resolved": 34,
+    "cached": 177,
+    "re_resolved": 7,
+    "from_an_older_resolver": 715,
     "refresh": "stale",
-    "ran_at": "2026-12-12T02:35:54.220888+00:00"
+    "ran_at": "2026-12-13T02:18:08.060838+00:00"
   }
 }

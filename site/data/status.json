@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12T02:35:54.774869+00:00",
+  "generated_at": "2026-12-13T02:18:08.626843+00:00",
   "run": {
-    "run_at": "2026-12-12T02:35:54.275808+00:00",
+    "run_at": "2026-12-13T02:18:08.093910+00:00",
     "docs_total": 3,
     "docs_failed": 0,
-    "total_persons": 362,
+    "total_persons": 402,
     "llm_provider": "gpustack",
-    "extraction_model": "qwen3.8-27b",
+    "extraction_model": "qwen4-35b-a3b",
     "models": {
       "text": {
-        "model": "qwen3.8-27b",
+        "model": "qwen4-35b-a3b",
         "source": "EXTRACTION_MODEL"
       },
       "vision": {
@@ -26,23 +26,23 @@
       "gpustack": 3
     },
     "fallback_chunks": 0,
-    "noise_share": 0.1171
+    "noise_share": 0.1047
   },
   "gate": {
     "status": "pass",
     "errors": []
   },
   "evaluation": {
-    "run_at": "2026-12-12T02:35:54.738286+00:00",
-    "combined_agreement": 0.9080459770114943,
+    "run_at": "2026-12-13T02:18:08.588585+00:00",
+    "combined_agreement": 0.9310344827586207,
     "segments": {
       "linking": {
         "pairs": 71,
-        "good": 67,
+        "good": 69,
         "accepts": 14,
         "rejects": 57,
         "null": 0.8028,
-        "lift": 0.1408
+        "lift": 0.169
       },
       "wikidata": {
         "pairs": 16,
