@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T02:18:01.071458+00:00",
+  "generated_at": "2026-12-15T02:18:13.820431+00:00",
   "run": {
-    "run_at": "2026-12-14T02:18:00.558037+00:00",
+    "run_at": "2026-12-15T02:18:13.293832+00:00",
     "docs_total": 3,
     "docs_failed": 0,
-    "total_persons": 372,
+    "total_persons": 420,
     "llm_provider": "gpustack",
     "extraction_model": "qwen4-35b-a3b",
     "models": {
@@ -26,23 +26,23 @@
       "gpustack": 3
     },
     "fallback_chunks": 0,
-    "noise_share": 0.0769
+    "noise_share": 0.0968
   },
   "gate": {
     "status": "pass",
     "errors": []
   },
   "evaluation": {
-    "run_at": "2026-12-14T02:18:01.036054+00:00",
-    "combined_agreement": 0.9425287356321839,
+    "run_at": "2026-12-15T02:18:13.783111+00:00",
+    "combined_agreement": 0.9310344827586207,
     "segments": {
       "linking": {
         "pairs": 71,
-        "good": 70,
+        "good": 69,
         "accepts": 14,
         "rejects": 57,
         "null": 0.8028,
-        "lift": 0.1831
+        "lift": 0.169
       },
       "wikidata": {
         "pairs": 16,
