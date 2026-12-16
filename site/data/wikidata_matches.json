@@ -15495,6 +15495,15 @@
         }
       ],
       "queried_at": "2026-12-15T02:18:13.178630+00:00"
+    },
+    "crusaders (disguised)": {
+      "person": "crusaders (disguised)",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-16T02:17:59.563969+00:00"
     }
   },
   "hamblin-muslimperspectivesmilitary-2001": {
@@ -16731,8 +16740,43 @@
     },
     "frank": {
       "person": "Frank",
-      "candidates": [],
-      "queried_at": "2026-06-06T05:50:32.871956"
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 19,
+      "candidates": [
+        {
+          "qid": "Q104472973",
+          "label": "Frances Frank",
+          "description": "(1351-1422)",
+          "url": "https://www.wikidata.org/wiki/Q104472973",
+          "score": 0.6,
+          "birth_year": 1351,
+          "death_year": 1422,
+          "matched": "Frances Frank"
+        },
+        {
+          "qid": "Q106575214",
+          "label": "Frank XII. von Cronberg",
+          "description": "hessischer Ritter",
+          "url": "https://www.wikidata.org/wiki/Q106575214",
+          "score": 0.6,
+          "birth_year": 1397,
+          "death_year": 1461,
+          "matched": "Frank XII. von Cronberg"
+        },
+        {
+          "qid": "Q106824719",
+          "label": "Frank VIII. von Cronberg",
+          "description": "hessischer Ritter und Geldverleiher",
+          "url": "https://www.wikidata.org/wiki/Q106824719",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1378,
+          "matched": "Frank VIII. von Cronberg"
+        }
+      ],
+      "queried_at": "2026-12-16T02:17:59.557916+00:00"
     },
     "usamah": {
       "person": "Usamah",
@@ -27762,16 +27806,56 @@
       "fits": 0,
       "candidates": [],
       "queried_at": "2026-12-15T02:18:13.039310+00:00"
+    },
+    "egyptian mamluk sultan baybars": {
+      "person": "Egyptian Mamluk sultan Baybars",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q558305",
+          "label": "Baibars II",
+          "description": "Egyptian Mamluk sultan from 1309 to 1310",
+          "url": "https://www.wikidata.org/wiki/Q558305",
+          "score": 0.62,
+          "birth_year": null,
+          "death_year": 1310,
+          "matched": "Sultan Baybars al-Jashankir"
+        },
+        {
+          "qid": "Q192960",
+          "label": "Baibars",
+          "description": "4th Sultan of Egypt from 1260 to 1277",
+          "url": "https://www.wikidata.org/wiki/Q192960",
+          "score": 0.575,
+          "birth_year": 1223,
+          "death_year": 1277,
+          "matched": "Baybars"
+        },
+        {
+          "qid": "Q1037555",
+          "label": "Sultan Mahmud",
+          "description": "Khan of the Western Chagatai Khanate",
+          "url": "https://www.wikidata.org/wiki/Q1037555",
+          "score": 0.56,
+          "birth_year": 1350,
+          "death_year": 1403,
+          "matched": "Sultan Mahmud"
+        }
+      ],
+      "queried_at": "2026-12-16T02:17:59.434906+00:00"
     }
   },
   "status": {
     "source": "wikidata_pre1500_snapshot",
     "snapshot": "2026-10-02T22:51:17+00:00",
-    "resolved": 15,
-    "cached": 200,
-    "re_resolved": 2,
-    "from_an_older_resolver": 713,
+    "resolved": 3,
+    "cached": 190,
+    "re_resolved": 1,
+    "from_an_older_resolver": 712,
     "refresh": "stale",
-    "ran_at": "2026-12-15T02:18:13.258958+00:00"
+    "ran_at": "2026-12-16T02:17:59.564678+00:00"
   }
 }

@@ -16,7 +16,7 @@
       "title": "Pope",
       "epithet": null,
       "toponym": null,
-      "role": "pope, initiator of the First Crusade",
+      "role": "pope",
       "gender": "m",
       "group": false,
       "context": "The First Crusade was the work of Pope Urban IL, whose wonderful speech at the Council of Clermont led thousands to take the cross.",
@@ -38,28 +38,15 @@
     },
     {
       "name": "Urban",
-      "raw_mention": "Urban",
+      "raw_mention": "Urban's",
       "title": "Pope",
       "epithet": null,
       "toponym": null,
       "role": "pope",
       "gender": "m",
       "group": false,
-      "context": "According to Fulk of Chartres, Urban at Clermont used the following words",
+      "context": "Possibly this idea was due to Urban's speech at Clermont, for William of Malmesbury reports that the Pope said",
       "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "the Popes",
-      "raw_mention": "the Popes",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "papacy, crusade promoters",
-      "gender": "unknown",
-      "group": true,
-      "context": "From that time the Popes always felt that the crusades were peculiarly their task and under their inspiration",
-      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -68,7 +55,7 @@
       "title": null,
       "epithet": "the Hermit",
       "toponym": null,
-      "role": "preacher, crusader leader",
+      "role": "preacher",
       "gender": "m",
       "group": false,
       "context": "Peter the Hermit preached right living as well as the Crusade; and, in particular we are told by one of those who had seen him",
@@ -89,16 +76,16 @@
       "source_offset": null
     },
     {
-      "name": "the Emperor at Constantinople",
-      "raw_mention": "the Emperor at Constantinople",
-      "title": "Emperor",
+      "name": "the Popes",
+      "raw_mention": "the Popes",
+      "title": null,
       "epithet": null,
-      "toponym": "Constantinople",
-      "role": "Byzantine emperor, requester of crusader aid",
+      "toponym": null,
+      "role": "pope",
       "gender": "m",
-      "group": false,
-      "context": "Others have thought that Urban was moved by the appeal for aid from the Emperor at Constantinople",
-      "confidence": 0.75,
+      "group": true,
+      "context": "From that time the Popes always felt that the crusades were peculiarly their task and under their inspiration",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -107,24 +94,24 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Byzantine Greeks, religious group",
+      "role": "ethnic group",
       "gender": "unknown",
       "group": true,
       "context": "First, to reduce the Grecians into subjection to himself, with their three patriarchs of Jerusalem, Antioch, and Constantinople",
-      "confidence": 0.8,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
-      "name": "the heathen",
-      "raw_mention": "the heathen",
-      "title": null,
+      "name": "the Emperor at Constantinople",
+      "raw_mention": "the Emperor at Constantinople",
+      "title": "Emperor",
       "epithet": null,
-      "toponym": null,
-      "role": "non Christians, enemies in crusading context",
-      "gender": "unknown",
-      "group": true,
-      "context": "if those who set out thither lose their lives on the journey, by land or sea, or in fighting against the heathen",
-      "confidence": 0.7,
+      "toponym": "Constantinople",
+      "role": "emperor",
+      "gender": "m",
+      "group": false,
+      "context": "Others have thought that Urban was moved by the appeal for aid from the Emperor at Constantinople",
+      "confidence": 0.6,
       "source_offset": null
     },
     {
@@ -133,11 +120,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "crusade preachers",
+      "role": "preacher",
       "gender": "unknown",
       "group": true,
       "context": "Some of the preachers had many qualities of the modern evangelist: a biting wit, a ready tongue, a keen sense of humor",
-      "confidence": 0.75,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -146,24 +133,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "crusaders who took the cross",
+      "role": "crusader",
       "gender": "unknown",
       "group": true,
       "context": "whose wonderful speech at the Council of Clermont led thousands to take the cross",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
-      "name": "the prostitutes",
-      "raw_mention": "the prostitutes",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "reformed women",
-      "gender": "f",
-      "group": true,
-      "context": "he led the prostitutes back to their husbands and added to their dowries from his own resources",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "source_offset": null
     },
     {
@@ -202,7 +176,7 @@
       "gender": "unknown",
       "group": true,
       "context": "When the crowd pressed too closely upon him he would lay about him vigorously with his staff",
-      "confidence": 0.55,
+      "confidence": 0.5,
       "source_offset": null
     },
     {
@@ -228,7 +202,7 @@
       "gender": "m",
       "group": false,
       "context": "Caesar of Heisterbach tells of the marvelous effect of Bernard of Clairvaux's sermons",
-      "confidence": 0.9,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -271,16 +245,42 @@
       "source_offset": null
     },
     {
-      "name": "the Church",
-      "raw_mention": "the Church",
+      "name": "the Children's Crusade",
+      "raw_mention": "the Children's Crusade",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "institution",
+      "role": "crusade (collective)",
       "gender": "unknown",
       "group": true,
+      "context": "a most striking outburst of religious enthusiasm led to the Children's Crusade, which was to be a missionary movement",
+      "confidence": 0.65,
+      "source_offset": null
+    },
+    {
+      "name": "the Pope",
+      "raw_mention": "the Pope",
+      "title": "Pope",
+      "epithet": null,
+      "toponym": null,
+      "role": "pope",
+      "gender": "m",
+      "group": false,
       "context": "the Church, and especially the Pope, were allowed through these privileges to encroach upon the sphere of the temporal authorities",
-      "confidence": 0.55,
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "all crusaders",
+      "raw_mention": "All crusaders",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "crusader",
+      "gender": "unknown",
+      "group": true,
+      "context": "All crusaders were given the protection of the ecclesiastical courts",
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -292,7 +292,7 @@
       "role": "pope",
       "gender": "m",
       "group": false,
-      "context": "In his privilege for the Second Crusade Eugene III. gave vassals who took the Cross",
+      "context": "In his privilege for the Second Crusade Eugene III. gave vassals who took the Cross, the right",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -301,12 +301,12 @@
       "raw_mention": "the German emperor",
       "title": "Emperor",
       "epithet": null,
-      "toponym": null,
+      "toponym": "German",
       "role": "emperor",
       "gender": "m",
       "group": false,
       "context": "a movement in which both the German emperor and the French king participated",
-      "confidence": 0.65,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -314,12 +314,12 @@
       "raw_mention": "the French king",
       "title": "King",
       "epithet": null,
-      "toponym": null,
+      "toponym": "French",
       "role": "king",
       "gender": "m",
       "group": false,
       "context": "a movement in which both the German emperor and the French king participated",
-      "confidence": 0.65,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -341,24 +341,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "creditors, ethnic/religious group",
+      "role": "creditors (collective)",
       "gender": "unknown",
       "group": true,
       "context": "This encroachment upon property rights provoked less opposition because the creditors were frequently Jews.",
-      "confidence": 0.7,
-      "source_offset": null
-    },
-    {
-      "name": "the crusaders",
-      "raw_mention": "the crusaders",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "crusader",
-      "gender": "unknown",
-      "group": true,
-      "context": "had been so weakened by the attacks of the crusaders that it could not much longer be",
-      "confidence": 0.85,
+      "confidence": 0.65,
       "source_offset": null
     },
     {
@@ -367,7 +354,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "nobles",
+      "role": "nobility (collective)",
       "gender": "unknown",
       "group": true,
       "context": "They even interfered with the amusements of the nobility, repeatedly forbidding tournaments",
@@ -406,7 +393,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "clergy",
+      "role": "clergy (collective)",
       "gender": "unknown",
       "group": true,
       "context": "control over those who were not members of the clergy",
@@ -501,7 +488,7 @@
       "gender": "m",
       "group": false,
       "context": "Urban II. had appointed a papal legate, Ademar of Puy, who proved of great assistance to the expedition",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -513,7 +500,7 @@
       "role": "papal legate",
       "gender": "m",
       "group": false,
-      "context": "no one played a prominent part, except Cardinal Pelagius, whose lack of tact, to put it mildly, was principally responsible",
+      "context": "no one played a prominent part, except Cardinal Pelagius, whose lack of tact, to put it mildly, was principally responsible for the failure",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -526,7 +513,7 @@
       "role": "church leader",
       "gender": "m",
       "group": false,
-      "context": "The leaders in the Church, like St. Bernard, were able to throw the blame for failure upon the ignorance and sins",
+      "context": "The leaders in the Church, like St. Bernard, were able to throw the blame for failure upon the ignorance and sins of the crusaders",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -536,7 +523,7 @@
       "title": null,
       "epithet": "Defender of the Holy Sepulcher",
       "toponym": null,
-      "role": "ruler/crusader",
+      "role": "ruler of Jerusalem",
       "gender": "m",
       "group": false,
       "context": "after the capture of the city they elected Godfrey, Defender of the Holy Sepulcher",
@@ -544,42 +531,29 @@
       "source_offset": null
     },
     {
-      "name": "Crusaders",
-      "raw_mention": "Crusaders",
+      "name": "crusaders",
+      "raw_mention": "crusaders",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "crusader collective",
+      "role": "military/religious group",
       "gender": "unknown",
       "group": true,
-      "context": "Crusaders gave freely to the Church before starting for the East",
+      "context": "his loss was keenly felt by the crusaders",
       "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "Templars",
-      "raw_mention": "Orders of the Temple",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "military order",
-      "gender": "unknown",
-      "group": true,
-      "context": "The Orders of the Temple and Hospital received great endowments and became very wealthy",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "Hospitallers",
+      "name": "Orders of the Temple and Hospital",
       "raw_mention": "Orders of the Temple and Hospital",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "military order",
+      "role": "military orders",
       "gender": "unknown",
       "group": true,
       "context": "The Orders of the Temple and Hospital received great endowments and became very wealthy",
-      "confidence": 0.8,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -587,30 +561,43 @@
       "raw_mention": "Armenian Church",
       "title": null,
       "epithet": null,
-      "toponym": "Armenia",
-      "role": "religious collective",
+      "toponym": null,
+      "role": "religious group",
       "gender": "unknown",
       "group": true,
       "context": "promised in return to bring the Armenian Church under the Pope",
+      "confidence": 0.75,
+      "source_offset": null
+    },
+    {
+      "name": "Latin Church",
+      "raw_mention": "Latin Church",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious group",
+      "gender": "unknown",
+      "group": true,
+      "context": "Bishops of heretical churches in Syria acknowledged the supremacy of the Latin Church",
+      "confidence": 0.75,
+      "source_offset": null
+    },
+    {
+      "name": "Church party",
+      "raw_mention": "Church party",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "political faction",
+      "gender": "unknown",
+      "group": true,
+      "context": "the leaders gathered to discuss the election of a ruler, the Church party in the army protested",
       "confidence": 0.7,
       "source_offset": null
     },
     {
-      "name": "ruler of Armenia",
-      "raw_mention": "The ruler of Armenia",
-      "title": null,
-      "epithet": null,
-      "toponym": "Armenia",
-      "role": "monarch",
-      "gender": "unknown",
-      "group": false,
-      "context": "The ruler of Armenia sought to have the title of king bestowed upon him by the Pope",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
       "name": "Saviour",
-      "raw_mention": "our Saviour",
+      "raw_mention": "Saviour",
       "title": null,
       "epithet": null,
       "toponym": null,
@@ -618,7 +605,7 @@
       "gender": "m",
       "group": false,
       "context": "no earthly monarch ought to wear a crown of gold where our Saviour had worn a crown of thorns",
-      "confidence": 0.5,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -657,72 +644,33 @@
       "gender": "m",
       "group": false,
       "context": "in which the Patriarch was clearly subordinate to the King, and the latter was wholly independent of the Pope",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
-      "name": "the Pope",
-      "raw_mention": "the Pope",
-      "title": "Pope",
-      "epithet": null,
-      "toponym": null,
-      "role": "pope",
-      "gender": "m",
-      "group": false,
-      "context": "Despite the efforts of the Pope and of the leading churchmen in the Holy Land he made peace with the Mohammedans",
-      "confidence": 0.7,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
       "name": "the Christians",
-      "raw_mention": "The Christian conquests",
+      "raw_mention": "the Christians",
       "title": null,
       "epithet": null,
       "toponym": null,
       "role": "crusader",
       "gender": "unknown",
       "group": true,
-      "context": "The Christian conquests in Syria, instead of being the home of garrisons ever ready to propagate the faith by the sword",
-      "confidence": 0.7,
+      "context": "very outspoken about the evil lives led by the Christians of all ranks, even the patriarchs, in the Kingdom of Jerusalem",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "the infidels",
-      "raw_mention": "the infidels",
+      "name": "the crusaders",
+      "raw_mention": "the bands of crusaders",
       "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "non Christian",
-      "gender": "unknown",
-      "group": true,
-      "context": "carrying on trade with the infidels. They viewed askance the bands of crusaders from the West",
-      "confidence": 0.65,
-      "source_offset": null
-    },
-    {
-      "name": "the crusaders from the West",
-      "raw_mention": "the bands of crusaders from the West",
-      "title": null,
-      "epithet": null,
+      "epithet": "from the West",
       "toponym": null,
       "role": "crusader",
       "gender": "unknown",
       "group": true,
       "context": "They viewed askance the bands of crusaders from the West who might interfere with their commerce",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "members of the military Orders",
-      "raw_mention": "members of the military Orders",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "military order",
-      "gender": "unknown",
-      "group": true,
-      "context": "Even members of the military Orders, whose main purpose was supposed to be the defence of the Holy Land",
-      "confidence": 0.75,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -731,16 +679,16 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Muslim",
+      "role": "muslim",
       "gender": "unknown",
       "group": true,
       "context": "formed friendships with the Moslems, whom they entertained in their castles and allowed to pray to Allah",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
       "name": "Innocent",
-      "raw_mention": "Innocent's commands",
+      "raw_mention": "Innocent's",
       "title": "Pope",
       "epithet": null,
       "toponym": null,
@@ -761,7 +709,7 @@
       "gender": "unknown",
       "group": true,
       "context": "the French and Venetians persisted in going to Zara and Constantinople and in sacking those Christian cities",
-      "confidence": 0.8,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -774,20 +722,7 @@
       "gender": "unknown",
       "group": true,
       "context": "the French and Venetians persisted in going to Zara and Constantinople and in sacking those Christian cities",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "the leading churchmen in the Holy Land",
-      "raw_mention": "the leading churchmen in the Holy Land",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "cleric",
-      "gender": "unknown",
-      "group": true,
-      "context": "Despite the efforts of the Pope and of the leading churchmen in the Holy Land he made peace with the Mohammedans",
-      "confidence": 0.65,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -796,37 +731,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Muslim",
+      "role": "muslim",
       "gender": "unknown",
       "group": true,
       "context": "he made peace with the Mohammedans and secured Jerusalem by diplomacy",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
-      "name": "the crusaders who settled in the Holy Land",
-      "raw_mention": "The crusaders who settled in the Holy Land",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "crusader",
-      "gender": "unknown",
-      "group": true,
-      "context": "The crusaders who settled in the Holy Land soon ceased to be as devout and narrow as their brethren in the West",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "the natives",
-      "raw_mention": "the natives",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "local inhabitant",
-      "gender": "unknown",
-      "group": true,
-      "context": "They intermarried with the natives, both heretics and Moslems, adopted the customs of their wives",
-      "confidence": 0.65,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -839,46 +748,7 @@
       "gender": "unknown",
       "group": true,
       "context": "Even the Templars were generally believed to be contaminated by the Mohammedan beliefs",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
-      "name": "the Mohammedan",
-      "raw_mention": "the Mohammedan beliefs",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "Muslim",
-      "gender": "unknown",
-      "group": true,
-      "context": "Even the Templars were generally believed to be contaminated by the Mohammedan beliefs",
-      "confidence": 0.6,
-      "source_offset": null
-    },
-    {
-      "name": "the monastic chroniclers",
-      "raw_mention": "the monastic chroniclers",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "chronicler",
-      "gender": "unknown",
-      "group": true,
-      "context": "The monastic chroniclers, especially those from the West, are very outspoken about the evil lives led by the Christians",
-      "confidence": 0.55,
-      "source_offset": null
-    },
-    {
-      "name": "the Christians of all ranks",
-      "raw_mention": "the Christians of all ranks",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "Christian",
-      "gender": "unknown",
-      "group": true,
-      "context": "very outspoken about the evil lives led by the Christians of all ranks, even the patriarchs, in the Kingdom of Jerusalem",
-      "confidence": 0.75,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -888,10 +758,10 @@
       "epithet": null,
       "toponym": null,
       "role": "patriarch",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "the evil lives led by the Christians of all ranks, even the patriarchs, in the Kingdom of Jerusalem",
-      "confidence": 0.65,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -900,11 +770,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Muslim",
+      "role": "muslim",
       "gender": "unknown",
       "group": true,
       "context": "One chronicler of the First Crusade naively expressed his surprise at the bravery of the Turks who he had been taught to believe were cowards",
-      "confidence": 0.8,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -943,7 +813,7 @@
       "gender": "unknown",
       "group": true,
       "context": "As Walter was a partisan of the Hohenstaufens and opposed to the papacy he might be considered prejudiced",
-      "confidence": 0.75,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -986,38 +856,12 @@
       "source_offset": null
     },
     {
-      "name": "the Roman curia",
-      "raw_mention": "the Roman curia",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "church institution",
-      "gender": "unknown",
-      "group": true,
-      "context": "By divers wiles the Roman curia strove to take their property from the simple people of God",
-      "confidence": 0.5,
-      "source_offset": null
-    },
-    {
-      "name": "the simple people of God",
-      "raw_mention": "the simple people of God",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "religious group",
-      "gender": "unknown",
-      "group": true,
-      "context": "the Roman curia strove to take their property from the simple people of God",
-      "confidence": 0.5,
-      "source_offset": null
-    },
-    {
-      "name": "the reformers",
+      "name": "reformers in the Church",
       "raw_mention": "All reformers in the Church",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "church reformers",
+      "role": "church reformer",
       "gender": "unknown",
       "group": true,
       "context": "All reformers in the Church felt that this wealth had brought corruption in its train",
@@ -1028,7 +872,7 @@
       "name": "the Greek patriarch",
       "raw_mention": "the Greek patriarch",
       "title": "Patriarch",
-      "epithet": null,
+      "epithet": "Greek",
       "toponym": null,
       "role": "patriarch",
       "gender": "m",
@@ -1114,7 +958,7 @@
           "score": 0.7692,
           "match_type": "fuzzy",
           "evidence": "fuzzy match: 'urban' ↔ 'Urban II'",
-          "relevance": 0.1831
+          "relevance": 0.1951
         }
       ],
       "top_candidate": null,
@@ -1122,18 +966,10 @@
       "status": "no_match",
       "rerank": {
         "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.1831,
+        "top_relevance": 0.1951,
         "min_relevance": 0.25,
         "veto": true
       }
-    },
-    {
-      "person": "the Popes",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
     },
     {
       "person": "Peter the Hermit",
@@ -1152,8 +988,8 @@
       "status": "no_match"
     },
     {
-      "person": "the Emperor at Constantinople",
-      "person_group": false,
+      "person": "the Popes",
+      "person_group": true,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -1168,8 +1004,8 @@
       "status": "no_match"
     },
     {
-      "person": "the heathen",
-      "person_group": true,
+      "person": "the Emperor at Constantinople",
+      "person_group": false,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -1185,14 +1021,6 @@
     },
     {
       "person": "thousands",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the prostitutes",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1264,7 +1092,23 @@
       "status": "no_match"
     },
     {
-      "person": "the Church",
+      "person": "the Children's Crusade",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "the Pope",
+      "person_group": false,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "all crusaders",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1305,14 +1149,6 @@
     },
     {
       "person": "the Jews",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the crusaders",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1450,7 +1286,7 @@
           "score": 0.7826,
           "match_type": "fuzzy",
           "evidence": "fuzzy match: 'st bernard' ↔ 'Bernard of Dorat'",
-          "relevance": 0.1001
+          "relevance": 0.1007
         }
       ],
       "top_candidate": null,
@@ -1458,7 +1294,7 @@
       "status": "no_match",
       "rerank": {
         "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.1001,
+        "top_relevance": 0.1007,
         "min_relevance": 0.25,
         "veto": true
       }
@@ -1496,7 +1332,7 @@
       }
     },
     {
-      "person": "Crusaders",
+      "person": "crusaders",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1504,15 +1340,7 @@
       "status": "no_match"
     },
     {
-      "person": "Templars",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Hospitallers",
+      "person": "Orders of the Temple and Hospital",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1528,8 +1356,16 @@
       "status": "no_match"
     },
     {
-      "person": "ruler of Armenia",
-      "person_group": false,
+      "person": "Latin Church",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Church party",
+      "person_group": true,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -1568,14 +1404,6 @@
       "status": "no_match"
     },
     {
-      "person": "the Pope",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "the Christians",
       "person_group": true,
       "candidates": [],
@@ -1584,23 +1412,7 @@
       "status": "no_match"
     },
     {
-      "person": "the infidels",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the crusaders from the West",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "members of the military Orders",
+      "person": "the crusaders",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1640,14 +1452,6 @@
       "status": "no_match"
     },
     {
-      "person": "the leading churchmen in the Holy Land",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "the Mohammedans",
       "person_group": true,
       "candidates": [],
@@ -1656,47 +1460,7 @@
       "status": "no_match"
     },
     {
-      "person": "the crusaders who settled in the Holy Land",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the natives",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "the Templars",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the Mohammedan",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the monastic chroniclers",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the Christians of all ranks",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1768,23 +1532,7 @@
       "status": "no_match"
     },
     {
-      "person": "the Roman curia",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the simple people of God",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "the reformers",
+      "person": "reformers in the Church",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -1812,7 +1560,7 @@
     }
   },
   "text_sha256": "28b5e7f7d267c7053cea13ed28ba90b3c67af1d49c0cc99e70602c4724054560",
-  "run_at": "2026-12-15T02:16:53.363262+00:00",
+  "run_at": "2026-12-16T02:16:45.289283+00:00",
   "recognition": null,
   "extraction_mode": "gpustack",
   "extraction_engine": {
@@ -1830,14 +1578,14 @@
     "filtered_problem_entities": 1,
     "feedback_store": "data/entity_feedback.json",
     "noise": {
-      "extracted_total": 80,
-      "kept": 79,
+      "extracted_total": 68,
+      "kept": 67,
       "filtered": 1,
       "filtered_by_reason": {
         "lowercase_non_name": 1
       },
-      "low_confidence_kept": 3,
-      "noise_share": 0.0125
+      "low_confidence_kept": 2,
+      "noise_share": 0.0147
     }
   }
 }
