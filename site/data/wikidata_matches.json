@@ -3203,6 +3203,55 @@
         }
       ],
       "queried_at": "2026-12-17T02:18:04.324881+00:00"
+    },
+    "pope": {
+      "person": "Pope",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-18T02:18:07.786383+00:00"
+    },
+    "crusader (unnamed chronicler)": {
+      "person": "crusader (unnamed chronicler)",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 4,
+      "candidates": [
+        {
+          "qid": "Q1498722",
+          "label": "Sweyn the Crusader",
+          "description": "Danish crusader",
+          "url": "https://www.wikidata.org/wiki/Q1498722",
+          "score": 0.575,
+          "birth_year": 1050,
+          "death_year": 1097,
+          "matched": "Sweyn the Crusader"
+        },
+        {
+          "qid": "Q272297",
+          "label": "Æthelweard",
+          "description": "Anglo-Saxon historian",
+          "url": "https://www.wikidata.org/wiki/Q272297",
+          "score": 0.575,
+          "birth_year": 940,
+          "death_year": 998,
+          "matched": "Æthelweard the Chronicler"
+        },
+        {
+          "qid": "Q313005",
+          "label": "Sigurd the Crusader",
+          "description": "King of Norway from 1103 to 1130",
+          "url": "https://www.wikidata.org/wiki/Q313005",
+          "score": 0.575,
+          "birth_year": 1089,
+          "death_year": 1130,
+          "matched": "Sigurd the Crusader"
+        }
+      ],
+      "queried_at": "2026-12-18T02:18:07.797825+00:00"
     }
   },
   "rileysmith-motivesearliestcrusaders-1983": {
@@ -3978,8 +4027,12 @@
     },
     "hagenmeyer": {
       "person": "Hagenmeyer",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
       "candidates": [],
-      "queried_at": "2026-02-22T20:53:09.542280"
+      "queried_at": "2026-12-18T02:18:08.256909+00:00"
     },
     "heidelberg": {
       "person": "Heidelberg",
@@ -10085,13 +10138,83 @@
     },
     "c. devic": {
       "person": "C. Devic",
-      "candidates": [],
-      "queried_at": "2026-02-22T21:17:13.761504"
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q160882",
+          "label": "Caius",
+          "description": "pope of the Catholic Church from 283 to 296",
+          "url": "https://www.wikidata.org/wiki/Q160882",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 296,
+          "matched": "C. C.f."
+        },
+        {
+          "qid": "Q1022300",
+          "label": "C Painter",
+          "description": "attic black-figure Vase Painter",
+          "url": "https://www.wikidata.org/wiki/Q1022300",
+          "score": 0.6,
+          "birth_year": -600,
+          "death_year": -600,
+          "matched": "C-Maler"
+        },
+        {
+          "qid": "Q11923541",
+          "label": "Gaius Curtius",
+          "description": "Roman equestrian",
+          "url": "https://www.wikidata.org/wiki/Q11923541",
+          "score": 0.6,
+          "birth_year": -200,
+          "death_year": -89,
+          "matched": "C.Curtius"
+        }
+      ],
+      "queried_at": "2026-12-18T02:18:08.379964+00:00"
     },
     "j. vaissete": {
       "person": "J. Vaissete",
-      "candidates": [],
-      "queried_at": "2026-02-22T21:17:14.452682"
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q2263472",
+          "label": "Jimeno of Pamplona",
+          "description": "9th century father of García Jiménez of Pamplona",
+          "url": "https://www.wikidata.org/wiki/Q2263472",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 860,
+          "matched": "I"
+        },
+        {
+          "qid": "Q1000386",
+          "label": "Tiraios I",
+          "description": "1st century BC king of Characene",
+          "url": "https://www.wikidata.org/wiki/Q1000386",
+          "score": 0.6,
+          "birth_year": -200,
+          "death_year": -100,
+          "matched": "Tiraios I."
+        },
+        {
+          "qid": "Q100590",
+          "label": "Frederik I van Münster",
+          "description": "bishop of the Roman Catholic Church",
+          "url": "https://www.wikidata.org/wiki/Q100590",
+          "score": 0.6,
+          "birth_year": 1020,
+          "death_year": 1084,
+          "matched": "Friedrich I."
+        }
+      ],
+      "queried_at": "2026-12-18T02:18:08.945153+00:00"
     },
     "a. molinier": {
       "person": "A. Molinier",
@@ -10100,16 +10223,12 @@
     },
     "delaville le roulx": {
       "person": "Delaville Le Roulx",
-      "candidates": [
-        {
-          "qid": "Q124788330",
-          "label": "Delaville Le Roulx",
-          "description": "French official (19th century)",
-          "url": "https://www.wikidata.org/wiki/Q124788330",
-          "score": 0.5
-        }
-      ],
-      "queried_at": "2026-02-22T21:17:15.834862"
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
+      "candidates": [],
+      "queried_at": "2026-12-18T02:18:08.948142+00:00"
     },
     "king baldwin i": {
       "person": "King Baldwin I",
@@ -15684,6 +15803,46 @@
         }
       ],
       "queried_at": "2026-12-17T02:18:04.970049+00:00"
+    },
+    "lord jesus christ": {
+      "person": "Lord Jesus Christ",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q27518173",
+          "label": "Saint Arnoux",
+          "description": "French bishop",
+          "url": "https://www.wikidata.org/wiki/Q27518173",
+          "score": 0.7,
+          "birth_year": 1050,
+          "death_year": 1079,
+          "matched": "jesus christ"
+        },
+        {
+          "qid": "Q302",
+          "label": "Jesus Christ",
+          "description": "central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)",
+          "url": "https://www.wikidata.org/wiki/Q302",
+          "score": 0.7,
+          "birth_year": -5,
+          "death_year": 30,
+          "matched": "Jesus Christ"
+        },
+        {
+          "qid": "Q16826779",
+          "label": "Christopher Preston, 2nd Baron Gormanston",
+          "description": "Anglo-Irish peer",
+          "url": "https://www.wikidata.org/wiki/Q16826779",
+          "score": 0.543,
+          "birth_year": 1354,
+          "death_year": 1422,
+          "matched": "Sir Christopher Preston, 2nd Lord Gormanston"
+        }
+      ],
+      "queried_at": "2026-12-18T02:18:08.254594+00:00"
     }
   },
   "hamblin-muslimperspectivesmilitary-2001": {
@@ -23347,8 +23506,43 @@
     },
     "monk bahira": {
       "person": "monk Bahira",
-      "candidates": [],
-      "queried_at": "2026-08-29T08:33:20.376779"
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q551599",
+          "label": "Bahira",
+          "description": "6th-century monk said to have prophecied of Muhammad",
+          "url": "https://www.wikidata.org/wiki/Q551599",
+          "score": 0.65,
+          "birth_year": 600,
+          "death_year": 700,
+          "matched": "Bahira"
+        },
+        {
+          "qid": "Q106139223",
+          "label": "Godefroy the Monk",
+          "description": "Benediktinermönch; Verfasser einer Vita Hildegards von Bingen",
+          "url": "https://www.wikidata.org/wiki/Q106139223",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1175,
+          "matched": "Godefroy the Monk"
+        },
+        {
+          "qid": "Q11630312",
+          "label": "Kakusuke (monk)",
+          "description": "",
+          "url": "https://www.wikidata.org/wiki/Q11630312",
+          "score": 0.6,
+          "birth_year": 1013,
+          "death_year": 1063,
+          "matched": "Kakusuke (monk)"
+        }
+      ],
+      "queried_at": "2026-12-18T02:18:07.552549+00:00"
     },
     "ibn ishaq": {
       "person": "Ibn Ishaq",
@@ -28066,16 +28260,56 @@
         }
       ],
       "queried_at": "2026-12-17T02:18:04.273151+00:00"
+    },
+    "abu'l mahasin": {
+      "person": "Abu'l Mahasin",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 3,
+      "candidates": [
+        {
+          "qid": "Q113804172",
+          "label": "Yusuf Ibn-Aḥmad al Ḥāfiẓ al-Yaġmūrī",
+          "description": "researcher",
+          "url": "https://www.wikidata.org/wiki/Q113804172",
+          "score": 0.85,
+          "birth_year": 1203,
+          "death_year": 1274,
+          "matched": "Abu-'l-Maḥāsin Yūsuf Ibn-Aḥmad Ibn-Maḥmūd al-Yaġmūrī"
+        },
+        {
+          "qid": "Q481499",
+          "label": "İbn Tanrıverdi",
+          "description": "Muslim Mamluk historian (1411–1470)",
+          "url": "https://www.wikidata.org/wiki/Q481499",
+          "score": 0.85,
+          "birth_year": 1410,
+          "death_year": 1470,
+          "matched": "Abu l-Mahasin Djamal al-Din Yusuf Ibn Taghri Birdi"
+        },
+        {
+          "qid": "Q55905406",
+          "label": "Abu-'l-Maḥāsin al-Mufaḍḍal Ibn-Muḥammad at- Tanūẖī",
+          "description": "Syrian historian",
+          "url": "https://www.wikidata.org/wiki/Q55905406",
+          "score": 0.85,
+          "birth_year": 1000,
+          "death_year": 1050,
+          "matched": "Abu-'l-Maḥāsin al-Mufaḍḍal Ibn-Muḥammad at- Tanūẖī"
+        }
+      ],
+      "queried_at": "2026-12-18T02:18:07.567056+00:00"
     }
   },
   "status": {
     "source": "wikidata_pre1500_snapshot",
     "snapshot": "2026-10-02T22:51:17+00:00",
-    "resolved": 6,
-    "cached": 201,
-    "re_resolved": 0,
-    "from_an_older_resolver": 712,
+    "resolved": 9,
+    "cached": 195,
+    "re_resolved": 5,
+    "from_an_older_resolver": 707,
     "refresh": "stale",
-    "ran_at": "2026-12-17T02:18:04.970473+00:00"
+    "ran_at": "2026-12-18T02:18:08.948662+00:00"
   }
 }
