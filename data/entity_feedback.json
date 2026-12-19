@@ -87,19 +87,19 @@
     },
     "a monk": {
       "count": 1,
-      "last_context": "sees in the distance the flickering light from the lamp ofa monk reading",
-      "last_seen": "2026-12-12T02:24:38.175197+00:00",
+      "last_context": "a bedouin wandering lost in the desert by night, who sees in the distance the flickering light from the lamp of a monk",
+      "last_seen": "2026-12-19T02:16:28.503022+00:00",
       "name": "a monk",
       "per_source": {
         "data/raw/Hamblin-MuslimPerspectivesMilitary-2001.pdf": {
           "count": 1,
           "reasons": {
-            "known_bad_entity": 1
+            "lowercase_non_name": 1
           }
         }
       },
       "reasons": {
-        "known_bad_entity": 1
+        "lowercase_non_name": 1
       },
       "sources": [
         "data/raw/Hamblin-MuslimPerspectivesMilitary-2001.pdf"
@@ -3448,20 +3448,20 @@
       ]
     },
     "guibert of nogent": {
-      "count": 3,
-      "last_context": "Guibert of Nogent, pp. 244 5; Albert of Aachen, pp. 544,59, 593 5",
-      "last_seen": "2026-12-16T02:17:55.400261+00:00",
+      "count": 2,
+      "last_context": "Guibert of Nogent, pp. 244 5; Albert of Aachen, pp. 5 44,59, 593 5",
+      "last_seen": "2026-12-19T02:18:01.655378+00:00",
       "name": "Guibert of Nogent",
       "per_source": {
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf": {
-          "count": 3,
+          "count": 2,
           "reasons": {
-            "modern_scholar": 3
+            "modern_scholar": 2
           }
         }
       },
       "reasons": {
-        "modern_scholar": 3
+        "modern_scholar": 2
       },
       "sources": [
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf"
@@ -4245,6 +4245,26 @@
       },
       "sources": [
         "data/raw/Hamblin-MuslimPerspectivesMilitary-2001.pdf"
+      ]
+    },
+    "i 101 crusade": {
+      "count": 1,
+      "last_context": "he could have come on the I IOI crusade with Hugh of St Omer",
+      "last_seen": "2026-12-19T02:18:01.655378+00:00",
+      "name": "I 101 crusade",
+      "per_source": {
+        "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf": {
+          "count": 1,
+          "reasons": {
+            "contains_digits": 1
+          }
+        }
+      },
+      "reasons": {
+        "contains_digits": 1
+      },
+      "sources": [
+        "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf"
       ]
     },
     "ibn al athir": {
@@ -6322,20 +6342,20 @@
       ]
     },
     "orderic vitalis": {
-      "count": 2,
+      "count": 1,
       "last_context": "Albert of Aachen, pp. 5 44,59, 593 5; Orderic Vitalis, v. 324, 344 6, 348",
-      "last_seen": "2026-12-18T02:18:03.381925+00:00",
+      "last_seen": "2026-12-19T02:18:01.655378+00:00",
       "name": "Orderic Vitalis",
       "per_source": {
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf": {
-          "count": 2,
+          "count": 1,
           "reasons": {
-            "bibliographic_noise": 2
+            "bibliographic_noise": 1
           }
         }
       },
       "reasons": {
-        "bibliographic_noise": 2
+        "bibliographic_noise": 1
       },
       "sources": [
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf"
@@ -6576,20 +6596,20 @@
       ]
     },
     "peter tudebode": {
-      "count": 2,
-      "last_context": "Peter Tudebode, pp. 68 69; Baldric of Bourgueil, pp. 43 44",
-      "last_seen": "2026-12-18T02:18:03.381925+00:00",
+      "count": 1,
+      "last_context": "Gesta Francorum, pp. 7, 20; Peter Tudebode, p. 5 3; Baldric of Bourgueil",
+      "last_seen": "2026-12-19T02:18:01.655378+00:00",
       "name": "Peter Tudebode",
       "per_source": {
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf": {
-          "count": 2,
+          "count": 1,
           "reasons": {
-            "bibliographic_noise": 2
+            "bibliographic_noise": 1
           }
         }
       },
       "reasons": {
-        "bibliographic_noise": 2
+        "bibliographic_noise": 1
       },
       "sources": [
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf"
@@ -6693,6 +6713,26 @@
       },
       "sources": [
         "data/raw/Hamblin-MuslimPerspectivesMilitary-2001.pdf"
+      ]
+    },
+    "pope (1233/1249/1265)": {
+      "count": 1,
+      "last_context": "In 1233 the Pope offered an indulgence of 20 days to all who would listen to a sermon",
+      "last_seen": "2026-12-19T02:16:55.701680+00:00",
+      "name": "Pope (1233/1249/1265)",
+      "per_source": {
+        "data/raw/Munro-PopesCrusades-1916.pdf": {
+          "count": 1,
+          "reasons": {
+            "contains_digits": 1
+          }
+        }
+      },
+      "reasons": {
+        "contains_digits": 1
+      },
+      "sources": [
+        "data/raw/Munro-PopesCrusades-1916.pdf"
       ]
     },
     "prawer": {
@@ -7324,20 +7364,20 @@
       ]
     },
     "robert of rheims": {
-      "count": 2,
-      "last_context": "ON CRUSADE: Robert of Rheims, p. 833; Albert of Aachen, pp. 299, 304, 305, 315, 398",
-      "last_seen": "2026-12-15T02:18:08.380519+00:00",
+      "count": 1,
+      "last_context": "Guibert of Nogent, pp. i68, 213; Robert of Rheims, p. 847",
+      "last_seen": "2026-12-19T02:18:01.655378+00:00",
       "name": "Robert of Rheims",
       "per_source": {
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf": {
-          "count": 2,
+          "count": 1,
           "reasons": {
-            "modern_scholar": 2
+            "modern_scholar": 1
           }
         }
       },
       "reasons": {
-        "modern_scholar": 2
+        "modern_scholar": 1
       },
       "sources": [
         "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf"
@@ -8479,9 +8519,9 @@
       ]
     },
     "the pope": {
-      "count": 3,
-      "last_context": "Thomas Fuller, later, put it bluntly, the pope \"got a bag of money by it.\"",
-      "last_seen": "2026-12-13T02:16:46.325920+00:00",
+      "count": 4,
+      "last_context": "is evidence that the pope and the French bishops were aware that some at least would take the cross",
+      "last_seen": "2026-12-19T02:18:01.655378+00:00",
       "name": "the pope",
       "per_source": {
         "data/raw/Hamblin-MuslimPerspectivesMilitary-2001.pdf": {
@@ -8495,15 +8535,22 @@
           "reasons": {
             "lowercase_non_name": 1
           }
+        },
+        "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf": {
+          "count": 1,
+          "reasons": {
+            "lowercase_non_name": 1
+          }
         }
       },
       "reasons": {
         "known_bad_entity": 2,
-        "lowercase_non_name": 1
+        "lowercase_non_name": 2
       },
       "sources": [
         "data/raw/Hamblin-MuslimPerspectivesMilitary-2001.pdf",
-        "data/raw/Munro-PopesCrusades-1916.pdf"
+        "data/raw/Munro-PopesCrusades-1916.pdf",
+        "data/raw/RileySmith-MotivesEarliestCrusaders-1983.pdf"
       ]
     },
     "the pope (1233 indulgence)": {

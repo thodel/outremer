@@ -1059,30 +1059,43 @@
     },
     "patriarch": {
       "person": "Patriarch",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 153,
       "candidates": [
         {
-          "qid": "Q151040",
-          "label": "Patriarch Alexius II",
-          "description": "15th Patriarch of Moscow and all the Rus', the primate of the Russian Orthodox Church (1929-2008)",
-          "url": "https://www.wikidata.org/wiki/Q151040",
-          "score": 0.7
+          "qid": "Q10312281",
+          "label": "John VII of Jerusalem",
+          "description": "Patriarch of Jeruslaem",
+          "url": "https://www.wikidata.org/wiki/Q10312281",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 966,
+          "matched": "Johannes VII., Jerusalem, Patriarch"
         },
         {
-          "qid": "Q44187",
-          "label": "Kirill I of Moscow",
-          "description": "21st-century primate of the Russian Orthodox Church",
-          "url": "https://www.wikidata.org/wiki/Q44187",
-          "score": 0.0
+          "qid": "Q104029195",
+          "label": "Matthew",
+          "description": "Latin patriarch of Constantinople",
+          "url": "https://www.wikidata.org/wiki/Q104029195",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1226,
+          "matched": "Patriarch Matteo"
         },
         {
-          "qid": "Q13077938",
-          "label": "Thathanabaing",
-          "description": "Burmese term for heads of religious orders of Buddhism, Anglicanism and Catholicism",
-          "url": "https://www.wikidata.org/wiki/Q13077938",
-          "score": 0.0
+          "qid": "Q1100725",
+          "label": "Theophylact of Constantinople",
+          "description": "Patriarch of Constantinople",
+          "url": "https://www.wikidata.org/wiki/Q1100725",
+          "score": 0.6,
+          "birth_year": 917,
+          "death_year": 956,
+          "matched": "Patriarch Theophylact of Constantinople"
         }
       ],
-      "queried_at": "2026-02-22T20:52:01.953510"
+      "queried_at": "2026-12-19T02:18:06.128647+00:00"
     },
     "king": {
       "person": "King",
@@ -3252,6 +3265,86 @@
         }
       ],
       "queried_at": "2026-12-18T02:18:07.797825+00:00"
+    },
+    "crusader (first crusade chronicler)": {
+      "person": "crusader (First Crusade chronicler)",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 8,
+      "candidates": [
+        {
+          "qid": "Q1498722",
+          "label": "Sweyn the Crusader",
+          "description": "Danish crusader",
+          "url": "https://www.wikidata.org/wiki/Q1498722",
+          "score": 0.56,
+          "birth_year": 1050,
+          "death_year": 1097,
+          "matched": "Sweyn the Crusader"
+        },
+        {
+          "qid": "Q15695575",
+          "label": "Dubthach the First",
+          "description": "",
+          "url": "https://www.wikidata.org/wiki/Q15695575",
+          "score": 0.56,
+          "birth_year": 450,
+          "death_year": 513,
+          "matched": "Dubthach the First"
+        },
+        {
+          "qid": "Q16147826",
+          "label": "Ailill the First",
+          "description": "bishop of Armagh from 513 to 526",
+          "url": "https://www.wikidata.org/wiki/Q16147826",
+          "score": 0.56,
+          "birth_year": 460,
+          "death_year": 526,
+          "matched": "Ailill the First"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.145034+00:00"
+    },
+    "many another crusader": {
+      "person": "Many another crusader",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q1498722",
+          "label": "Sweyn the Crusader",
+          "description": "Danish crusader",
+          "url": "https://www.wikidata.org/wiki/Q1498722",
+          "score": 0.575,
+          "birth_year": 1050,
+          "death_year": 1097,
+          "matched": "Sweyn the Crusader"
+        },
+        {
+          "qid": "Q313005",
+          "label": "Sigurd the Crusader",
+          "description": "King of Norway from 1103 to 1130",
+          "url": "https://www.wikidata.org/wiki/Q313005",
+          "score": 0.575,
+          "birth_year": 1089,
+          "death_year": 1130,
+          "matched": "Sigurd the Crusader"
+        },
+        {
+          "qid": "Q101164824",
+          "label": "Sir Roger de Carminow, 'the Crusader'",
+          "description": "1240 Trelowith Manor, St.Mewan, Cornwall - Aug 1308 Menage, Cornwell",
+          "url": "https://www.wikidata.org/wiki/Q101164824",
+          "score": 0.56,
+          "birth_year": 1240,
+          "death_year": 1308,
+          "matched": "Sir Roger de Carminow, 'the Crusader'"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.150765+00:00"
     }
   },
   "rileysmith-motivesearliestcrusaders-1983": {
@@ -10560,8 +10653,43 @@
     },
     "bohemond i, prince of antioch": {
       "person": "Bohemond I, Prince of Antioch",
-      "candidates": [],
-      "queried_at": "2026-02-22T21:17:29.564286"
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q220806",
+          "label": "Bohemond I of Antioch",
+          "description": "Prince of Taranto and Prince of Antioch",
+          "url": "https://www.wikidata.org/wiki/Q220806",
+          "score": 0.725,
+          "birth_year": 1054,
+          "death_year": 1111,
+          "matched": "Bohemond I of Antioch"
+        },
+        {
+          "qid": "Q349074",
+          "label": "Bohemond VI of Antioch",
+          "description": "Prince of Antioch and Count of Tripoli (r. 1251-1275)",
+          "url": "https://www.wikidata.org/wiki/Q349074",
+          "score": 0.68,
+          "birth_year": 1235,
+          "death_year": 1275,
+          "matched": "Bohemond VI, Prince of Antioch"
+        },
+        {
+          "qid": "Q349102",
+          "label": "Bohemond V of Antioch",
+          "description": "Prince of Antioch and Count of Tripoli (1233-1252)",
+          "url": "https://www.wikidata.org/wiki/Q349102",
+          "score": 0.68,
+          "birth_year": 1199,
+          "death_year": 1252,
+          "matched": "Bohemond V, Prince of Antioch"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.979642+00:00"
     },
     "r.-j. lilie": {
       "person": "R.-J. Lilie",
@@ -15843,6 +15971,126 @@
         }
       ],
       "queried_at": "2026-12-18T02:18:08.254594+00:00"
+    },
+    "eustathius": {
+      "person": "Eustathius",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q102253190",
+          "label": "Eustathius",
+          "description": "rhetor (active 4th-5th century AD)",
+          "url": "https://www.wikidata.org/wiki/Q102253190",
+          "score": 1.0,
+          "birth_year": 400,
+          "death_year": 500,
+          "matched": "Eustathius"
+        },
+        {
+          "qid": "Q1410648",
+          "label": "Eustathius",
+          "description": "consul of the Roman Empire (415-422)",
+          "url": "https://www.wikidata.org/wiki/Q1410648",
+          "score": 1.0,
+          "birth_year": 415,
+          "death_year": 422,
+          "matched": "Eustathius"
+        },
+        {
+          "qid": "Q104906725",
+          "label": "Eustathios von Berytos",
+          "description": "évêque de Béryte",
+          "url": "https://www.wikidata.org/wiki/Q104906725",
+          "score": 0.6,
+          "birth_year": 380,
+          "death_year": 460,
+          "matched": "Eustathius Berytensis"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.159956+00:00"
+    },
+    "tancred's brother": {
+      "person": "Tancred's brother",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
+      "candidates": [
+        {
+          "qid": "Q17485200",
+          "label": "Tancred",
+          "description": "English hermit",
+          "url": "https://www.wikidata.org/wiki/Q17485200",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 870,
+          "matched": "Tancred"
+        },
+        {
+          "qid": "Q51720",
+          "label": "Tancred, Prince of Galilee",
+          "description": "Italo-Norman leader of the First Crusade (1075-1112)",
+          "url": "https://www.wikidata.org/wiki/Q51720",
+          "score": 0.65,
+          "birth_year": 1072,
+          "death_year": 1112,
+          "matched": "Tancred"
+        },
+        {
+          "qid": "Q1110173",
+          "label": "Tancred, Prince of Bari",
+          "description": "Prince of Bari (1119-1138)",
+          "url": "https://www.wikidata.org/wiki/Q1110173",
+          "score": 0.6,
+          "birth_year": 1119,
+          "death_year": 1138,
+          "matched": "Tancred of Hauteville"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.184012+00:00"
+    },
+    "the white ship": {
+      "person": "the White Ship",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 9,
+      "candidates": [
+        {
+          "qid": "Q104830950",
+          "label": "William White",
+          "description": "15thC English martyr",
+          "url": "https://www.wikidata.org/wiki/Q104830950",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1428,
+          "matched": "William White"
+        },
+        {
+          "qid": "Q110638923",
+          "label": "Isabel White",
+          "description": "- Bef 13 Nov 1488 (date will proven)",
+          "url": "https://www.wikidata.org/wiki/Q110638923",
+          "score": 0.6,
+          "birth_year": 1404,
+          "death_year": 1488,
+          "matched": "Isabel White"
+        },
+        {
+          "qid": "Q16203600",
+          "label": "Richard White",
+          "description": "Irish judge",
+          "url": "https://www.wikidata.org/wiki/Q16203600",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1367,
+          "matched": "Richard White"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.221669+00:00"
     }
   },
   "hamblin-muslimperspectivesmilitary-2001": {
@@ -28300,16 +28548,96 @@
         }
       ],
       "queried_at": "2026-12-18T02:18:07.567056+00:00"
+    },
+    "e. leon stubbs": {
+      "person": "E. Leon Stubbs",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 4,
+      "candidates": [
+        {
+          "qid": "Q108442441",
+          "label": "León of Turiaso",
+          "description": "bishop of Turiaso",
+          "url": "https://www.wikidata.org/wiki/Q108442441",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 449,
+          "matched": "León"
+        },
+        {
+          "qid": "Q17265574",
+          "label": "Leon",
+          "description": "Byzantine general",
+          "url": "https://www.wikidata.org/wiki/Q17265574",
+          "score": 0.65,
+          "birth_year": 800,
+          "death_year": 900,
+          "matched": "Leon"
+        },
+        {
+          "qid": "Q1818848",
+          "label": "Leon",
+          "description": "military",
+          "url": "https://www.wikidata.org/wiki/Q1818848",
+          "score": 0.65,
+          "birth_year": -450,
+          "death_year": -405,
+          "matched": "Leon"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:05.973117+00:00"
+    },
+    "felix fabri": {
+      "person": "Felix Fabri",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 17,
+      "candidates": [
+        {
+          "qid": "Q1004156",
+          "label": "Bulla Felix",
+          "description": "Early 3rd century Roman bandit leader",
+          "url": "https://www.wikidata.org/wiki/Q1004156",
+          "score": 0.65,
+          "birth_year": 200,
+          "death_year": 300,
+          "matched": "Felix"
+        },
+        {
+          "qid": "Q100989670",
+          "label": "Félix",
+          "description": "mythical founder of the monastery of San Juan de la Peña",
+          "url": "https://www.wikidata.org/wiki/Q100989670",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 754,
+          "matched": "Félix"
+        },
+        {
+          "qid": "Q105740122",
+          "label": "Felix",
+          "description": "martire e santo della tradizione cristiana",
+          "url": "https://www.wikidata.org/wiki/Q105740122",
+          "score": 0.65,
+          "birth_year": null,
+          "death_year": 303,
+          "matched": "Felix"
+        }
+      ],
+      "queried_at": "2026-12-19T02:18:06.043404+00:00"
     }
   },
   "status": {
     "source": "wikidata_pre1500_snapshot",
     "snapshot": "2026-10-02T22:51:17+00:00",
     "resolved": 9,
-    "cached": 195,
-    "re_resolved": 5,
-    "from_an_older_resolver": 707,
+    "cached": 193,
+    "re_resolved": 2,
+    "from_an_older_resolver": 705,
     "refresh": "stale",
-    "ran_at": "2026-12-18T02:18:08.948662+00:00"
+    "ran_at": "2026-12-19T02:18:06.980071+00:00"
   }
 }
