@@ -13,14 +13,14 @@
     {
       "name": "Saladin",
       "raw_mention": "Saladin",
-      "title": "Sultan",
+      "title": "sultan",
       "epithet": null,
-      "toponym": null,
+      "toponym": "Egypt and Syria",
       "role": "sultan",
       "gender": "m",
       "group": false,
-      "context": "When Saladin finally retook Jerusalem in 1187, his first act was to restore the Dome of the Rock",
-      "confidence": 0.98,
+      "context": "the armies of Saladin, sultan of Egypt and Syria, surrounded thousands of Crusaders",
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -29,10 +29,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "military group",
+      "role": "crusader",
       "gender": "unknown",
       "group": true,
-      "context": "the Khwarazmians (a Turkish people) took Jerusalem from the Crusaders in 1244",
+      "context": "his pursuit of jihad, or holy war, against the Crusaders  was a guest of the monks at a monastery",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -58,7 +58,7 @@
       "role": "crusader nobility",
       "gender": "unknown",
       "group": true,
-      "context": "King Guy and the Frankish aristocrats who had led their followers to disaster",
+      "context": "King Guy and the Frankish aristocrats who had led their followers to disaster were allowed",
       "confidence": 0.85,
       "source_offset": null
     },
@@ -68,10 +68,10 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Military Order",
-      "gender": "m",
+      "role": "military order",
+      "gender": "unknown",
       "group": true,
-      "context": "it seems the Templars allowed Muslims to pray at the al Aqsa Mosque",
+      "context": "mentions the participation of both the Hospitallers and Templars in the battle of Banyas in 1157",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -82,22 +82,22 @@
       "epithet": null,
       "toponym": null,
       "role": "military order",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
-      "context": "The Sultan [Saladin] sought out the Templars and Hospitallers who had been captured",
+      "context": "mentions the participation of both the Hospitallers and Templars in the battle of Banyas in 1157",
       "confidence": 0.95,
       "source_offset": null
     },
     {
       "name": "Richard Lionheart",
-      "raw_mention": "Richard Lionhearť",
-      "title": null,
+      "raw_mention": "Richard Lionhearťs",
+      "title": "King",
       "epithet": "Lionheart",
       "toponym": null,
       "role": "crusader king",
       "gender": "m",
       "group": false,
-      "context": "Richard Lionhearťs massacre of 2,700 Arab prisoners... following his capture of Acre",
+      "context": "Richard Lionhearťs massacre of 2,700 Arab prisoners plus their wives and children",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -110,8 +110,8 @@
       "role": "prisoners",
       "gender": "unknown",
       "group": true,
-      "context": "Richard Lionhearťs massacre of 2,700 Arab prisoners  plus their wives and children",
-      "confidence": 0.7,
+      "context": "Richard Lionhearťs massacre of 2,700 Arab prisoners plus their wives and children",
+      "confidence": 0.75,
       "source_offset": null
     },
     {
@@ -123,7 +123,7 @@
       "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "monks  and Christians in general  were considered 'People of the Book'",
+      "context": "monks  and Christians in general  were considered People of the Book",
       "confidence": 0.85,
       "source_offset": null
     },
@@ -142,15 +142,15 @@
     },
     {
       "name": "Arabs",
-      "raw_mention": "Arabs",
+      "raw_mention": "Arab",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "ethnic group",
+      "role": "population",
       "gender": "unknown",
       "group": true,
-      "context": "there were certainly attacks against monks and monasteries by Arabs",
-      "confidence": 0.85,
+      "context": "Arab opposition to the Military Orders was thus clearly not simply antagonism towards Christianity",
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -164,45 +164,6 @@
       "group": true,
       "context": "the Christianized Arab Ghassanid tribe, pagan Arabs first came into contact with Christian monasticism",
       "confidence": 0.75,
-      "source_offset": null
-    },
-    {
-      "name": "Bahira",
-      "raw_mention": "Bahira",
-      "title": null,
-      "epithet": "the monk",
-      "toponym": "Busra",
-      "role": "monk",
-      "gender": "m",
-      "group": false,
-      "context": "there was a monk there in his cell by the name of Bahira, who was well versed in the knowledge of Christians",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "Muhammad",
-      "raw_mention": "Muhammad",
-      "title": null,
-      "epithet": "apostle of God",
-      "toponym": null,
-      "role": "religious founder",
-      "gender": "m",
-      "group": false,
-      "context": "he saw the apostle of God [Muhammad] in the caravan when they approached",
-      "confidence": 0.95,
-      "source_offset": null
-    },
-    {
-      "name": "Ibn Ishaq",
-      "raw_mention": "Ibn Ishaq",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "biographer",
-      "gender": "m",
-      "group": false,
-      "context": "found in the earliest surviving biography of Muhammad, written by Ibn Ishaq",
-      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -227,21 +188,47 @@
       "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "the most implacable of men in their enmity to the faithful are the Jews and the pagans",
+      "context": "the most implacable of men in their enmity to the faithfulness are the Jews and the pagans",
       "confidence": 0.7,
       "source_offset": null
     },
     {
-      "name": "priests",
-      "raw_mention": "priests [qassisin]",
+      "name": "Bahira",
+      "raw_mention": "Bahira",
+      "title": "monk",
+      "epithet": "the monk",
+      "toponym": null,
+      "role": "monk",
+      "gender": "m",
+      "group": false,
+      "context": "what the apostle of God told him coincided with what Bahira knew of his description",
+      "confidence": 0.95,
+      "source_offset": null
+    },
+    {
+      "name": "Muhammad",
+      "raw_mention": "Muhammad",
+      "title": null,
+      "epithet": "apostle of God",
+      "toponym": null,
+      "role": "religious founder",
+      "gender": "m",
+      "group": false,
+      "context": "he saw the apostle of God [Muhammad] in the caravan when they approached",
+      "confidence": 0.95,
+      "source_offset": null
+    },
+    {
+      "name": "Ibn Ishaq",
+      "raw_mention": "Ibn Ishaq",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "clergy",
-      "gender": "unknown",
-      "group": true,
-      "context": "there are priests [qassisin] and monks [ruhban] among them; and because they are free from pride",
-      "confidence": 0.6,
+      "role": "biographer",
+      "gender": "m",
+      "group": false,
+      "context": "the earliest surviving biography of Muhammad, written by Ibn Ishaq",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -253,8 +240,21 @@
       "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "many are the clerics and the monks who defraud men of their possessions",
+      "context": "many of the very monks who were the keepers of this arcane tradition",
       "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "priests",
+      "raw_mention": "priests",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "clergy",
+      "gender": "unknown",
+      "group": true,
+      "context": "there are priests [qassisin] and monks [ruhban] among them",
+      "confidence": 0.65,
       "source_offset": null
     },
     {
@@ -266,8 +266,8 @@
       "role": "guardian",
       "gender": "m",
       "group": false,
-      "context": "The monk Bahira told Muhammad's uncle and guardian Abu Talib, 'Take your nephew back'",
-      "confidence": 0.9,
+      "context": "The monk Bahira told Muhammad's uncle and guardian Abu Talib",
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -280,7 +280,7 @@
       "gender": "m",
       "group": false,
       "context": "his first vision of Gabriel and revelation of the Qur'an",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -289,10 +289,10 @@
       "title": null,
       "epithet": "the Messiah, the son of Mary",
       "toponym": null,
-      "role": "prophet",
+      "role": "religious figure",
       "gender": "m",
       "group": false,
-      "context": "of the Messiah, the son of Mary, lords besides God; though they were ordered to serve one God only",
+      "context": "of the Messiah, the son of Mary, lords besides God",
       "confidence": 0.9,
       "source_offset": null
     },
@@ -302,23 +302,23 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": null,
+      "role": "religious figure",
       "gender": "f",
       "group": false,
-      "context": "of the Messiah, the son of Mary, lords besides God",
+      "context": "the Messiah, the son of Mary, lords besides God",
       "confidence": 0.85,
       "source_offset": null
     },
     {
       "name": "'Umar",
       "raw_mention": "'Umar",
-      "title": "Caliph, Commander of the Faithful",
-      "epithet": null,
+      "title": "caliph",
+      "epithet": "the Commander of the Faithful",
       "toponym": null,
       "role": "caliph",
       "gender": "m",
       "group": false,
-      "context": "The caliph 'Umar's (ruled 634 644) treaty with Jerusalem is typical of many other treaties",
+      "context": "The caliph 'Umar's (ruled 634 644) treaty with Jerusalem is typical",
       "confidence": 0.95,
       "source_offset": null
     },
@@ -328,7 +328,7 @@
       "title": null,
       "epithet": "the great defender of icons",
       "toponym": "Damascus",
-      "role": "minister, monk",
+      "role": "monk, minister",
       "gender": "m",
       "group": false,
       "context": "The most famous is perhaps the great defender of icons, John of Damascus (655 750)",
@@ -341,7 +341,7 @@
       "title": null,
       "epithet": "Joannitius",
       "toponym": null,
-      "role": "scholar, translator",
+      "role": "scholar",
       "gender": "m",
       "group": false,
       "context": "Christians such as Hunayn ibn Ishaq (Joannitius) were the leaders of the famous translation academy",
@@ -349,16 +349,16 @@
       "source_offset": null
     },
     {
-      "name": "clerics",
-      "raw_mention": "clerics",
+      "name": "Umayyads",
+      "raw_mention": "the Umayyads",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious group",
+      "role": "dynasty",
       "gender": "unknown",
       "group": true,
-      "context": "They make of their clerics [qassisin] and monks [ruhban], and of the Messiah",
-      "confidence": 0.75,
+      "context": "a prominent minister for the Umayyads at Damascus before taking orders",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -367,37 +367,24 @@
       "title": null,
       "epithet": null,
       "toponym": "Egypt",
-      "role": "religious/ethnic group",
+      "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "Coptic monasticism in Egypt flourished under Islam and may have reached its height",
-      "confidence": 0.7,
+      "context": "Coptic monasticism in Egypt flourished under Islam",
+      "confidence": 0.75,
       "source_offset": null
     },
     {
-      "name": "Umayyads",
-      "raw_mention": "the Umayyads",
-      "title": null,
-      "epithet": null,
-      "toponym": "Damascus",
-      "role": "dynasty/ruling group",
-      "gender": "unknown",
-      "group": true,
-      "context": "originally a prominent minister for the Umayyads at Damascus before taking orders",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
-      "name": "caliphs",
-      "raw_mention": "the caliphs",
+      "name": "clerics",
+      "raw_mention": "clerics [qassisin]",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "rulers",
+      "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "Under the caliphs, the literary and scholarly skills of Christian monks were highly prized",
-      "confidence": 0.8,
+      "context": "They make of their clerics [qassisin] and monks [ruhban], and of the Messiah",
+      "confidence": 0.75,
       "source_offset": null
     },
     {
@@ -411,19 +398,6 @@
       "group": true,
       "context": "Believers, many are the clerics and the monks who defraud men of their possessions",
       "confidence": 0.7,
-      "source_offset": null
-    },
-    {
-      "name": "followers of God",
-      "raw_mention": "his followers",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "religious group",
-      "gender": "unknown",
-      "group": true,
-      "context": "We gave him the Gospel, and put compassion and mercy in the hearts of his followers",
-      "confidence": 0.65,
       "source_offset": null
     },
     {
@@ -453,16 +427,16 @@
       "source_offset": null
     },
     {
-      "name": "Egyptian government",
-      "raw_mention": "Egyptian government",
-      "title": null,
+      "name": "Baybars",
+      "raw_mention": "Baybars",
+      "title": "Sultan",
       "epithet": null,
-      "toponym": "Egypt",
-      "role": "political entity",
-      "gender": "unknown",
-      "group": true,
-      "context": "relations between the Egyptian government and the Coptic monks generally remained good",
-      "confidence": 0.5,
+      "toponym": null,
+      "role": "Mamluk sultan",
+      "gender": "m",
+      "group": false,
+      "context": "the late thirteenth century Egyptian Mamluk sultan Baybars noted for his pursuit of jihad, or holy war, against the Crusaders",
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -479,20 +453,7 @@
       "source_offset": null
     },
     {
-      "name": "Sultan Baybars",
-      "raw_mention": "Mamluk sultan Baybars",
-      "title": "Sultan",
-      "epithet": null,
-      "toponym": null,
-      "role": "Mamluk sultan",
-      "gender": "m",
-      "group": false,
-      "context": "the late thirteenth century Egyptian Mamluk sultan Baybars noted for his pursuit of jihad",
-      "confidence": 0.95,
-      "source_offset": null
-    },
-    {
-      "name": "Orthodox monks",
+      "name": "Orthodox",
       "raw_mention": "Orthodox",
       "title": null,
       "epithet": null,
@@ -505,7 +466,7 @@
       "source_offset": null
     },
     {
-      "name": "Syriac monks",
+      "name": "Syriac",
       "raw_mention": "Syriac",
       "title": null,
       "epithet": null,
@@ -514,11 +475,11 @@
       "gender": "unknown",
       "group": true,
       "context": "Orthodox, Syriac, Coptic, and Nestorian monasticism all survived in Islamic lands",
-      "confidence": 0.7,
+      "confidence": 0.65,
       "source_offset": null
     },
     {
-      "name": "Nestorian monks",
+      "name": "Nestorian",
       "raw_mention": "Nestorian",
       "title": null,
       "epithet": null,
@@ -527,59 +488,20 @@
       "gender": "unknown",
       "group": true,
       "context": "Orthodox, Syriac, Coptic, and Nestorian monasticism all survived in Islamic lands",
-      "confidence": 0.7,
+      "confidence": 0.65,
       "source_offset": null
     },
     {
-      "name": "Latin Catholic monks",
+      "name": "Latin Catholics",
       "raw_mention": "Latin Catholics",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "monks",
+      "role": "Christian group",
       "gender": "unknown",
       "group": true,
       "context": "the monks were now Latin Catholics, who frequently had little or no understanding of Islam",
       "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "Muslim peoples",
-      "raw_mention": "Muslim peoples",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "religious group",
-      "gender": "unknown",
-      "group": true,
-      "context": "determined to dominate Muslim peoples and holy places",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
-      "name": "Eastern Christian monks",
-      "raw_mention": "ascetic otherworldly monks of Eastern Christianity",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "monks",
-      "gender": "unknown",
-      "group": true,
-      "context": "unlike the ascetic otherworldly monks of Eastern Christianity with whom Muslim rulers were familiar",
-      "confidence": 0.75,
-      "source_offset": null
-    },
-    {
-      "name": "Muslim rulers",
-      "raw_mention": "Muslim rulers",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "ruler",
-      "gender": "unknown",
-      "group": true,
-      "context": "Muslim rulers were frequently willing to make truces, treaties, and even alliances with the Orders",
-      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -588,7 +510,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "warrior monks",
+      "role": "military monks",
       "gender": "unknown",
       "group": true,
       "context": "the Crusades brought the warrior monks of the Military Orders, men who explicitly sought the destruction of Islam",
@@ -609,19 +531,6 @@
       "source_offset": null
     },
     {
-      "name": "Muslim writers",
-      "raw_mention": "Muslim writers",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "writers",
-      "gender": "unknown",
-      "group": true,
-      "context": "the rising importance of the Orders began to attract the attention of Muslim writers",
-      "confidence": 0.75,
-      "source_offset": null
-    },
-    {
       "name": "Ibn al Qalanisi",
       "raw_mention": "Ibn al Qalanisi",
       "title": null,
@@ -635,42 +544,29 @@
       "source_offset": null
     },
     {
+      "name": "Franks",
+      "raw_mention": "the Franks",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "Crusader collective",
+      "gender": "unknown",
+      "group": true,
+      "context": "Arab sources recognize the Military Orders as distinct groups among the Franks",
+      "confidence": 0.95,
+      "source_offset": null
+    },
+    {
       "name": "Usamah ibn Munqidh",
       "raw_mention": "Usamah ibn Munqidh",
       "title": null,
       "epithet": null,
       "toponym": "Shayzar",
-      "role": "nobleman, mercenary, author",
+      "role": "nobleman, lord, mercenary",
       "gender": "m",
       "group": false,
       "context": "A very revealing tale comes from Usamah ibn Munqidh, a Syrian nobleman and lord of Shayzar Castle",
       "confidence": 0.95,
-      "source_offset": null
-    },
-    {
-      "name": "Syrian nobleman",
-      "raw_mention": "Syrian nobleman",
-      "title": null,
-      "epithet": null,
-      "toponym": "Syria",
-      "role": "nobleman",
-      "gender": "m",
-      "group": false,
-      "context": "Usamah ibn Munqidh, a Syrian nobleman and lord of Shayzar Castle",
-      "confidence": 0.5,
-      "source_offset": null
-    },
-    {
-      "name": "Fatimids",
-      "raw_mention": "Fatimid",
-      "title": null,
-      "epithet": null,
-      "toponym": "Egypt",
-      "role": "dynasty",
-      "gender": "unknown",
-      "group": true,
-      "context": "served as a mercenary in Fatimid Egypt for a number of years",
-      "confidence": 0.75,
       "source_offset": null
     },
     {
@@ -687,19 +583,6 @@
       "source_offset": null
     },
     {
-      "name": "Franks",
-      "raw_mention": "Franks",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "crusader",
-      "gender": "unknown",
-      "group": true,
-      "context": "a small mosque which the Franks had converted into a church",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
       "name": "Moslems",
       "raw_mention": "Moslems",
       "title": null,
@@ -708,12 +591,25 @@
       "role": "religious group",
       "gender": "unknown",
       "group": true,
-      "context": "ruder in character than those who have become acclimatized and have held long association with the Moslems",
+      "context": "those who have become acclimatized and have held long association with the Moslems",
       "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "Frankish stranger",
+      "name": "Frankish lands",
+      "raw_mention": "Frankish",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "crusader group",
+      "gender": "unknown",
+      "group": true,
+      "context": "Everyone who is a fresh emigrant from the Frankish lands is ruder in character",
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "one of the Franks",
       "raw_mention": "one of the Franks",
       "title": null,
       "epithet": null,
@@ -721,34 +617,73 @@
       "role": "crusader",
       "gender": "m",
       "group": false,
-      "context": "one of the Franks rushed on me, got hold of me and turned my face eastward",
-      "confidence": 0.55,
+      "context": "upon which one of the Franks rushed on me, got hold of me and turned my face eastward",
+      "confidence": 0.6,
       "source_offset": null
     },
     {
-      "name": "Frankish lands",
-      "raw_mention": "Frankish lands",
+      "name": "Muslim rulers",
+      "raw_mention": "Muslim rulers",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "crusader origin",
+      "role": "ruler",
       "gender": "unknown",
       "group": true,
-      "context": "Everyone who is a fresh emigrant from the Frankish lands is ruder in character",
-      "confidence": 0.5,
+      "context": "Muslim rulers were frequently willing to make truces, treaties, and even alliances with the Orders",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "Frankish military units",
-      "raw_mention": "Frankish military units",
+      "name": "Muslim peoples",
+      "raw_mention": "Muslim peoples",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "military",
+      "role": "population group",
       "gender": "unknown",
       "group": true,
-      "context": "Most Arab texts from 1157 to 1180 simply mention the Orders as Frankish military units",
+      "context": "the Crusaders came as hostile triumphant conquerors determined to dominate Muslim peoples and holy places",
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "Muslim writers",
+      "raw_mention": "Muslim writers",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "writers",
+      "gender": "unknown",
+      "group": true,
+      "context": "In 1157, the rising importance of the Orders began to attract the attention of Muslim writers",
       "confidence": 0.75,
+      "source_offset": null
+    },
+    {
+      "name": "Arab",
+      "raw_mention": "Arab",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "ethnic group",
+      "gender": "unknown",
+      "group": true,
+      "context": "This was the prevailing Arab attitude towards monasticism at the beginning of the Crusades",
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "God",
+      "raw_mention": "God",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "deity",
+      "gender": "unknown",
+      "group": false,
+      "context": "It was not, however, revealed by God. This was the prevailing Arab attitude towards monasticism",
+      "confidence": 0.1,
       "source_offset": null
     },
     {
@@ -757,7 +692,7 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "Muslim author/witness",
+      "role": "Arab author/witness",
       "gender": "m",
       "group": false,
       "context": "for Usamah the knights Templar are examples of moderate toleration",
@@ -796,7 +731,7 @@
       "title": "Sultan",
       "epithet": null,
       "toponym": "Syria",
-      "role": "countercrusading sultan",
+      "role": "countercrusading Sultan",
       "gender": "m",
       "group": false,
       "context": "the rise of the two great countercrusading Sultans, Nur al Din of Syria (ruled 1146 1174)",
@@ -809,11 +744,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "military order member",
+      "role": "military order",
       "gender": "m",
       "group": true,
       "context": "The intransigence of the warrior monks was another matter.",
-      "confidence": 0.7,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
@@ -835,7 +770,7 @@
       "title": "Grand Master",
       "epithet": null,
       "toponym": "Blancfort",
-      "role": "Grand Master of the Templars",
+      "role": "Military Order leader",
       "gender": "m",
       "group": false,
       "context": "the Grand Master of the Templars Bertrand of Blancfort was captured by Nur al Din",
@@ -848,11 +783,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knights",
+      "role": "Military Order knights",
       "gender": "m",
       "group": true,
       "context": "captured by Nur al Din along with eighty seven knights near Banyas",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -862,7 +797,7 @@
       "epithet": null,
       "toponym": null,
       "role": "Crusader warriors",
-      "gender": "unknown",
+      "gender": "m",
       "group": true,
       "context": "He and his knights were held to ransom like any other Frankish warriors",
       "confidence": 0.8,
@@ -887,7 +822,7 @@
       "title": "Master",
       "epithet": null,
       "toponym": "Saint Amand",
-      "role": "Master of the Templars",
+      "role": "Military Order leader",
       "gender": "m",
       "group": false,
       "context": "Saladin captured Odo of Saint Amand, master of the Templars",
@@ -917,7 +852,7 @@
       "gender": "m",
       "group": false,
       "context": "Baldwin of Ibelin was ransomed for 150,000 dinars",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -930,7 +865,7 @@
       "gender": "m",
       "group": false,
       "context": "Hugh of Galilee for 55,000",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -939,7 +874,7 @@
       "title": "Grand Master",
       "epithet": null,
       "toponym": null,
-      "role": "Grand Master of the Templars",
+      "role": "Military Order leader",
       "gender": "m",
       "group": false,
       "context": "Saladin was willing to exchange Grand Master Odo for an influential Muslim prisoner",
@@ -966,10 +901,10 @@
       "epithet": null,
       "toponym": null,
       "role": "military",
-      "gender": "unknown",
+      "gender": "m",
       "group": true,
       "context": "Saladin specifically ordered the execution of crossbowmen and Muslim apostates",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -978,37 +913,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "apostates",
-      "gender": "unknown",
-      "group": true,
-      "context": "ordered the execution of crossbowmen and Muslim apostates who were in Crusader service",
-      "confidence": 0.7,
-      "source_offset": null
-    },
-    {
-      "name": "Islam",
-      "raw_mention": "Islam",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "religious collective",
-      "gender": "unknown",
-      "group": true,
-      "context": "the Orders were increasingly viewed as a serious threat to Islam",
-      "confidence": 0.5,
-      "source_offset": null
-    },
-    {
-      "name": "knights of the Orders",
-      "raw_mention": "knights of the Orders",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "Military Order knights",
+      "role": "religious group",
       "gender": "m",
       "group": true,
-      "context": "the knights of the Orders were not superheroes",
-      "confidence": 0.8,
+      "context": "execution of crossbowmen and Muslim apostates who were in Crusader service",
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -1017,11 +926,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "chronicler",
+      "role": "Arab historian",
       "gender": "m",
       "group": false,
-      "context": "Ibn al Athir succinctly described Saladin's policy towards the Military Orders",
-      "confidence": 0.92,
+      "context": "Ibn al Athir, one of the great Arab historians of the Crusades",
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -1034,7 +943,7 @@
       "gender": "m",
       "group": true,
       "context": "describes two hundred Templar and Hospitaller prisoners as the backbone of the Frankish armies",
-      "confidence": 0.7,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -1046,21 +955,8 @@
       "role": "Crusader military",
       "gender": "unknown",
       "group": true,
-      "context": "the backbone of the Frankish armies",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "monks of the Military Orders",
-      "raw_mention": "monks of the Military Orders",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "Military Order members",
-      "gender": "m",
-      "group": true,
-      "context": "Saladin's motives for executing the monks of the Military Orders after Hattin",
-      "confidence": 0.8,
+      "context": "as the backbone of the Frankish armies",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1073,7 +969,7 @@
       "gender": "m",
       "group": false,
       "context": "Among the dead was the commander of the Hospitallers, who was one of the most famous Frankish knights",
-      "confidence": 0.8,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1090,8 +986,21 @@
       "source_offset": null
     },
     {
+      "name": "Templars and Hospitallers",
+      "raw_mention": "Templars and Hospitallers",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "Military Orders",
+      "gender": "m",
+      "group": true,
+      "context": "the Templars and Hospitallers are the firebrands of the Franks",
+      "confidence": 0.95,
+      "source_offset": null
+    },
+    {
       "name": "Muslim people",
-      "raw_mention": "Muslim people",
+      "raw_mention": "the Muslim people",
       "title": null,
       "epithet": null,
       "toponym": null,
@@ -1099,7 +1008,7 @@
       "gender": "unknown",
       "group": true,
       "context": "Saladin saved the Muslim people from their evil",
-      "confidence": 0.8,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1108,7 +1017,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Damascus",
-      "role": "administrator/military deputy",
+      "role": "administrative/military deputy",
       "gender": "m",
       "group": false,
       "context": "He wrote to his deputy in Damascus ordering him to kill all of them",
@@ -1125,7 +1034,7 @@
       "gender": "unknown",
       "group": true,
       "context": "The legendary Assassins  fierce fanatical Islamic terrorists living in impregnable castles in the mountains of Syria",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -1138,7 +1047,7 @@
       "gender": "unknown",
       "group": true,
       "context": "renowned for their ability to intimidate and manipulate both Christian and Muslim rulers in the twelfth century",
-      "confidence": 0.75,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -1147,11 +1056,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knights",
+      "role": "knight",
       "gender": "m",
       "group": true,
-      "context": "Saladin's massacre of the knights of the Military Orders must be understood",
-      "confidence": 0.88,
+      "context": "The knights of the Military Orders simply refused to be intimidated by the threat of assassination.",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1160,11 +1069,11 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "courtier, scholar, secret agent",
+      "role": "courtier, scholar, traveler",
       "gender": "m",
       "group": false,
-      "context": "al Harawi seems to have served as a type of secret agent for Saladin",
-      "confidence": 0.95,
+      "context": "A noted scholar and traveler, al Harawi seems to have served as a type of secret agent for Saladin.",
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -1185,7 +1094,7 @@
       "raw_mention": "'Imad al Din al Isfahani",
       "title": null,
       "epithet": null,
-      "toponym": "Isfahani",
+      "toponym": "al Isfahani",
       "role": "chronicler",
       "gender": "m",
       "group": false,
@@ -1207,55 +1116,16 @@
       "source_offset": null
     },
     {
-      "name": "Joseph Booth",
-      "raw_mention": "Joseph Booth",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "modern individual",
-      "gender": "m",
-      "group": false,
-      "context": "The photograph... was purchased by Joseph Booth or Reba Booth during a mission to Turkey",
-      "confidence": 0.05,
-      "source_offset": null
-    },
-    {
-      "name": "Reba Booth",
-      "raw_mention": "Reba Booth",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "modern individual",
-      "gender": "f",
-      "group": false,
-      "context": "The photograph... was purchased by Joseph Booth or Reba Booth during a mission to Turkey",
-      "confidence": 0.05,
-      "source_offset": null
-    },
-    {
-      "name": "E. Leon Stubbs",
-      "raw_mention": "E. Leon Stubbs",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "modern individual",
-      "gender": "m",
-      "group": false,
-      "context": "Courtesy E. Leon Stubbs",
-      "confidence": 0.05,
-      "source_offset": null
-    },
-    {
       "name": "Khwarazmians",
       "raw_mention": "Khwarazmians",
       "title": null,
       "epithet": "a Turkish people",
       "toponym": null,
       "role": "military group",
-      "gender": "unknown",
+      "gender": "m",
       "group": true,
       "context": "when the Khwarazmians (a Turkish people) took Jerusalem from the Crusaders in 1244",
-      "confidence": 0.9,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1267,8 +1137,8 @@
       "role": "chronicler",
       "gender": "m",
       "group": false,
-      "context": "The feelings of the Muslims... are well summarized by Ibn Zaki: 'I praise [God]'",
-      "confidence": 0.9,
+      "context": "are well summarized by Ibn Zaki: 'I praise [God] ... for his cleansing of His Holy House'",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1281,29 +1151,81 @@
       "gender": "m",
       "group": false,
       "context": "Imad al Din described the horrible details of execution of the Military Orders after the battle",
-      "confidence": 0.92,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
-      "name": "scholars and Sufis",
-      "raw_mention": "a whole band of scholars and Sufis [mystics]",
+      "name": "Sultan",
+      "raw_mention": "The Sultan [Saladin]",
+      "title": "Sultan",
+      "epithet": null,
+      "toponym": null,
+      "role": "sultan",
+      "gender": "m",
+      "group": false,
+      "context": "The Sultan [Saladin] sought out the Templars and Hospitallers who had been captured",
+      "confidence": 0.85,
+      "source_offset": null
+    },
+    {
+      "name": "army",
+      "raw_mention": "the army",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious group",
-      "gender": "unknown",
+      "role": "military",
+      "gender": "m",
       "group": true,
-      "context": "With him was a whole band of scholars and Sufis [mystics] and a certain number of devout men",
+      "context": "he assigned fifty dinars to every man who had taken one of them prisoner, and immediately the army brought forward",
+      "confidence": 0.6,
+      "source_offset": null
+    },
+    {
+      "name": "scholars",
+      "raw_mention": "a whole band of scholars",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious scholars",
+      "gender": "m",
+      "group": true,
+      "context": "With him was a whole band of scholars and Sufis and a certain number of devout men",
+      "confidence": 0.65,
+      "source_offset": null
+    },
+    {
+      "name": "Sufis",
+      "raw_mention": "Sufis",
+      "title": null,
+      "epithet": "mystics",
+      "toponym": null,
+      "role": "mystics",
+      "gender": "m",
+      "group": true,
+      "context": "a whole band of scholars and Sufis [mystics] and a certain number of devout men and ascetics",
       "confidence": 0.7,
       "source_offset": null
     },
     {
-      "name": "amirs",
-      "raw_mention": "amirs [commanders]",
+      "name": "devout men and ascetics",
+      "raw_mention": "a certain number of devout men and ascetics",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "military commanders",
+      "role": "religious",
+      "gender": "m",
+      "group": true,
+      "context": "Sufis and a certain number of devout men and ascetics; each begged to be allowed to kill one of them",
+      "confidence": 0.55,
+      "source_offset": null
+    },
+    {
+      "name": "amirs",
+      "raw_mention": "the amirs",
+      "title": null,
+      "epithet": "commanders",
+      "toponym": null,
+      "role": "commanders",
       "gender": "m",
       "group": true,
       "context": "the troops were drawn up in their ranks, the amirs [commanders] stood in double file",
@@ -1311,29 +1233,42 @@
       "source_offset": null
     },
     {
-      "name": "Ayyubid Confederation",
-      "raw_mention": "Ayyubid Confederation",
+      "name": "unbelievers",
+      "raw_mention": "the unbelievers",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "political/military confederation",
-      "gender": "unknown",
+      "role": "captives",
+      "gender": "m",
       "group": true,
-      "context": "Factionalism in the Ayyubid Confederation, 1193 1250",
-      "confidence": 0.8,
+      "context": "Saladin, his face joyful, was sitting on his dais; the unbelievers showed black despair",
+      "confidence": 0.6,
       "source_offset": null
     },
     {
-      "name": "unbelievers",
-      "raw_mention": "unbelievers",
+      "name": "troops",
+      "raw_mention": "the troops",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious group (derogatory)",
-      "gender": "unknown",
+      "role": "military",
+      "gender": "m",
       "group": true,
-      "context": "Saladin, his face joyful, was sitting on his dais; the unbelievers showed black despair",
-      "confidence": 0.65,
+      "context": "the unbelievers showed black despair, the troops were drawn up in their ranks",
+      "confidence": 0.6,
+      "source_offset": null
+    },
+    {
+      "name": "Ayyubid",
+      "raw_mention": "Ayyubid",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "dynasty",
+      "gender": "m",
+      "group": true,
+      "context": "Factionalism in the Ayyubid Confederation, 1193 1250",
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -1358,7 +1293,7 @@
       "role": "prince",
       "gender": "unknown",
       "group": true,
-      "context": "Some Ayyubid princes actually began to ally themselves with the Military Orders in an attempt to gain political advantages",
+      "context": "Some Ayyubid princes actually began to ally themselves with the Military Orders",
       "confidence": 0.85,
       "source_offset": null
     },
@@ -1385,7 +1320,7 @@
       "gender": "unknown",
       "group": true,
       "context": "ceded Ascalon to Frankish barons allied with the Templars, hoping to undermine their alliance",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -1410,21 +1345,8 @@
       "role": "general",
       "gender": "m",
       "group": false,
-      "context": "Sultan Isma'il of Damascus allied with the Orders against Egypt, his general Ibrahim was allowed to stay in the monastic house of the Templars",
+      "context": "his general Ibrahim was allowed to stay in the monastic house of the Templars in Acre",
       "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "Sultan Isma'il of Damascus",
-      "raw_mention": "Sultan Isma'il of Damascus",
-      "title": "Sultan",
-      "epithet": null,
-      "toponym": "Damascus",
-      "role": "sultan",
-      "gender": "m",
-      "group": false,
-      "context": "when Sultan Isma'il of Damascus allied with the Orders against Egypt, his general Ibrahim was allowed to stay",
-      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -1436,60 +1358,8 @@
       "role": "slave",
       "gender": "unknown",
       "group": true,
-      "context": "One thousand Arab slaves were engaged in building Safed Castle for the Templars, and a plot was undertaken to free them",
+      "context": "One thousand Arab slaves were engaged in building Safed Castle for the Templars",
       "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "Sultan Isma'il",
-      "raw_mention": "Sultan Isma'il",
-      "title": "Sultan",
-      "epithet": null,
-      "toponym": null,
-      "role": "sultan",
-      "gender": "m",
-      "group": false,
-      "context": "But when Sultan Isma'il heard of it, rather than offering assistance to the plotters, he revealed the plan to the Templars",
-      "confidence": 0.95,
-      "source_offset": null
-    },
-    {
-      "name": "Muslim slaves",
-      "raw_mention": "Muslim slaves",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "slave",
-      "gender": "unknown",
-      "group": true,
-      "context": "Isma'il was willing to acquiesce in the death of a thousand Muslim slaves in order to maintain his alliance with the Templars",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
-      "name": "Christian princes",
-      "raw_mention": "Christian ... princes",
-      "title": null,
-      "epithet": null,
-      "toponym": "Palestine",
-      "role": "prince",
-      "gender": "unknown",
-      "group": true,
-      "context": "the never ending Machiavellian struggle for power among the various Christian and Muslim princes of Palestine",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
-      "name": "Muslim princes",
-      "raw_mention": "Muslim princes",
-      "title": null,
-      "epithet": null,
-      "toponym": "Palestine",
-      "role": "prince",
-      "gender": "unknown",
-      "group": true,
-      "context": "the never ending Machiavellian struggle for power among the various Christian and Muslim princes of Palestine",
-      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1498,36 +1368,23 @@
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "sultanate",
+      "role": "ruling dynasty",
       "gender": "unknown",
       "group": true,
-      "context": "The Mamluks and the Expulsion of the Military Orders, 1250 1291. The rise of the Mamluk sultans in 1250",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "Mamluk sultans",
-      "raw_mention": "Mamluk sultans",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "sultan",
-      "gender": "unknown",
-      "group": true,
-      "context": "The rise of the Mamluk sultans in 1250 initiated the final phase of Arab relations with the Military Orders",
-      "confidence": 0.85,
+      "context": "the Mamluks were permitting Western monks to visit, worship, and remain in the Holy Land",
+      "confidence": 0.95,
       "source_offset": null
     },
     {
       "name": "slave soldiers",
       "raw_mention": "slave soldiers",
       "title": null,
-      "epithet": "mamluk",
+      "epithet": null,
       "toponym": null,
       "role": "soldier",
       "gender": "unknown",
       "group": true,
-      "context": "these guards were slowly transformed into elite regiments numbering in the thousands. In the succession struggles",
+      "context": "For centuries Muslim princes had been using slave soldiers  mamluk in Arabic  as bodyguards",
       "confidence": 0.8,
       "source_offset": null
     },
@@ -1545,19 +1402,6 @@
       "source_offset": null
     },
     {
-      "name": "leaders of slave soldiers",
-      "raw_mention": "leaders of these slave soldiers",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "leader",
-      "gender": "unknown",
-      "group": true,
-      "context": "the leaders of these slave soldiers managed to seize the throne, inaugurating the era of the Mamluk sultans",
-      "confidence": 0.8,
-      "source_offset": null
-    },
-    {
       "name": "Mamluk sultans of Egypt",
       "raw_mention": "Mamluk sultans of Egypt",
       "title": null,
@@ -1566,21 +1410,8 @@
       "role": "sultan",
       "gender": "unknown",
       "group": true,
-      "context": "inaugurating the era of the Mamluk sultans of Egypt, which lasted until the Ottoman conquest of Egypt in 1517",
-      "confidence": 0.85,
-      "source_offset": null
-    },
-    {
-      "name": "Mamluk sultanate",
-      "raw_mention": "Mamluk sultanate",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "sultanate",
-      "gender": "unknown",
-      "group": true,
-      "context": "Founded by rebellious slaves and usurpers, the Mamluk sultanate rested on shaky ideological foundations",
-      "confidence": 0.85,
+      "context": "inaugurating the era of the Mamluk sultans of Egypt, which lasted until the Ottoman conquest",
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -1597,94 +1428,81 @@
       "source_offset": null
     },
     {
-      "name": "Baybars",
-      "raw_mention": "Baybars",
-      "title": "warlord",
-      "epithet": null,
-      "toponym": null,
-      "role": "sultan",
-      "gender": "m",
-      "group": false,
-      "context": "under the great warlords Baybars (1260 1277) and Qalawun (1279 1290), the Mamluks of Egypt were able",
-      "confidence": 0.95,
-      "source_offset": null
-    },
-    {
       "name": "Qalawun",
       "raw_mention": "Qalawun",
-      "title": "warlord",
+      "title": "Sultan",
       "epithet": null,
       "toponym": null,
       "role": "sultan",
       "gender": "m",
       "group": false,
-      "context": "under the great warlords Baybars (1260 1277) and Qalawun (1279 1290), the Mamluks of Egypt",
+      "context": "under the great warlords Baybars (1260 1277) and Qalawun (1279 1290)",
       "confidence": 0.95,
       "source_offset": null
     },
     {
-      "name": "Mamluks of Egypt",
-      "raw_mention": "Mamluks of Egypt",
-      "title": null,
-      "epithet": null,
-      "toponym": "Egypt",
-      "role": "sultanate",
-      "gender": "unknown",
-      "group": true,
-      "context": "the Mamluks of Egypt were able both to prevent the Mongols from conquering Syria and Palestine",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "Crusader kingdom",
-      "raw_mention": "Crusader kingdom",
+      "name": "Hospitaller",
+      "raw_mention": "Hospitaller",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "kingdom",
+      "role": "military order",
       "gender": "unknown",
       "group": true,
-      "context": "to prevent the Mongols from conquering Syria and Palestine and to dismember the remnants of the Crusader kingdom",
+      "context": "Baybars does not seem to have made use of any special anti Templar or Hospitaller propaganda",
       "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "One Templar",
-      "raw_mention": "One Templar",
+      "name": "Muslim princes",
+      "raw_mention": "Muslim princes",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
-      "gender": "m",
-      "group": false,
-      "context": "One Templar, who had once eaten with Baybars and therefore had a right to guest protection, was spared; he converted to Islam",
+      "role": "prince",
+      "gender": "unknown",
+      "group": true,
+      "context": "the never ending Machiavellian struggle for power among the various Christian and Muslim princes of Palestine",
       "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "Hospitaller prisoners",
-      "raw_mention": "Hospitaller prisoners",
+      "name": "Christian princes",
+      "raw_mention": "Christian princes",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
+      "role": "prince",
       "gender": "unknown",
       "group": true,
-      "context": "Baybars massacred Templar and Hospitaller prisoners after his successful siege of the Templar fortress of Safad",
+      "context": "the never ending Machiavellian struggle for power among the various Christian and Muslim princes of Palestine",
       "confidence": 0.85,
       "source_offset": null
     },
     {
-      "name": "Templar prisoners",
-      "raw_mention": "Templar ... prisoners",
+      "name": "Muslim slaves",
+      "raw_mention": "Muslim slaves",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "knight",
+      "role": "slave",
       "gender": "unknown",
       "group": true,
-      "context": "Baybars massacred Templar and Hospitaller prisoners after his successful siege of the Templar fortress of Safad in Galilee",
-      "confidence": 0.85,
+      "context": "Isma'il was willing to acquiesce in the death of a thousand Muslim slaves in order to maintain his alliance",
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "Ottomans",
+      "raw_mention": "Ottoman",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "conqueror",
+      "gender": "unknown",
+      "group": true,
+      "context": "which lasted until the Ottoman conquest of Egypt in 1517",
+      "confidence": 0.75,
       "source_offset": null
     },
     {
@@ -1719,7 +1537,7 @@
       "title": "frère",
       "epithet": null,
       "toponym": null,
-      "role": "Grand Master of the Hospitallers",
+      "role": "Hospitaller leader",
       "gender": "m",
       "group": false,
       "context": "This letter is addressed to frère Hugues — may God make him one of those who do not oppose destiny",
@@ -1736,7 +1554,7 @@
       "gender": "unknown",
       "group": true,
       "context": "The knights of the Temple, with many refugee civilians, had shut themselves inside their huge tower",
-      "confidence": 0.8,
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1762,7 +1580,7 @@
       "gender": "m",
       "group": false,
       "context": "when the amir Kitbugha al Mansuri had gone up (to receive their surrender) they had seized and killed him",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "source_offset": null
     },
     {
@@ -1784,7 +1602,7 @@
       "title": "Saint",
       "epithet": null,
       "toponym": null,
-      "role": "friar founder",
+      "role": "friar/founder",
       "gender": "m",
       "group": false,
       "context": "Franciscan tradition maintains that in 1219 St. Francis himself obtained permission from the Sultan",
@@ -1797,7 +1615,7 @@
       "title": "Sultan",
       "epithet": null,
       "toponym": null,
-      "role": "Ayyubid sultan",
+      "role": "sultan",
       "gender": "m",
       "group": false,
       "context": "St. Francis himself obtained permission from the Sultan Al Salih Isma'il (1245 1249)",
@@ -1857,6 +1675,45 @@
       "source_offset": null
     },
     {
+      "name": "Western European Christians",
+      "raw_mention": "Western European Christians",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious/ethnic group",
+      "gender": "unknown",
+      "group": true,
+      "context": "did not end Arab relations with Western European Christians",
+      "confidence": 0.7,
+      "source_offset": null
+    },
+    {
+      "name": "Mamluk sultans",
+      "raw_mention": "Mamluk sultan",
+      "title": "Sultan",
+      "epithet": null,
+      "toponym": null,
+      "role": "ruler",
+      "gender": "unknown",
+      "group": true,
+      "context": "There were many advantages that Mamluk sultan hoped to obtain from the revitalization of the Franciscan presence",
+      "confidence": 0.85,
+      "source_offset": null
+    },
+    {
+      "name": "Nicholas IV",
+      "raw_mention": "Nicholas IV",
+      "title": "Pope",
+      "epithet": null,
+      "toponym": null,
+      "role": "pope",
+      "gender": "m",
+      "group": false,
+      "context": "their accommodation with Nicholas IV over a Franciscan presence in the Holy Land",
+      "confidence": 0.9,
+      "source_offset": null
+    },
+    {
       "name": "Western pilgrims",
       "raw_mention": "Western pilgrims",
       "title": null,
@@ -1866,7 +1723,7 @@
       "gender": "unknown",
       "group": true,
       "context": "if the holy places were accessible to Western pilgrims, they might feel less inclination to attempt to retake those places",
-      "confidence": 0.75,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -1875,7 +1732,7 @@
       "title": null,
       "epithet": null,
       "toponym": "Outremer",
-      "role": "crusader settlers",
+      "role": "crusader population",
       "gender": "unknown",
       "group": true,
       "context": "the Franciscans could in a sense be held hostage for future good behavior of Franks in Outremer",
@@ -1897,11 +1754,11 @@
     },
     {
       "name": "al Ashraf Sha'ban",
-      "raw_mention": "al Ashraf Sha'ban (1363 1376)",
+      "raw_mention": "The Egyptian sultan al Ashraf Sha'ban (1363 1376)",
       "title": "Sultan",
       "epithet": "al Ashraf",
-      "toponym": null,
-      "role": "Egyptian sultan",
+      "toponym": "Egypt",
+      "role": "sultan",
       "gender": "m",
       "group": false,
       "context": "The Egyptian sultan al Ashraf Sha'ban (1363 1376) arrested and executed the Franciscans of Jerusalem",
@@ -1910,15 +1767,15 @@
     },
     {
       "name": "Franciscans of Jerusalem",
-      "raw_mention": "Franciscans of Jerusalem",
+      "raw_mention": "the Franciscans of Jerusalem",
       "title": null,
       "epithet": null,
       "toponym": "Jerusalem",
       "role": "monastic order",
       "gender": "unknown",
       "group": true,
-      "context": "arrested and executed the Franciscans of Jerusalem",
-      "confidence": 0.9,
+      "context": "al Ashraf Sha'ban arrested and executed the Franciscans of Jerusalem",
+      "confidence": 0.85,
       "source_offset": null
     },
     {
@@ -1926,11 +1783,37 @@
       "raw_mention": "Venetian merchants",
       "title": null,
       "epithet": null,
-      "toponym": null,
+      "toponym": "Venice",
       "role": "merchants",
       "gender": "unknown",
       "group": true,
       "context": "they must have received information on these events from the frequent visits of Venetian merchants to Alexandria",
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "Eastern Christians",
+      "raw_mention": "Eastern and Western Christians",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious group",
+      "gender": "unknown",
+      "group": true,
+      "context": "able to distinguish both between Eastern and Western Christians and between the various monastic orders",
+      "confidence": 0.75,
+      "source_offset": null
+    },
+    {
+      "name": "Western Christians",
+      "raw_mention": "Western Christians",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious group",
+      "gender": "unknown",
+      "group": true,
+      "context": "able to distinguish both between Eastern and Western Christians and between the various monastic orders",
       "confidence": 0.75,
       "source_offset": null
     },
@@ -1957,7 +1840,20 @@
       "gender": "unknown",
       "group": true,
       "context": "executed by Saladin for his barbarous attacks on Muslim pilgrims",
-      "confidence": 0.75,
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "enemies of God",
+      "raw_mention": "enemies of God",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious adversaries",
+      "gender": "unknown",
+      "group": true,
+      "context": "dedicated to fighting those who were perceived as enemies of God and of the Roman Catholic Church",
+      "confidence": 0.4,
       "source_offset": null
     },
     {
@@ -1967,10 +1863,10 @@
       "epithet": null,
       "toponym": null,
       "role": "military order members",
-      "gender": "m",
+      "gender": "unknown",
       "group": true,
       "context": "were also 'knights of Christ,' dedicated to fighting those who were perceived as enemies of God",
-      "confidence": 0.65,
+      "confidence": 0.7,
       "source_offset": null
     },
     {
@@ -1983,7 +1879,20 @@
       "gender": "unknown",
       "group": true,
       "context": "On the relations between the Byzantines and pre Islamic Arabs",
-      "confidence": 0.75,
+      "confidence": 0.85,
+      "source_offset": null
+    },
+    {
+      "name": "pre Islamic Arabs",
+      "raw_mention": "pre Islamic Arabs",
+      "title": null,
+      "epithet": "pre Islamic",
+      "toponym": null,
+      "role": "ethnic group",
+      "gender": "unknown",
+      "group": true,
+      "context": "On the relations between the Byzantines and pre Islamic Arabs",
+      "confidence": 0.8,
       "source_offset": null
     },
     {
@@ -1996,7 +1905,7 @@
       "gender": "m",
       "group": false,
       "context": "Khalid ibn al Walid's treaty with Damascus states: This is what Khalid b. Walid gave to the inhabitants of Damascus.",
-      "confidence": 0.95,
+      "confidence": 0.9,
       "source_offset": null
     },
     {
@@ -2009,6 +1918,32 @@
       "gender": "unknown",
       "group": true,
       "context": "This is what Khalid b. Walid gave to the inhabitants of Damascus. He gave them security for their persons, property, churches",
+      "confidence": 0.75,
+      "source_offset": null
+    },
+    {
+      "name": "the caliphs",
+      "raw_mention": "the caliphs",
+      "title": "Caliph",
+      "epithet": null,
+      "toponym": null,
+      "role": "rulers",
+      "gender": "unknown",
+      "group": true,
+      "context": "they have alliance with God, and the protection of His Prophet, the caliphs, and the believers",
+      "confidence": 0.7,
+      "source_offset": null
+    },
+    {
+      "name": "the believers",
+      "raw_mention": "the believers",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious community",
+      "gender": "unknown",
+      "group": true,
+      "context": "they have alliance with God, and the protection of His Prophet, the caliphs, and the believers",
       "confidence": 0.6,
       "source_offset": null
     },
@@ -2026,138 +1961,125 @@
       "source_offset": null
     },
     {
-      "name": "William",
-      "raw_mention": "William, Archbishop of Tyre",
-      "title": "Archbishop",
-      "epithet": null,
-      "toponym": "Tyre",
-      "role": "chronicler, crusader",
-      "gender": "m",
-      "group": false,
-      "context": "William, Archbishop of Tyre, A History of Deeds Done beyond the Sea",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "Ibn al Qaysarani",
-      "raw_mention": "Ibn al Qaysarani",
+      "name": "Constantine",
+      "raw_mention": "Constantine's Sword",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "historian",
+      "role": "emperor",
       "gender": "m",
       "group": false,
-      "context": "Ibn al Qaysarani, quoted in Hillenbrand, The Crusades, 151",
+      "context": "James Carroll, Constantine's Sword: The Church and the Jews, a History",
+      "confidence": 0.3,
+      "source_offset": null
+    },
+    {
+      "name": "the Templars",
+      "raw_mention": "the Templars",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "military order",
+      "gender": "m",
+      "group": true,
+      "context": "the major historians do not mention the fall of the Templars",
+      "confidence": 0.8,
+      "source_offset": null
+    },
+    {
+      "name": "the Military Orders",
+      "raw_mention": "the Military Orders",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "military orders",
+      "gender": "m",
+      "group": true,
+      "context": "the specific targeting of the Military Orders as special enemies of Islam continued after the Crusades",
       "confidence": 0.75,
       "source_offset": null
     },
     {
-      "name": "Sultan Baybars I",
-      "raw_mention": "Sultan Baybars I",
-      "title": "Sultan",
-      "epithet": "the Lion of Egypt",
-      "toponym": "Egypt",
-      "role": "sultan",
-      "gender": "m",
-      "group": false,
-      "context": "The Lion of Egypt: Sultan Baybars I and the Near East in the Thirteenth Century",
-      "confidence": 0.9,
-      "source_offset": null
-    },
-    {
-      "name": "Ilkhanids",
-      "raw_mention": "Ilkhanid",
+      "name": "Islam (personified)",
+      "raw_mention": "Islam",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "dynasty",
+      "role": "religion",
       "gender": "unknown",
       "group": true,
-      "context": "The Mamluk Ilkhanid War, 1260 1281",
-      "confidence": 0.65,
-      "source_offset": null
-    },
-    {
-      "name": "Frankish or Latin Clergy",
-      "raw_mention": "Frankish or Latin Clergy",
-      "title": null,
-      "epithet": null,
-      "toponym": null,
-      "role": "religious group",
-      "gender": "unknown",
-      "group": true,
-      "context": "The Third Return of the Frankish or Latin Clergy to the Custody and Service of the Holy Places",
-      "confidence": 0.7,
+      "context": "special enemies of Islam continued after the Crusades in the policies of the Ottoman sultans",
+      "confidence": 0.15,
       "source_offset": null
     },
     {
       "name": "Ottoman sultans",
-      "raw_mention": "Ottoman sultans",
+      "raw_mention": "the Ottoman sultans",
       "title": "Sultan",
-      "epithet": null,
+      "epithet": "Ottoman",
       "toponym": null,
       "role": "rulers",
       "gender": "m",
       "group": true,
-      "context": "the specific targeting of the Military Orders as special enemies of Islam continued after the Crusades in the policies of the Ottoman sultans",
+      "context": "continued after the Crusades in the policies of the Ottoman sultans",
       "confidence": 0.7,
       "source_offset": null
     },
     {
       "name": "Greek Christians",
-      "raw_mention": "Greek...Christians",
+      "raw_mention": "Greek",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious/ethnic group",
+      "role": "Christian group",
       "gender": "unknown",
       "group": true,
       "context": "numerous accommodations were made with Greek, Armenian, Georgian, and Syrian Christians and monks",
-      "confidence": 0.8,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
       "name": "Armenian Christians",
-      "raw_mention": "Armenian...Christians",
+      "raw_mention": "Armenian",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious/ethnic group",
+      "role": "Christian group",
       "gender": "unknown",
       "group": true,
       "context": "numerous accommodations were made with Greek, Armenian, Georgian, and Syrian Christians and monks",
-      "confidence": 0.8,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
       "name": "Georgian Christians",
-      "raw_mention": "Georgian...Christians",
+      "raw_mention": "Georgian",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious/ethnic group",
+      "role": "Christian group",
       "gender": "unknown",
       "group": true,
       "context": "numerous accommodations were made with Greek, Armenian, Georgian, and Syrian Christians and monks",
-      "confidence": 0.8,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
       "name": "Syrian Christians",
-      "raw_mention": "Syrian Christians",
+      "raw_mention": "Syrian",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "religious/ethnic group",
+      "role": "Christian group",
       "gender": "unknown",
       "group": true,
       "context": "numerous accommodations were made with Greek, Armenian, Georgian, and Syrian Christians and monks",
-      "confidence": 0.8,
+      "confidence": 0.75,
       "source_offset": null
     },
     {
-      "name": "Hospitallers of Rhodes",
-      "raw_mention": "Hospitallers of Rhodes",
+      "name": "the Hospitallers of Rhodes",
+      "raw_mention": "the Hospitallers of Rhodes",
       "title": null,
       "epithet": null,
       "toponym": "Rhodes",
@@ -2165,12 +2087,12 @@
       "gender": "m",
       "group": true,
       "context": "the Hospitallers of Rhodes and later Malta were continually targeted as special enemies of Islam",
-      "confidence": 0.9,
+      "confidence": 0.8,
       "source_offset": null
     },
     {
-      "name": "Hospitallers of Malta",
-      "raw_mention": "Hospitallers...Malta",
+      "name": "the Hospitallers of Malta",
+      "raw_mention": "later Malta",
       "title": null,
       "epithet": null,
       "toponym": "Malta",
@@ -2178,16 +2100,42 @@
       "gender": "m",
       "group": true,
       "context": "the Hospitallers of Rhodes and later Malta were continually targeted as special enemies of Islam",
-      "confidence": 0.9,
+      "confidence": 0.7,
+      "source_offset": null
+    },
+    {
+      "name": "the Jews",
+      "raw_mention": "the Jews",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious/ethnic group",
+      "gender": "unknown",
+      "group": true,
+      "context": "a general history of the relationship between Christian Europe and the Jews",
+      "confidence": 0.7,
+      "source_offset": null
+    },
+    {
+      "name": "Christian Europe",
+      "raw_mention": "Christian Europe",
+      "title": null,
+      "epithet": null,
+      "toponym": null,
+      "role": "religious/cultural collective",
+      "gender": "unknown",
+      "group": true,
+      "context": "the relationship between Christian Europe and the Jews",
+      "confidence": 0.6,
       "source_offset": null
     },
     {
       "name": "'Ali",
       "raw_mention": "'Ali",
-      "title": "caliph",
+      "title": "Caliph",
       "epithet": "the fourth caliph",
       "toponym": null,
-      "role": "caliph, cousin of Muhammad",
+      "role": "caliph",
       "gender": "m",
       "group": false,
       "context": "The calligraphic lion is a famous symbol of 'Ali, the fourth caliph and cousin of Muhammad",
@@ -2195,50 +2143,42 @@
       "source_offset": null
     },
     {
-      "name": "Felix Fabri",
-      "raw_mention": "Felix Fabri",
+      "name": "the Frankish or Latin Clergy",
+      "raw_mention": "the Frankish or Latin Clergy",
       "title": null,
-      "epithet": null,
+      "epithet": "Frankish or Latin",
       "toponym": null,
-      "role": "chronicler/wanderer",
+      "role": "clergy",
       "gender": "m",
-      "group": false,
-      "context": "Felix Fabri, The Book of the Wanderings of Felix Fabri",
-      "confidence": 0.75,
+      "group": true,
+      "context": "The Third Return of the Frankish or Latin Clergy to the Custody and Service of the Holy Places",
+      "confidence": 0.7,
       "source_offset": null
     },
     {
-      "name": "Elzear Horn",
-      "raw_mention": "Elzear Horn",
+      "name": "the Franciscans",
+      "raw_mention": "the Franciscans",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "chronicler",
+      "role": "religious order",
       "gender": "m",
-      "group": false,
-      "context": "Elzear Horn, Ichnographiae Monumentorum Terrae Sanctae (1724 1744)",
-      "confidence": 0.55,
-      "source_offset": null,
-      "post_medieval_penalty": {
-        "applied": true,
-        "strong_signals": 0,
-        "weak_signals": 1,
-        "reasons": [
-          "post_1500_date_context"
-        ]
-      }
+      "group": true,
+      "context": "For general background on the Franciscans in the Holy Land",
+      "confidence": 0.8,
+      "source_offset": null
     },
     {
-      "name": "Constantine",
-      "raw_mention": "Constantine's",
+      "name": "the Crusades (Crusaders)",
+      "raw_mention": "the Crusades",
       "title": null,
       "epithet": null,
       "toponym": null,
-      "role": "emperor (historical reference)",
-      "gender": "m",
-      "group": false,
-      "context": "Constantine's Sword: The Church and the Jews",
-      "confidence": 0.5,
+      "role": "military campaign",
+      "gender": "unknown",
+      "group": true,
+      "context": "continued after the Crusades in the policies of the Ottoman sultans",
+      "confidence": 0.35,
       "source_offset": null
     }
   ],
@@ -2340,6 +2280,22 @@
       "status": "no_match"
     },
     {
+      "person": "Jews",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "pagans",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "Bahira",
       "person_group": false,
       "candidates": [],
@@ -2364,15 +2320,7 @@
       "status": "no_match"
     },
     {
-      "person": "Jews",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "pagans",
+      "person": "monks",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2381,14 +2329,6 @@
     },
     {
       "person": "priests",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "monks",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2452,7 +2392,7 @@
       "status": "no_match"
     },
     {
-      "person": "clerics",
+      "person": "Umayyads",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2468,15 +2408,7 @@
       "status": "no_match"
     },
     {
-      "person": "Umayyads",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "caliphs",
+      "person": "clerics",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2485,14 +2417,6 @@
     },
     {
       "person": "Believers",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "followers of God",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2516,8 +2440,8 @@
       "status": "no_match"
     },
     {
-      "person": "Egyptian government",
-      "person_group": true,
+      "person": "Baybars",
+      "person_group": false,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -2532,15 +2456,7 @@
       "status": "no_match"
     },
     {
-      "person": "Sultan Baybars",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Orthodox monks",
+      "person": "Orthodox",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2548,7 +2464,7 @@
       "status": "no_match"
     },
     {
-      "person": "Syriac monks",
+      "person": "Syriac",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2556,7 +2472,7 @@
       "status": "no_match"
     },
     {
-      "person": "Nestorian monks",
+      "person": "Nestorian",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2564,31 +2480,7 @@
       "status": "no_match"
     },
     {
-      "person": "Latin Catholic monks",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Muslim peoples",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Eastern Christian monks",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Muslim rulers",
+      "person": "Latin Catholics",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2605,14 +2497,6 @@
     },
     {
       "person": "Military Orders",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Muslim writers",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2652,6 +2536,14 @@
       }
     },
     {
+      "person": "Franks",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "Usamah ibn Munqidh",
       "person_group": false,
       "candidates": [
@@ -2684,31 +2576,7 @@
       }
     },
     {
-      "person": "Syrian nobleman",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Fatimids",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Templar knights",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Franks",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -2724,14 +2592,6 @@
       "status": "no_match"
     },
     {
-      "person": "Frankish stranger",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Frankish lands",
       "person_group": true,
       "candidates": [],
@@ -2740,8 +2600,48 @@
       "status": "no_match"
     },
     {
-      "person": "Frankish military units",
+      "person": "one of the Franks",
+      "person_group": false,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Muslim rulers",
       "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Muslim peoples",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Muslim writers",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Arab",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "God",
+      "person_group": false,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -2934,22 +2834,6 @@
       "status": "no_match"
     },
     {
-      "person": "Islam",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "knights of the Orders",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Ibn al Athir",
       "person_group": false,
       "candidates": [
@@ -2960,7 +2844,7 @@
           "score": 1.0,
           "match_type": "exact",
           "evidence": "exact match: 'ibn al athir' ↔ 'Ibn al-Athir'",
-          "relevance": 0.449
+          "relevance": 0.7871
         }
       ],
       "top_candidate": {
@@ -2970,13 +2854,13 @@
         "score": 1.0,
         "match_type": "exact",
         "evidence": "exact match: 'ibn al athir' ↔ 'Ibn al-Athir'",
-        "relevance": 0.449
+        "relevance": 0.7871
       },
       "confidence": 1.0,
       "status": "high",
       "rerank": {
         "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.449,
+        "top_relevance": 0.7871,
         "min_relevance": 0.25,
         "veto": false
       }
@@ -2998,14 +2882,6 @@
       "status": "no_match"
     },
     {
-      "person": "monks of the Military Orders",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "commander of the Hospitallers",
       "person_group": false,
       "candidates": [],
@@ -3015,6 +2891,14 @@
     },
     {
       "person": "Frankish knights",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Templars and Hospitallers",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3094,30 +2978,6 @@
       "status": "no_match"
     },
     {
-      "person": "Joseph Booth",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Reba Booth",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "E. Leon Stubbs",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Khwarazmians",
       "person_group": true,
       "candidates": [],
@@ -3142,7 +3002,39 @@
       "status": "no_match"
     },
     {
-      "person": "scholars and Sufis",
+      "person": "Sultan",
+      "person_group": false,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "army",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "scholars",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Sufis",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "devout men and ascetics",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3158,7 +3050,7 @@
       "status": "no_match"
     },
     {
-      "person": "Ayyubid Confederation",
+      "person": "unbelievers",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3166,7 +3058,15 @@
       "status": "no_match"
     },
     {
-      "person": "unbelievers",
+      "person": "troops",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Ayyubid",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3222,14 +3122,6 @@
       "status": "no_match"
     },
     {
-      "person": "Sultan Isma'il of Damascus",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Arab slaves",
       "person_group": true,
       "candidates": [],
@@ -3238,47 +3130,7 @@
       "status": "no_match"
     },
     {
-      "person": "Sultan Isma'il",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Muslim slaves",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Christian princes",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Muslim princes",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Mamluks",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Mamluk sultans",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3302,23 +3154,7 @@
       "status": "no_match"
     },
     {
-      "person": "leaders of slave soldiers",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Mamluk sultans of Egypt",
-      "person_group": true,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Mamluk sultanate",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3334,14 +3170,6 @@
       "status": "no_match"
     },
     {
-      "person": "Baybars",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
       "person": "Qalawun",
       "person_group": false,
       "candidates": [],
@@ -3350,7 +3178,7 @@
       "status": "no_match"
     },
     {
-      "person": "Mamluks of Egypt",
+      "person": "Hospitaller",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3358,7 +3186,7 @@
       "status": "no_match"
     },
     {
-      "person": "Crusader kingdom",
+      "person": "Muslim princes",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3366,15 +3194,7 @@
       "status": "no_match"
     },
     {
-      "person": "One Templar",
-      "person_group": false,
-      "candidates": [],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match"
-    },
-    {
-      "person": "Hospitaller prisoners",
+      "person": "Christian princes",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3382,7 +3202,15 @@
       "status": "no_match"
     },
     {
-      "person": "Templar prisoners",
+      "person": "Muslim slaves",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Ottomans",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3494,6 +3322,46 @@
       "status": "no_match"
     },
     {
+      "person": "Western European Christians",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Mamluk sultans",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Nicholas IV",
+      "person_group": false,
+      "candidates": [
+        {
+          "outremer_id": "AUTH:CR60",
+          "outremer_name": "Nicholas of Montiéramey",
+          "type": "person",
+          "score": 0.7586,
+          "match_type": "fuzzy",
+          "evidence": "fuzzy match: 'nicholas iv' ↔ 'Nicholas of Montiéramey'",
+          "relevance": 0.0764
+        }
+      ],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match",
+      "rerank": {
+        "model": "jina-reranker-v2-base-multilingual",
+        "top_relevance": 0.0764,
+        "min_relevance": 0.25,
+        "veto": true
+      }
+    },
+    {
       "person": "Western pilgrims",
       "person_group": true,
       "candidates": [],
@@ -3542,6 +3410,22 @@
       "status": "no_match"
     },
     {
+      "person": "Eastern Christians",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Western Christians",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "Reynald de Chatillon",
       "person_group": false,
       "candidates": [
@@ -3574,6 +3458,14 @@
       "status": "no_match"
     },
     {
+      "person": "enemies of God",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "knights of Christ",
       "person_group": true,
       "candidates": [],
@@ -3583,6 +3475,14 @@
     },
     {
       "person": "Byzantines",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "pre Islamic Arabs",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3606,6 +3506,22 @@
       "status": "no_match"
     },
     {
+      "person": "the caliphs",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "the believers",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
       "person": "Baybars I",
       "person_group": false,
       "candidates": [],
@@ -3614,63 +3530,7 @@
       "status": "no_match"
     },
     {
-      "person": "William",
-      "person_group": false,
-      "candidates": [
-        {
-          "outremer_id": "AUTH:CR49",
-          "outremer_name": "William Rex",
-          "type": "person",
-          "score": 0.7778,
-          "match_type": "fuzzy",
-          "evidence": "fuzzy match: 'william' ↔ 'William Rex'",
-          "relevance": 0.1594
-        }
-      ],
-      "top_candidate": null,
-      "confidence": 0.0,
-      "status": "no_match",
-      "rerank": {
-        "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.1594,
-        "min_relevance": 0.25,
-        "veto": true
-      }
-    },
-    {
-      "person": "Ibn al Qaysarani",
-      "person_group": false,
-      "candidates": [
-        {
-          "outremer_id": "AUTH:CR196",
-          "outremer_name": "Ibn al-Qalanisi",
-          "type": "person",
-          "score": 0.7742,
-          "match_type": "fuzzy",
-          "evidence": "fuzzy match: 'ibn al qaysarani' ↔ 'Ibn al-Qalanisi'",
-          "relevance": 0.2744
-        }
-      ],
-      "top_candidate": {
-        "outremer_id": "AUTH:CR196",
-        "outremer_name": "Ibn al-Qalanisi",
-        "type": "person",
-        "score": 0.7742,
-        "match_type": "fuzzy",
-        "evidence": "fuzzy match: 'ibn al qaysarani' ↔ 'Ibn al-Qalanisi'",
-        "relevance": 0.2744
-      },
-      "confidence": 0.7742,
-      "status": "medium",
-      "rerank": {
-        "model": "jina-reranker-v2-base-multilingual",
-        "top_relevance": 0.2744,
-        "min_relevance": 0.25,
-        "veto": false
-      }
-    },
-    {
-      "person": "Sultan Baybars I",
+      "person": "Constantine",
       "person_group": false,
       "candidates": [],
       "top_candidate": null,
@@ -3678,7 +3538,7 @@
       "status": "no_match"
     },
     {
-      "person": "Ilkhanids",
+      "person": "the Templars",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3686,7 +3546,15 @@
       "status": "no_match"
     },
     {
-      "person": "Frankish or Latin Clergy",
+      "person": "the Military Orders",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Islam (personified)",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3734,7 +3602,7 @@
       "status": "no_match"
     },
     {
-      "person": "Hospitallers of Rhodes",
+      "person": "the Hospitallers of Rhodes",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3742,7 +3610,23 @@
       "status": "no_match"
     },
     {
-      "person": "Hospitallers of Malta",
+      "person": "the Hospitallers of Malta",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "the Jews",
+      "person_group": true,
+      "candidates": [],
+      "top_candidate": null,
+      "confidence": 0.0,
+      "status": "no_match"
+    },
+    {
+      "person": "Christian Europe",
       "person_group": true,
       "candidates": [],
       "top_candidate": null,
@@ -3758,24 +3642,24 @@
       "status": "no_match"
     },
     {
-      "person": "Felix Fabri",
-      "person_group": false,
+      "person": "the Frankish or Latin Clergy",
+      "person_group": true,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
       "status": "no_match"
     },
     {
-      "person": "Elzear Horn",
-      "person_group": false,
+      "person": "the Franciscans",
+      "person_group": true,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
       "status": "no_match"
     },
     {
-      "person": "Constantine",
-      "person_group": false,
+      "person": "the Crusades (Crusaders)",
+      "person_group": true,
       "candidates": [],
       "top_candidate": null,
       "confidence": 0.0,
@@ -3788,13 +3672,13 @@
     "reranker": {
       "model": "jina-reranker-v2-base-multilingual",
       "min_relevance": 0.25,
-      "checked": 7,
+      "checked": 6,
       "vetoed": 2,
       "errors": 0
     }
   },
   "text_sha256": "f740c53422effeef25ce42bf5ea3708bb659a7a63f0346d708444018d167261d",
-  "run_at": "2026-12-19T02:16:29.967828+00:00",
+  "run_at": "2026-12-20T02:16:17.799626+00:00",
   "recognition": null,
   "extraction_mode": "gpustack",
   "extraction_engine": {
@@ -3809,21 +3693,20 @@
   },
   "language_hint": null,
   "quality": {
-    "filtered_problem_entities": 15,
+    "filtered_problem_entities": 6,
     "feedback_store": "data/entity_feedback.json",
     "noise": {
-      "extracted_total": 186,
-      "kept": 171,
-      "filtered": 15,
+      "extracted_total": 173,
+      "kept": 167,
+      "filtered": 6,
       "filtered_by_reason": {
-        "lowercase_non_name": 3,
+        "lowercase_non_name": 2,
         "name_too_long": 1,
-        "modern_scholar": 5,
-        "bibliographic_noise": 5,
-        "contains_digits": 1
+        "bibliographic_noise": 2,
+        "modern_scholar": 1
       },
-      "low_confidence_kept": 5,
-      "noise_share": 0.0806
+      "low_confidence_kept": 7,
+      "noise_share": 0.0347
     }
   }
 }

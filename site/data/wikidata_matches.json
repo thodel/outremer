@@ -5544,8 +5544,12 @@
     },
     "swabian": {
       "person": "Swabian",
+      "status": "no_candidates",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 0,
       "candidates": [],
-      "queried_at": "2026-02-22T20:54:12.036717"
+      "queried_at": "2026-12-20T02:18:01.984251+00:00"
     },
     "frederick of zimmern": {
       "person": "Frederick of Zimmern",
@@ -10962,30 +10966,33 @@
     },
     "bohemond i": {
       "person": "Bohemond I",
+      "status": "ambiguous",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 2,
       "candidates": [
         {
-          "qid": "Q2908823",
-          "label": "Bohemond II of Manoppello",
-          "description": "Italian noble",
-          "url": "https://www.wikidata.org/wiki/Q2908823",
-          "score": 0.7
+          "qid": "Q220806",
+          "label": "Bohemond I of Antioch",
+          "description": "Prince of Taranto and Prince of Antioch",
+          "url": "https://www.wikidata.org/wiki/Q220806",
+          "score": 1.0,
+          "birth_year": 1054,
+          "death_year": 1111,
+          "matched": "Bohemond I"
         },
         {
           "qid": "Q879631",
           "label": "Bohemond I",
           "description": "Roman Catholic archbishop",
           "url": "https://www.wikidata.org/wiki/Q879631",
-          "score": 0.5
-        },
-        {
-          "qid": "Q220806",
-          "label": "Bohemond I of Antioch",
-          "description": "Prince of Taranto and Prince of Antioch",
-          "url": "https://www.wikidata.org/wiki/Q220806",
-          "score": 0.3
+          "score": 1.0,
+          "birth_year": 1300,
+          "death_year": 1299,
+          "matched": "Bohemond I"
         }
       ],
-      "queried_at": "2026-02-27T20:02:32.352236"
+      "queried_at": "2026-12-20T02:18:01.999516+00:00"
     },
     "the greek emperor": {
       "person": "the Greek emperor",
@@ -16091,6 +16098,86 @@
         }
       ],
       "queried_at": "2026-12-19T02:18:06.221669+00:00"
+    },
+    "garnier of grez's successor": {
+      "person": "Garnier of Grez's successor",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q2109429",
+          "label": "Warner of Grez",
+          "description": "Lotharingian nobleman and crusader",
+          "url": "https://www.wikidata.org/wiki/Q2109429",
+          "score": 0.7,
+          "birth_year": 1001,
+          "death_year": 1100,
+          "matched": "Garnier de Grez"
+        },
+        {
+          "qid": "Q18589912",
+          "label": "Garnier de Laon",
+          "description": "catholic bishop",
+          "url": "https://www.wikidata.org/wiki/Q18589912",
+          "score": 0.6,
+          "birth_year": null,
+          "death_year": 1249,
+          "matched": "Garnier"
+        },
+        {
+          "qid": "Q10292591",
+          "label": "Garnier de Sens",
+          "description": "French noble",
+          "url": "https://www.wikidata.org/wiki/Q10292591",
+          "score": 0.575,
+          "birth_year": null,
+          "death_year": 924,
+          "matched": "Garnier de Sens"
+        }
+      ],
+      "queried_at": "2026-12-20T02:18:01.982012+00:00"
+    },
+    "the castellan of ramle": {
+      "person": "the castellan of Ramle",
+      "status": "match",
+      "source": "wikidata_pre1500_snapshot",
+      "snapshot": "2026-10-02T22:51:17+00:00",
+      "fits": 1,
+      "candidates": [
+        {
+          "qid": "Q75402987",
+          "label": "Guillaume III, Castellan of St. Omer",
+          "description": "Peerage person ID=120025",
+          "url": "https://www.wikidata.org/wiki/Q75402987",
+          "score": 0.56,
+          "birth_year": null,
+          "death_year": 1175,
+          "matched": "Guillaume III, Castellan of St. Omer"
+        },
+        {
+          "qid": "Q110548777",
+          "label": "riddar Jöns Nilsson, castellan of Akershus",
+          "description": "- 1441",
+          "url": "https://www.wikidata.org/wiki/Q110548777",
+          "score": 0.55,
+          "birth_year": 1380,
+          "death_year": 1440,
+          "matched": "riddar Jöns Nilsson, castellan of Akershus"
+        },
+        {
+          "qid": "Q76299342",
+          "label": "Peder Strangesen",
+          "description": "Peerage person ID=672114",
+          "url": "https://www.wikidata.org/wiki/Q76299342",
+          "score": 0.55,
+          "birth_year": 1170,
+          "death_year": 1241,
+          "matched": "Peder Strangesen [Ulfeldt], Castellan of Kalundborg"
+        }
+      ],
+      "queried_at": "2026-12-20T02:18:02.136030+00:00"
     }
   },
   "hamblin-muslimperspectivesmilitary-2001": {
@@ -28633,11 +28720,11 @@
   "status": {
     "source": "wikidata_pre1500_snapshot",
     "snapshot": "2026-10-02T22:51:17+00:00",
-    "resolved": 9,
-    "cached": 193,
+    "resolved": 4,
+    "cached": 201,
     "re_resolved": 2,
-    "from_an_older_resolver": 705,
+    "from_an_older_resolver": 703,
     "refresh": "stale",
-    "ran_at": "2026-12-19T02:18:06.980071+00:00"
+    "ran_at": "2026-12-20T02:18:02.136409+00:00"
   }
 }
