@@ -1,0 +1,36 @@
+{
+  "order": ["fordham", "syriaca", "princeton-geniza", "releven", "openiti", "himme", "althurayya"],
+  "period": {"not_before": 1095, "not_after": 1291},
+  "sources": {
+    "fordham": {
+      "version": "zenodo-12796392", "zenodo_concept": "12796391", "zenodo_record": "12796392",
+      "files": [{"name": "independent-crusaders.xlsx",
+        "url": "https://zenodo.org/api/records/12796392/files/Independent%20Crusaders%20Dataset%201.xlsx/content",
+        "md5": "6a9573253cd3fedd01ab469c41c1a130"}]
+    },
+    "syriaca": {"note": "repository, commit and paths come from config/syriaca_snapshot.json"},
+    "princeton-geniza": {
+      "version": "v1.3", "zenodo_concept": "15839055", "zenodo_record": "24723829",
+      "files": [{"name": "pgp-metadata.zip",
+        "url": "https://zenodo.org/api/records/24723829/files/princetongenizalab/pgp-metadata-v1.3.zip/content",
+        "md5": "4f1ad9253b2cfe73ec9708b1746cf5a7"}]
+    },
+    "releven": {
+      "base_url": "https://releven-backend.acdh-dev.oeaw.ac.at",
+      "endpoints": ["people", "places"], "page_size": 100, "delay_seconds": 3
+    },
+    "openiti": {
+      "version": "2025.1.9", "zenodo_concept": "3082463", "zenodo_record": "17767721",
+      "files": [{"name": "openiti-metadata.tsv",
+        "url": "https://zenodo.org/api/records/17767721/files/OpenITI_metadata_2025-1-9.tsv/content",
+        "md5": "cb2226f64264efa964df9ef659d40199"}]
+    },
+    "himme": {"base_url": "https://medievalmideast.org", "kinds": ["person", "place"], "delay_seconds": 2},
+    "althurayya": {
+      "version": "f244e65ddf782baef08e410870c61c8096ff9f90", "github": "althurayya/althurayya.github.io",
+      "files": [{"name": "places.geojson",
+        "url": "https://raw.githubusercontent.com/althurayya/althurayya.github.io/f244e65ddf782baef08e410870c61c8096ff9f90/master/places.geojson",
+        "sha256": "9ceef49582106441fc63fc230a17045fdb6f5ef778f77d8c63eebbea2e2137d3"}]
+    }
+  }
+}
